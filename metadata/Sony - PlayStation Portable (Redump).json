@@ -8,10 +8,12 @@
 		"localName": "０時の鐘とシンデレラ　～Ｈａｌｌｏｗｅｅｎ　Ｗｅｄｄｉｎｇ～"
 	},
 	"007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "From Russia with Love"
 	},
 	"007 - From Russia with Love (UK) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "From Russia with Love"
 	},
 	"007 - From Russia with Love (USA)": {
 		"languages": ["En"]
@@ -144,13 +146,17 @@
 		"languages": ["Ja"],
 		"localName": "ＡＫＢ１／１４９　恋愛総選挙"
 	},
+	"AKB1-48 - Idol to Guam de Koishitara... (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＡＫＢ１／４８　アイドルとグアムで恋したら…"
+	},
+	"AKB1-48 - Idol to Guam de Koishitara... - Game Mishuuroku Eizou Disc (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＡＫＢ１／４８　アイドルとグアムで恋したら…　ゲーム未収録映像ディスク"
+	},
 	"AKB1-48 - Idol to Koishitara... (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ＡＫＢ１／４８　アイドルと恋したら…"
-	},
-	"AKB1-48+10 - Idol to Guam de Koishitara... (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＡＫＢ１／４８＋１０　アイドルとグアムで恋したら…"
 	},
 	"ATV Offroad Fury - Blazin' Trails (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -165,7 +171,8 @@
 		"languages": ["En"]
 	},
 	"ATV Offroad Fury Pro (USA) (Beta) (v0.30) (2006-09-04)": {
-		"languages": []
+		"languages": [],
+		"localName": "ATV Fury Pro"
 	},
 	"ATV Offroad Fury Pro (USA) (Beta) (v1.00) (2007-01-31)": {
 		"languages": ["En"]
@@ -188,8 +195,8 @@
 	"Ace Combat - Joint Assault (Europe) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Ace Combat - Joint Assault (USA)": {
-		"languages": ["En"]
+	"Ace Combat - Joint Assault (USA) (En,Ja,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Ace Combat X - Skies of Deception (Europe) (En,Ja,Fr,De,Es,It,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko"]
@@ -383,7 +390,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
 	"Ape Escape (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Ape Escape P"
 	},
 	"Ape Escape - On the Loose (USA)": {
 		"languages": ["En"]
@@ -397,6 +405,10 @@
 	"Arabians Doubt - The Engagement on Desert (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アラビアンズ・ダウト　～Ｔｈｅ　ｅｎｇａｇｅｍｅｎｔ　ｏｎ　ｄｅｓｅｒｔ～"
+	},
+	"Arabians Lost - The Engagement on Desert (Japan)": {
+		"languages": ["Ja"],
+		"localName": "アラビアンズ・ロスト　～Ｔｈｅ　ｅｎｇａｇｅｍｅｎｔ　ｏｎ　ｄｅｓｅｒｔ～"
 	},
 	"Arcana Famiglia - Festa Regalo! (Japan)": {
 		"languages": ["Ja"],
@@ -476,19 +488,24 @@
 		"languages": ["En"]
 	},
 	"Arnaqueur, L' (France)": {
-		"languages": ["Fr"]
+		"languages": ["Fr"],
+		"localName": "The Con"
 	},
 	"Arthur and the Invisibles (USA) (En,Fr,Es) (Proto) (2007-03-19)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Arthur & the Invisibles"
 	},
 	"Arthur and the Minimoys (Europe) (De,It)": {
-		"languages": ["De", "It"]
+		"languages": ["De", "It"],
+		"localName": "Arthur and the Invisibles"
 	},
 	"Arthur and the Minimoys (Europe) (En,Fr,Es,Nl,Sv)": {
-		"languages": ["En", "Es", "Fr", "Nl", "Sv"]
+		"languages": ["En", "Es", "Fr", "Nl", "Sv"],
+		"localName": "Arthur and the Invisibles"
 	},
 	"Arthur and the Minimoys (Europe) (En,Fr,Es,Nl,Sv) (Beta) (2007-01-17)": {
-		"languages": ["En", "Es", "Fr", "Nl", "Sv"]
+		"languages": ["En", "Es", "Fr", "Nl", "Sv"],
+		"localName": "Arthur and the Invisibles"
 	},
 	"Artlist Collection - The Dog Happy Life - Shiawase Wanko Seikatsu Dai-1-dan (Japan)": {
 		"languages": ["Ja"],
@@ -520,7 +537,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Asterix & Obelix XXL 2 (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Astérix & Obélix XXL 2 - Mission - Wifix"
 	},
 	"Astonishia Story (Europe)": {
 		"languages": ["En"]
@@ -612,7 +630,7 @@
 	},
 	"Bamboo Blade - Sorekara no Chousen (Japan)": {
 		"languages": ["Ja"],
-		"localName": "バンブーブレード　～＇それから＇の挑戦～"
+		"localName": "バンブーブレード　～＂それから＂の挑戦～"
 	},
 	"Bara no Ki ni - Bara no Hanasaku (Japan)": {
 		"languages": ["Ja"],
@@ -621,6 +639,10 @@
 	"Battle Dodgeball 3 (Japan)": {
 		"languages": ["Ja"],
 		"localName": "バトルドッジボール３"
+	},
+	"Battle Robot Damashii (Japan)": {
+		"languages": ["Ja"],
+		"localName": "バトルロボット魂"
 	},
 	"Battle Royal (India)": {
 		"languages": []
@@ -1093,7 +1115,7 @@
 	"Bust-A-Move Ghost (Europe)": {
 		"languages": ["En"]
 	},
-	"Buzz! Brain Bender (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl)": {
+	"Buzz! Brain Bender (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Pl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt"]
 	},
 	"Buzz! Brain Bender (Scandinavia) (Sv,No,Da,Fi)": {
@@ -1101,7 +1123,8 @@
 		"localName": "Buzz! Aivojumppa"
 	},
 	"Buzz! Brain of Oz (Australia, New Zealand)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Buzz! Brain of New Zealand"
 	},
 	"Buzz! Brain of Switzerland (Switzerland) (Fr,De)": {
 		"languages": ["De", "Fr"]
@@ -1113,9 +1136,10 @@
 		"languages": ["En"]
 	},
 	"Buzz! Concurso Universal (Europe) (Es,Pt)": {
-		"languages": ["Es", "Pt"]
+		"languages": ["Es", "Pt"],
+		"localName": "Buzz! Quiz World"
 	},
-	"Buzz! Das grosse Laenderquiz (Europe) (De,It)": {
+	"Buzz! Das grosse Landerquiz (Europe) (De,It)": {
 		"languages": ["De", "It"]
 	},
 	"Buzz! De Slimste van Nederland (Netherlands)": {
@@ -1162,7 +1186,7 @@
 		"languages": ["Da", "No"],
 		"localName": "Buzz! Danske Genier"
 	},
-	"Buzz! Polskie Lamiglowki (Europe) (Pl,Hr)": {
+	"Buzz! Polskie Łamigłowki (Europe) (Pl,Hr)": {
 		"languages": ["Hr", "Pl"],
 		"localName": "Buzz! Mozak Hrvatske"
 	},
@@ -1181,7 +1205,7 @@
 	},
 	"Buzz! Quiz World (Europe) (El,Cs)": {
 		"languages": ["Cs", "El"],
-		"localName": "Buzz! Παγκόσμιο Quiz - Buzz! Světový Kvíz"
+		"localName": "Buzz! Παγκόσμιο Quiz / Buzz! Světový Kvíz"
 	},
 	"Buzz! Quiz World (Europe) (En,Pl)": {
 		"languages": ["En", "Pl"],
@@ -1195,7 +1219,7 @@
 	},
 	"Buzz! Quiz World (Europe) (Ru,Hr)": {
 		"languages": ["Hr", "Ru"],
-		"localName": "Buzz! Мировой турнир - Buzz! Svijet Kviza"
+		"localName": "Buzz! Мировой турнир / Buzz! Svijet Kviza"
 	},
 	"Buzz! Quiz World (Europe) (Sv,Fi)": {
 		"languages": ["Fi", "Sv"],
@@ -1216,7 +1240,7 @@
 	},
 	"Buzz! The Ultimate Music Quiz (Europe) (Es,Pt)": {
 		"languages": ["Es", "Pt"],
-		"localName": "Buzz! O Grande Desafio Musical - Buzz! El Concurso Musical Definitivo"
+		"localName": "Buzz! O Grande Desafio Musical / Buzz! El Concurso Musical Definitivo"
 	},
 	"Buzz! The Ultimate Music Quiz (Europe) (Fr,Nl)": {
 		"languages": ["Fr", "Nl"]
@@ -1395,7 +1419,7 @@
 		"languages": ["Ja"],
 		"localName": "蝶の毒　華の鎖　～大正艶恋異聞～"
 	},
-	"Chronicle of Dungeon Maker (Asia)": {
+	"Chronicle of Dungeon Maker (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "クロニクルオブダンジョンメーカー"
 	},
@@ -1470,6 +1494,10 @@
 	"Cloudy with a Chance of Meatballs (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
+	"Clover no Kuni no Alice - Wonderful Wonder World (Japan)": {
+		"languages": ["Ja"],
+		"localName": "クローバーの国のアリス　～Ｗｏｎｄｅｒｆｕｌ　　Ｗｏｎｄｅｒ　　Ｗｏｒｌｄ～"
+	},
 	"Code Geass - Hangyaku no Lelouch - Lost Colors (Japan) (v1.01)": {
 		"languages": ["Ja"],
 		"localName": "コードギアス　反逆のルルーシュ　ＬＯＳＴ　ＣＯＬＯＲＳ"
@@ -1531,7 +1559,8 @@
 		"localName": "Ｃｏｄｅｄ　Ｓｏｕｌ　－　受け継がれしイデア："
 	},
 	"Colin McRae - Dirt 2 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Colin McRae - DiRT 2"
 	},
 	"Colin McRae - Dirt 2 (Korea) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"],
@@ -1588,11 +1617,16 @@
 		"languages": ["Ja"],
 		"localName": "コープスパーティー　Ｂｏｏｋ　ｏｆ　Ｓｈａｄｏｗｓ"
 	},
+	"Corpse Party - The Anthology - Sachiko no Ren'ai Yuugi - Hysteric Birthday 2U (Japan)": {
+		"languages": ["Ja"],
+		"localName": "コープスパーティー　－ＴＨＥ　ＡＮＴＨＯＬＯＧＹ－　サチコの恋愛遊戯・Ｈｙｓｔｅｒｉｃ　Ｂｉｒｔｈｄａｙ　２Ｕ"
+	},
 	"Cover Girl (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Crash - Generation Mutant (Europe) (Fr,Nl)": {
-		"languages": ["Fr", "Nl"]
+		"languages": ["Fr", "Nl"],
+		"localName": "Crash - Mind Over Mutant"
 	},
 	"Crash - Mind over Mutant (Europe)": {
 		"languages": ["En"]
@@ -1603,7 +1637,7 @@
 	},
 	"Crash - Mind over Mutant (Europe) (Es,It)": {
 		"languages": ["Es", "It"],
-		"localName": "Crash ¡Guerra al Coco-Maniaco! - Crash - Il Dominio Sui Mutanti"
+		"localName": "Crash ¡Guerra al Coco-Maniaco! / Crash - Il Dominio Sui Mutanti"
 	},
 	"Crash - Mind over Mutant (USA) (Beta) (2008-09-07)": {
 		"languages": []
@@ -1724,7 +1758,8 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Cube (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Cube - 3D Puzzle Mayhem"
 	},
 	"Cube (USA)": {
 		"languages": ["En"]
@@ -1808,6 +1843,14 @@
 		"languages": ["Ja"],
 		"localName": "大航海時代Ⅳ　ＲＯＴＡ　ＮＯＶＡ"
 	},
+	"Daisenryaku - Daitoua Kouboushi - Tora Tora Tora Ware Kishuu ni Seikou Seri (Japan)": {
+		"languages": ["Ja"],
+		"localName": "大戦略　大東亜興亡史　～トラ・トラ・トラ　ワレ奇襲ニ成功セリ～"
+	},
+	"Daisenryaku Perfect - Senjou no Hasha (Japan)": {
+		"languages": [],
+		"localName": "大戦略ＰＥＲＦＥＣＴ　戦場の覇者"
+	},
 	"Daisenryaku Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "大戦略ポータブル"
@@ -1815,6 +1858,10 @@
 	"Daisenryaku Portable 2 (Japan)": {
 		"languages": ["Ja"],
 		"localName": "大戦略　ポータブル　２"
+	},
+	"Daisenryaku VII - Exceed (Japan)": {
+		"languages": ["Ja"],
+		"localName": "大戦略Ⅶ　エクシード"
 	},
 	"Daito Giken Koushiki Pachi-Slot Simulator - Hihouden - Fuujirareta Megami Portable (Japan)": {
 		"languages": ["Ja"],
@@ -1917,8 +1964,8 @@
 	"Dead Head Fred (Europe)": {
 		"languages": ["En"]
 	},
-	"Dead Head Fred (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+	"Dead Head Fred (Europe) (Fr,De,Es,It)": {
+		"languages": ["De", "Es", "Fr", "It"]
 	},
 	"Dead Head Fred (USA)": {
 		"languages": ["En"]
@@ -1968,10 +2015,12 @@
 		"languages": ["En"]
 	},
 	"Death Jr. II - Root of Evil (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Death Jr. 2 - Root of Evil"
 	},
 	"Death Jr. II - Root of Evil (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Death Jr. 2 - Root of Evil"
 	},
 	"Def Jam - Fight for NY - The Takeover (Europe)": {
 		"languages": ["En"]
@@ -2013,13 +2062,13 @@
 		"languages": ["Ja"],
 		"localName": "電車でＧＯ！ポケット　～大阪環状線編～"
 	},
-	"Densha de Go! Pocket - Tokaidosen-hen (Japan)": {
+	"Densha de Go! Pocket - Tokaidosen-hen (Japan, Asia)": {
 		"languages": ["Ja"],
-		"localName": "電車でＧＯ　ポケット　東海道線編"
+		"localName": "電車でＧＯ！　ポケット　東海道線編"
 	},
 	"Densha de Go! Pocket - Yamanotesen-hen (Japan)": {
 		"languages": ["Ja"],
-		"localName": "電車でＧＯ！ポケット　－　山手線編"
+		"localName": "電車でＧＯ！ポケット：　山手線編"
 	},
 	"Derby Stallion P (Japan)": {
 		"languages": ["Ja"],
@@ -2086,16 +2135,17 @@
 	},
 	"Digimon World Re-Digitize (Japan)": {
 		"languages": ["Ja"],
-		"localName": "デジモンワールド　リ－デジタイズ"
+		"localName": "デジモンワールド　リ：デジタイズ"
 	},
-	"Diner Dash (Europe) (En,Fr,De,Es,It)": {
+	"Diner Dash (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Diner Dash - Sizzle & Serve (USA)": {
 		"languages": ["En"]
 	},
 	"Dirt 2 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "DiRT 2"
 	},
 	"Disgaea - Afternoon of Darkness (Asia)": {
 		"languages": ["En"]
@@ -2153,54 +2203,60 @@
 		"languages": ["En"]
 	},
 	"Disney Tron - Evolution (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Disney TRON - Evolution"
 	},
 	"Disney Tron - Evolution (Russia)": {
 		"languages": ["Ru"],
 		"localName": "Disney ТРОН - Эволюция"
 	},
 	"Disney Tron - Evolution (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Disney TRON - Evolution"
 	},
 	"Disney-Pixar Cars (Denmark)": {
 		"languages": ["Da"],
-		"localName": "Disney-Pixar Biler"
+		"localName": "Disney/Pixar Biler"
 	},
 	"Disney-Pixar Cars (Europe)": {
 		"languages": ["En"]
 	},
 	"Disney-Pixar Cars (Finland)": {
 		"languages": ["Fi"],
-		"localName": "Disney-Pixar Autot"
+		"localName": "Disney/Pixar Autot"
 	},
 	"Disney-Pixar Cars (France)": {
 		"languages": ["Fr"],
-		"localName": "Disney-Pixar Cars Quatre Roues"
+		"localName": "Disney/Pixar Cars Quatre Roues"
 	},
 	"Disney-Pixar Cars (Germany)": {
 		"languages": ["De"]
 	},
 	"Disney-Pixar Cars (Italy)": {
 		"languages": ["It"],
-		"localName": "Disney-Pixar Cars - Motori Ruggenti"
+		"localName": "Disney/Pixar Cars - Motori Ruggenti"
+	},
+	"Disney-Pixar Cars (Japan)": {
+		"languages": ["Ja"],
+		"localName": "カーズ"
 	},
 	"Disney-Pixar Cars (Netherlands)": {
 		"languages": ["Nl"]
 	},
 	"Disney-Pixar Cars (Norway)": {
 		"languages": ["No"],
-		"localName": "Disney-Pixar Biler"
+		"localName": "Disney/Pixar Biler"
 	},
 	"Disney-Pixar Cars (Portugal)": {
 		"languages": ["Pt"],
-		"localName": "Disney-Pixar Carros"
+		"localName": "Disney/Pixar Carros"
 	},
 	"Disney-Pixar Cars (Spain)": {
 		"languages": ["Es"]
 	},
 	"Disney-Pixar Cars (Sweden)": {
 		"languages": ["Sv"],
-		"localName": "Disney-Pixar Bilar"
+		"localName": "Disney/Pixar Bilar"
 	},
 	"Disney-Pixar Cars (USA)": {
 		"languages": ["En"]
@@ -2219,7 +2275,7 @@
 	},
 	"Disney-Pixar Istoriya igrushek - Bol'shoj pobeg (Russia)": {
 		"languages": ["Ru"],
-		"localName": "Disney-Pixar История игрушек - Большой побег"
+		"localName": "Disney/Pixar История игрушек - Большой побег"
 	},
 	"Disney-Pixar Oben (Germany)": {
 		"languages": ["De"]
@@ -2242,7 +2298,7 @@
 	},
 	"Disney-Pixar Ratatouille (Greece)": {
 		"languages": ["El"],
-		"localName": "Disney-Pixar Ο Ρατατούης"
+		"localName": "Disney/Pixar Ο Ρατατούης"
 	},
 	"Disney-Pixar Ratatouille (Italy)": {
 		"languages": ["It"]
@@ -2259,7 +2315,7 @@
 	},
 	"Disney-Pixar Ratatouille (Sweden)": {
 		"languages": ["Sv"],
-		"localName": "Disney-Pixar Råttatouille"
+		"localName": "Disney/Pixar Råttatouille"
 	},
 	"Disney-Pixar Ratatouille (USA)": {
 		"languages": ["En"]
@@ -2287,7 +2343,7 @@
 	},
 	"Disney-Pixar Up (Europe) (Fr,Nl)": {
 		"languages": ["Fr", "Nl"],
-		"localName": "Disney-Pixar Là-Haut"
+		"localName": "Disney/Pixar Là-Haut"
 	},
 	"Disney-Pixar Up (Italy)": {
 		"languages": ["It"]
@@ -2329,18 +2385,18 @@
 	},
 	"Disney-Pixar WALL-E (Russia)": {
 		"languages": ["Ru"],
-		"localName": "Disney-Pixar ВАЛЛ-И"
+		"localName": "Disney/Pixar ВАЛЛ-И"
 	},
 	"Disney-Pixar WALL-E (Sweden)": {
 		"languages": ["Sv"]
 	},
+	"Disney-Pixar WALL-E (UAE) (En,Ar)": {
+		"languages": ["Ar", "En"]
+	},
 	"Disney-Pixar WALL-E (USA)": {
 		"languages": []
 	},
-	"Disney-Pixar WALL-E (United Arab Emirates) (En,Ar)": {
-		"languages": ["Ar", "En"]
-	},
-	"Disney-Pixar WALL-E - Der Letzte raeumt die Erde auf (Germany)": {
+	"Disney-Pixar WALL-E - Der Letzte raumt die Erde auf (Germany)": {
 		"languages": ["De"]
 	},
 	"Dissidia 012 - Duodecim Final Fantasy (Asia) (En,Zh,Ko)": {
@@ -2348,14 +2404,16 @@
 		"localName": "디시디아 012 듀오데심 파이널 판타지"
 	},
 	"Dissidia 012 - Duodecim Final Fantasy (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Dissidia 012 - [duodecim] Final Fantasy"
 	},
 	"Dissidia 012 - Duodecim Final Fantasy (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ディシディア　デュオデシム　ファイナルファンタジー"
 	},
 	"Dissidia 012 - Duodecim Final Fantasy (USA) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Dissidia 012 - [duodecim] Final Fantasy"
 	},
 	"Dissidia Final Fantasy (Asia)": {
 		"languages": ["En"],
@@ -2409,7 +2467,7 @@
 	},
 	"Dora-Slot - Oki Slot Ou! Pioneer 12 (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ドラスロット－沖スロ王！　パイオニア１２"
+		"localName": "ドラスロット：沖スロ王！　パイオニア１２"
 	},
 	"Dora-Slot - Shuyaku wa Zenigata (Japan)": {
 		"languages": ["Ja"],
@@ -2417,7 +2475,7 @@
 	},
 	"Dot Hack Link (Japan)": {
 		"languages": ["Ja"],
-		"localName": "．ｈａｃｋ－－Ｌｉｎｋ"
+		"localName": "．ｈａｃｋ／／Ｌｉｎｋ"
 	},
 	"Downstream Panic! (USA)": {
 		"languages": ["En"]
@@ -2534,8 +2592,8 @@
 	"DreamWorks Vecinos Invasores - Hammy Enloquece (Spain)": {
 		"languages": ["Es"]
 	},
-	"Driver 76 (Europe)": {
-		"languages": ["En"]
+	"Driver 76 (Europe) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Driver 76 (USA)": {
 		"languages": ["En"]
@@ -2576,6 +2634,10 @@
 	},
 	"Dungeons & Dragons - Tactics (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
+	"Dungeons & Dragons - Tactics (Korea)": {
+		"languages": ["En"],
+		"localName": "던전&드래곤 택틱스"
 	},
 	"Dungeons & Dragons - Tactics (USA)": {
 		"languages": ["En"]
@@ -2734,6 +2796,10 @@
 		"languages": ["Ja"],
 		"localName": "エンケルトビレット"
 	},
+	"Entaku no Seito - The Eternal Legend (Japan)": {
+		"languages": ["Ja"],
+		"localName": "円卓の生徒　Ｔｈｅ　Ｅｔｅｒｎａｌ　Ｌｅｇｅｎｄ"
+	},
 	"Entraineur 2006, L' - Championship Manager (France)": {
 		"languages": ["Fr"]
 	},
@@ -2755,7 +2821,7 @@
 		"languages": ["Ja"],
 		"localName": "ヱヴァンゲリヲン　序"
 	},
-	"Evangelion Shin Gekijou-ban - 3nd Impact (Japan, Asia)": {
+	"Evangelion Shin Gekijouban - 3nd Impact (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "ヱヴァンゲリヲン新劇場版 ー３ｎｄ　インパクトー"
 	},
@@ -2777,7 +2843,7 @@
 	"Every Extend Extra (USA)": {
 		"languages": ["En"]
 	},
-	"Everybody's Golf (Europe) (En,Fr,De,Es,It)": {
+	"Everybody's Golf (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Everybody's Golf (Korea)": {
@@ -2845,13 +2911,16 @@
 		"localName": "アイシールド　２１　ポータブルエディション"
 	},
 	"F1 2009 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Formula 1 2009"
 	},
 	"F1 2009 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "Ｆｏｒｍｕｌａ　１　２００９"
 	},
 	"F1 2009 (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "Formula 1 2009"
 	},
 	"F1 Grand Prix (Europe) (En,Fr,De,Es,It) (v1.00)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -3149,7 +3218,8 @@
 		"localName": "ＦＩＦＡ　１４　ワールドクラス　サッカー"
 	},
 	"FIFA Fussball-Weltmeisterschaft Deutschland 2006 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "FIFA World Cup Germany 2006"
 	},
 	"FIFA Soccer (Korea)": {
 		"languages": ["En"],
@@ -3218,7 +3288,8 @@
 		"localName": "ＦＩＦＡ　ワールドカップドイツ大会　２００６"
 	},
 	"FIFA World Cup Germany 2006 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "2006 FIFA World Cup"
 	},
 	"FIFA World Cup Germany 2006 (France)": {
 		"languages": ["Fr"],
@@ -3305,7 +3376,7 @@
 	},
 	"Fate-Tiger Colosseum Upper (Japan)": {
 		"languages": ["Ja"],
-		"localName": "フェイト－タイガーころしあむ　アッパー"
+		"localName": "フェイト／タイガーころしあむ　アッパー"
 	},
 	"Fate-Unlimited Codes Portable (Japan)": {
 		"languages": ["Ja"],
@@ -3322,6 +3393,10 @@
 	},
 	"Field Commander (USA) (Beta) (v1.10) (2006-03-01)": {
 		"languages": ["En"]
+	},
+	"Fight Ippatsu! Juuden-chan!! CC (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ファイト一発！充電ちゃん！！　ＣＣ"
 	},
 	"Fight Night Round 3 (Asia)": {
 		"languages": ["En"]
@@ -3348,14 +3423,14 @@
 	"Final Fantasy - 20th Anniversary Edition (USA) (En,Ja) (FW6.00)": {
 		"languages": ["En", "Ja"]
 	},
+	"Final Fantasy II (Europe) (En,Ja)": {
+		"languages": ["En", "Ja"]
+	},
 	"Final Fantasy II (Japan, Asia) (En,Ja)": {
 		"languages": ["En", "Ja"],
 		"localName": "ファイナルファンタジーⅡ"
 	},
-	"Final Fantasy II - 20th Anniversary Edition (Europe) (En,Ja)": {
-		"languages": ["En", "Ja"]
-	},
-	"Final Fantasy II - 20th Anniversary Edition (USA, Canada) (En,Ja)": {
+	"Final Fantasy II (USA, Canada) (En,Ja)": {
 		"languages": ["En", "Ja"]
 	},
 	"Final Fantasy III (Japan)": {
@@ -3382,7 +3457,7 @@
 	},
 	"Final Fantasy Tactics - Shishi Sensou (Japan, Korea)": {
 		"languages": ["Ja"],
-		"localName": "ファイナルファンタジータクティクス　－　獅子戦争"
+		"localName": "ファイナルファンタジータクティクス：　獅子戦争"
 	},
 	"Final Fantasy Tactics - The War of the Lions (Europe)": {
 		"languages": ["En"]
@@ -3402,6 +3477,10 @@
 	},
 	"Firmware 3.73 (Europe)": {
 		"languages": []
+	},
+	"Fish Eyes Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "フィッシュアイズ　ポータブル"
 	},
 	"FlatOut - Head On (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -3468,10 +3547,12 @@
 		"languages": ["De", "En", "Es", "Fi", "Fr", "It", "Pt"]
 	},
 	"Formula One 2005 Portable (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "Ｆ１　０５　Ｐｏｒｔａｂｌｅ"
 	},
 	"Formula One 2006 Portable (Japan, Asia)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "Ｆ１　０６　Ｐｏｒｔａｂｌｅ"
 	},
 	"Frantix (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -3541,6 +3622,10 @@
 	"Fushigi no Dungeon - Fuurai no Shiren 4 Plus - Kami no Hitomi to Akuma no Heso (Japan)": {
 		"languages": ["Ja"],
 		"localName": "不思議のダンジョン　風来のシレン４　ｐｌｕｓ　神の眼と悪魔のヘソ"
+	},
+	"Future GPX Cyber Formula VS (Japan)": {
+		"languages": ["Ja"],
+		"localName": "新世紀ＧＰＸサイバーフォーミュラ　ＶＳ"
 	},
 	"Fuuun Shinsengumi Bakumatsuden Portable (Japan)": {
 		"languages": ["Ja"],
@@ -3622,6 +3707,10 @@
 		"languages": ["Ja"],
 		"localName": "激・戦国無双"
 	},
+	"Gekiatsu!! Pachige-Damashi Portable Vol. 1 - Evangelion - Shinjitsu no Tsubasa (Japan)": {
+		"languages": ["Ja"],
+		"localName": "激アツ！！　パチゲー魂　Ｐｏｒｔａｂｌｅ　Ｖｏｌ　１　「ヱヴァンゲリヲン～真実の翼～」"
+	},
 	"Gekka Ryouran Romance (Japan)": {
 		"languages": ["Ja"],
 		"localName": "月華繚乱ＲＯＭＡＮＣＥ"
@@ -3650,6 +3739,10 @@
 	"Gensou Suikoden - Tsumugareshi Hyakunen no Toki (Japan)": {
 		"languages": ["Ja"],
 		"localName": "幻想水滸伝　紡がれし百年の時"
+	},
+	"Gensou Suikoden I & II (Japan) (v1.03)": {
+		"languages": ["Ja"],
+		"localName": "幻想水滸伝Ⅰ＆Ⅱ"
 	},
 	"Gensou Suikoden I & II (Japan) (v2.00)": {
 		"languages": ["Ja"],
@@ -3754,6 +3847,9 @@
 	},
 	"Go!Explore (Belgium, Netherlands) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Sv"]
+	},
+	"Go!Explore (Europe) (Beta) (2008-05-16)": {
+		"languages": []
 	},
 	"Go!Explore (France) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Sv"]
@@ -3886,10 +3982,14 @@
 		"languages": ["Ja"],
 		"localName": "グラディウスポータブル"
 	},
+	"Gran Turismo (Asia, Korea) (En,Zh,Ko)": {
+		"languages": ["En", "Ko", "Zh"],
+		"localName": "그란 투리스모"
+	},
 	"Gran Turismo (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (v1.01)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
-	"Gran Turismo (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (v2.00)": {
+	"Gran Turismo (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Ru) (v2.00)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
 	"Gran Turismo (Japan) (En,Ja) (v1.01)": {
@@ -3899,10 +3999,6 @@
 	"Gran Turismo (Japan) (En,Ja) (v2.00)": {
 		"languages": ["En", "Ja"],
 		"localName": "グランツーリスモ"
-	},
-	"Gran Turismo (Korea) (En,Zh,Ko)": {
-		"languages": ["En", "Ko", "Zh"],
-		"localName": "그란 투리스모"
 	},
 	"Gran Turismo (USA) (En,Fr,Es) (v1.00)": {
 		"languages": ["En", "Es", "Fr"]
@@ -3988,7 +4084,8 @@
 		"localName": "グレイトバトル　フルブラスト"
 	},
 	"Greatest Hits Vol. 1 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Ceramic White PSP May 2006"
 	},
 	"Gretzky NHL (USA)": {
 		"languages": ["En"]
@@ -4002,6 +4099,10 @@
 	},
 	"GripShift (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
+	"GripShift (Japan)": {
+		"languages": ["Ja"],
+		"localName": "グリップシフト"
 	},
 	"GripShift (Korea)": {
 		"languages": ["En"],
@@ -4051,6 +4152,14 @@
 	"Guilty Gear Judgment (USA)": {
 		"languages": ["En"]
 	},
+	"Guilty Gear XX #Reload - The Midnight Carnival (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ギルティギア　イグゼクス　シャープリロード"
+	},
+	"Guilty Gear XX #Reload - The Midnight Carnival (Korea)": {
+		"languages": ["Ja"],
+		"localName": "길티기어 이그젝스 샤프 리로드"
+	},
 	"Guilty Gear XX Accent Core Plus (Europe)": {
 		"languages": ["En"]
 	},
@@ -4060,14 +4169,6 @@
 	},
 	"Guilty Gear XX Accent Core Plus (USA)": {
 		"languages": ["En"]
-	},
-	"Guilty Gear XX Reload - The Midnight Carnival (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ギルティギア　イグゼクス　シャープリロード"
-	},
-	"Guilty Gear XX Reload - The Midnight Carnival (Korea)": {
-		"languages": ["Ja"],
-		"localName": "길티기어 이그젝스 샤프 리로드"
 	},
 	"Gun Showdown (Europe) (En,Fr,Es,It)": {
 		"languages": ["En", "Es", "Fr", "It"]
@@ -4268,7 +4369,7 @@
 	},
 	"Harry Potter and the Goblet of Fire (Europe) (Es,It)": {
 		"languages": ["Es", "It"],
-		"localName": "Harry Potter y el Cáliz de Fuego - Harry Potter e il Calice di Fuoco"
+		"localName": "Harry Potter y el Cáliz de Fuego / Harry Potter e il Calice di Fuoco"
 	},
 	"Harry Potter and the Goblet of Fire (USA)": {
 		"languages": ["En"]
@@ -4296,6 +4397,10 @@
 	},
 	"Harry Potter et la Coupe de Feu (France)": {
 		"languages": ["Fr"]
+	},
+	"Harukanaru Toki no Naka de - Hachiyou-shou (Japan)": {
+		"languages": ["Ja"],
+		"localName": "遙かなる時空の中で　～八葉抄～"
 	},
 	"Harukanaru Toki no Naka de - Iroetebako (Japan)": {
 		"languages": ["Ja"],
@@ -4423,6 +4528,10 @@
 		"languages": ["Ja"],
 		"localName": "ヒーローズファンタジア"
 	},
+	"Heroes Phantasia (Japan) (Limited Edition Disc)": {
+		"languages": ["Ja"],
+		"localName": "ヒーローズファンタジア"
+	},
 	"Heroes' VS (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ヒーローズバーサス"
@@ -4474,7 +4583,8 @@
 		"localName": "緋色の欠片　ポータブル"
 	},
 	"Hilton Garden Inn - Ultimate Team Play (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "HGI - Ultimate Team Play"
 	},
 	"Himawari - Pebble in the Sky Portable (Japan)": {
 		"languages": ["Ja"],
@@ -4590,6 +4700,10 @@
 	"Hustle, The - Detroit Streets (USA)": {
 		"languages": ["En"]
 	},
+	"Hyakki Yakou - Kaidan Romance (Japan)": {
+		"languages": ["Ja"],
+		"localName": "百鬼夜行　～怪談ロマンス～"
+	},
 	"Hyaku Monogatari - Kaidan Romance (Japan)": {
 		"languages": ["Ja"],
 		"localName": "百物語　～怪談ロマンス～"
@@ -4676,11 +4790,11 @@
 		"languages": ["Ja"],
 		"localName": "インフィニットループ　～古城が見せた夢～"
 	},
-	"Initial D - Street Stage (Japan)": {
+	"Initial D - Street Stage (Japan) (Taikenban)": {
 		"languages": ["Ja"],
 		"localName": "頭文字Ｄ　～ＳＴＲＥＥＴ　ＳＴＡＧＥ～"
 	},
-	"Initial D - Street Stage (Japan) (Taikenban)": {
+	"Initial D - Street Stage (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "頭文字Ｄ　～ＳＴＲＥＥＴ　ＳＴＡＧＥ～"
 	},
@@ -4716,7 +4830,8 @@
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"Invizimals (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+		"languages": ["En", "Es", "Fr", "Pt"],
+		"localName": "inviZimals"
 	},
 	"Invizimals - Shadow Zone (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Sv"]
@@ -5086,6 +5201,14 @@
 		"languages": ["Ja"],
 		"localName": "仮面のメイドガイ　ボヨヨンバトルロワイヤル"
 	},
+	"Kamigami no Asobi (Japan)": {
+		"languages": ["Ja"],
+		"localName": "神々の悪戯"
+	},
+	"Kamigami no Asobi - InFinite (Japan)": {
+		"languages": ["Ja"],
+		"localName": "神々の悪戯　ＩｎＦｉｎｉｔｅ"
+	},
 	"Kaminaru Kimi to (Japan)": {
 		"languages": ["Ja"],
 		"localName": "神なる君と"
@@ -5093,6 +5216,10 @@
 	"Kamisama to Koi Gokoro (Japan)": {
 		"languages": ["Ja"],
 		"localName": "神さまと恋ゴコロ"
+	},
+	"Kana - Imouto (Japan)": {
+		"languages": ["Ja"],
+		"localName": "加奈　～いもうと～"
 	},
 	"Kangaeru Exit (Japan)": {
 		"languages": ["Ja"],
@@ -5274,6 +5401,10 @@
 		"languages": ["Ja"],
 		"localName": "기동전사 건담 전장의 유대 포터블"
 	},
+	"Kidou Senshi Gundam - Shin Gihren no Yabou (Japan)": {
+		"languages": ["Ja"],
+		"localName": "機動戦士ガンダム　新ギレンの野望"
+	},
 	"Kidou Senshi Gundam AGE - Cosmic Drive (Japan)": {
 		"languages": ["Ja"],
 		"localName": "機動戦士ガンダムＡＧＥ　コズミックドライブ"
@@ -5290,6 +5421,10 @@
 		"languages": ["Ja"],
 		"localName": "機動戦士ガンダムシード　連合ｖｓ．Ｚ．Ａ．Ｆ．Ｔ．ポータブル"
 	},
+	"Kiite Oboeru Eitango - ALC no Kikutan Advanced (Japan)": {
+		"languages": ["Ja"],
+		"localName": "聞いて覚える英単語　アルクのキクタン　【Ａｄｖａｎｃｅｄ】"
+	},
 	"Kiite Oboeru Eitango - ALC no Kikutan Basic (Japan)": {
 		"languages": ["Ja"],
 		"localName": "聞いて覚える英単語　アルクのキクタン　【Ｂａｓｉｃ】"
@@ -5303,7 +5438,7 @@
 	},
 	"Killzone - Liberation (Korea)": {
 		"languages": ["Ko"],
-		"localName": "킬존-리버레이션"
+		"localName": "킬존:리버레이션"
 	},
 	"Killzone - Liberation (USA) (Demo)": {
 		"languages": ["En"]
@@ -5326,7 +5461,7 @@
 	},
 	"Kimikare - Shin Gakki (Japan)": {
 		"languages": ["Ja"],
-		"localName": "キミカレ　～新学期～"
+		"localName": "キミカレ　新学期"
 	},
 	"Kin'iro no Corda (Japan)": {
 		"languages": ["Ja"],
@@ -5453,7 +5588,7 @@
 	},
 	"Koibana Days - Pure Flower Garden (Japan)": {
 		"languages": ["Ja"],
-		"localName": "恋花デイズ"
+		"localName": "恋花デイズ　＊Ｐｕｒｅ　Ｆｌｏｗｅｒ　Ｇａｒｄｅｎ＊"
 	},
 	"Kokoro Connect - Yochi Random (Japan)": {
 		"languages": ["Ja"],
@@ -5538,6 +5673,10 @@
 		"languages": ["Ja"],
 		"localName": "黒雪姫　スノウ・ブラック"
 	},
+	"Kuroyuki-hime - Snow Magic (Japan)": {
+		"languages": ["Ja"],
+		"localName": "黒雪姫　～スノウ・マジック～"
+	},
 	"Kuru Kuru Chameleon (Asia)": {
 		"languages": ["Zh"],
 		"localName": "回轉逆轉變色龍"
@@ -5560,64 +5699,6 @@
 	"L@ve Once (Japan) (Shokai Genteiban)": {
 		"languages": ["Ja"],
 		"localName": "ラブ・アッと・ワンス"
-	},
-	"LEGO Batman - The Videogame (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Batman - The Videogame (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (v1.02)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (v2.01)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Harry Potter - Years 5-7 (Europe) (En,Pl,Ru)": {
-		"languages": ["En", "Pl", "Ru"]
-	},
-	"LEGO Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Indiana Jones - The Original Adventures (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Indiana Jones - The Original Adventures (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Pt)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Pt"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
-		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Piraty Karibskogo morya - Videoigra (Russia)": {
-		"languages": ["Ru"],
-		"localName": "LEGO Пираты Карибского моря - Видеоигра"
-	},
-	"LEGO Star Wars II - The Original Trilogy (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars II - The Original Trilogy (USA)": {
-		"languages": ["En"]
-	},
-	"LEGO Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars III - The Clone Wars (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
 	},
 	"Lanfeust of Troy (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
@@ -5672,6 +5753,64 @@
 	"Legend of the Dragon (USA)": {
 		"languages": ["En"]
 	},
+	"Lego Batman - The Videogame (Europe, Australia) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Batman - The Videogame (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (v1.02)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (v2.01)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Harry Potter - Years 5-7 (Europe) (En,Pl,Ru)": {
+		"languages": ["En", "Pl", "Ru"]
+	},
+	"Lego Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Indiana Jones - The Original Adventures (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Indiana Jones - The Original Adventures (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Pt)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Pt"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
+		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
+	},
+	"Lego Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Piraty Karibskogo morya - Videoigra (Russia)": {
+		"languages": ["Ru"],
+		"localName": "LEGO Пираты Карибского моря - Видеоигра"
+	},
+	"Lego Star Wars II - The Original Trilogy (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars II - The Original Trilogy (USA)": {
+		"languages": ["En"]
+	},
+	"Lego Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars III - The Clone Wars (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
 	"Lemmings & Go! Sudoku (Europe) (En,Fr,De,Es,It) (Demo)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
@@ -5690,6 +5829,10 @@
 	},
 	"Lemmings (USA) (Demo)": {
 		"languages": ["En"]
+	},
+	"Like Life Every Hour (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ライク・ライフ　エブリー・アワー"
 	},
 	"Lisa to Issho ni Tairiku Oudan - A-Ressha de Ikou (Japan)": {
 		"languages": ["Ja"],
@@ -5718,7 +5861,7 @@
 		"languages": ["En", "Ko", "Zh"],
 		"localName": "小小大星球"
 	},
-	"LittleBigPlanet (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
+	"LittleBigPlanet (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"LittleBigPlanet (USA) (En,Fr,De,Es,It,Pt)": {
@@ -5786,6 +5929,9 @@
 	"Lord of Arcana (Europe) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
 	},
+	"Lord of Arcana (Europe) (En,Fr,De,Es) (Beta) (2010-11-12)": {
+		"languages": ["De", "En", "Es", "Fr"]
+	},
 	"Lord of Arcana (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ロード　オブ　アルカナ"
@@ -5844,7 +5990,7 @@
 	"Lumines - Puzzle Fusion (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Lumines - Puzzle Fusion (USA) (En,Ja)": {
+	"Lumines - Puzzle Fusion (USA, Australia) (En,Ja)": {
 		"languages": ["En", "Ja"]
 	},
 	"Lumines II (Europe) (En,Fr,De,Es,It)": {
@@ -6055,7 +6201,7 @@
 		"languages": ["Ja"],
 		"localName": "麻雀格闘倶楽部"
 	},
-	"Mahjong Fight Club - Zenkoku Taisenban (Japan)": {
+	"Mahjong Fight Club - Zenkoku Taisenban (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "麻雀格闘倶楽部　全国対戦版"
 	},
@@ -6091,6 +6237,10 @@
 		"languages": ["Ja"],
 		"localName": "魔法少女まどか☆マギカ　ポータブル"
 	},
+	"Mahou Tsukai to Goshujin-sama - New Ground (Japan)": {
+		"languages": ["Ja"],
+		"localName": "魔法使いとご主人様　Ｎｅｗ　Ｇｒｏｕｎｄ　～Ｗｉｚａｒｄ　ａｎｄ　Ｔｈｅ　Ｍａｓｔｅｒ～"
+	},
 	"Mai-HiME - Bakuretsu! Fuuka Gakuen Gekitoushi! (Japan)": {
 		"languages": ["Ja"],
 		"localName": "舞‐ＨｉＭＥ　爆烈！風華学園激闘史⁈"
@@ -6107,6 +6257,14 @@
 		"languages": ["Ja"],
 		"localName": "本気で学ぶ　ＬＥＣで合格る　宅地建物取引主任者　ポータブル"
 	},
+	"Majoou (Japan)": {
+		"languages": ["Ja"],
+		"localName": "魔女王"
+	},
+	"Major League Baseball 2K10 (Japan)": {
+		"languages": ["En"],
+		"localName": "２Ｋ　Ｓｐｏｒｔｓ　Ｍａｊｏｒ　Ｌｅａｇｕｅ　Ｂａｓｅｂａｌｌ　２Ｋ１０"
+	},
 	"Major League Baseball 2K10 (USA)": {
 		"languages": ["En"]
 	},
@@ -6115,6 +6273,10 @@
 	},
 	"Major League Baseball 2K11 (USA)": {
 		"languages": ["En"]
+	},
+	"Major League Baseball 2K12 (Japan)": {
+		"languages": ["En"],
+		"localName": "メジャーリーグベースボール　２Ｋ１２"
 	},
 	"Major League Baseball 2K12 (USA)": {
 		"languages": ["En"]
@@ -6143,9 +6305,13 @@
 		"languages": ["Ja"],
 		"localName": "魔界戦記ディスガイア　ＰＯＲＴＡＢＬＥ"
 	},
+	"Makai Senki Disgaea Portable (Japan) (Shokai Genteiban)": {
+		"languages": ["Ja"],
+		"localName": "魔界戦記ディスガイア　ＰＯＲＴＡＢＬＥ"
+	},
 	"Makai Senki Disgaea Portable - Tsuushin Taisen Hajimemashita. (Japan, Korea)": {
 		"languages": ["Ja"],
-		"localName": "魔界戦記ディスガイアポータブル－通信対戦はじめました。"
+		"localName": "魔界戦記ディスガイアポータブル：通信対戦はじめました。"
 	},
 	"Mana Khemia - Student Alliance (Europe)": {
 		"languages": ["En"]
@@ -6156,11 +6322,11 @@
 	"Mana Khemia - Student Alliance (USA) (Beta) (2008-12-09)": {
 		"languages": []
 	},
-	"Mana-Khemia - Gakuen no Renkinjutsushi-tachi Portable + (Japan)": {
+	"Mana-Khemia - Gakuen no Renkinjutsushitachi Portable + (Japan)": {
 		"languages": ["Ja"],
 		"localName": "マナケミア ～学園の錬金術士たち～ ポータブルプラス"
 	},
-	"Mana-Khemia 2 - Ochita Gakuen to Renkinjutsushi-tachi Portable+ (Japan)": {
+	"Mana-Khemia 2 - Ochita Gakuen to Renkinjutsushitachi Portable+ (Japan)": {
 		"languages": ["Ja"],
 		"localName": "マナケミア２ ～おちた学園と錬金術士たち～ ＰＯＲＴＡＢＬＥ＋"
 	},
@@ -6194,9 +6360,17 @@
 		"languages": ["Ja"],
 		"localName": "マル合格資格奪取！　中小企業診断士試験　２　ＰＯＲＴＡＢＬＥ"
 	},
+	"Maru Goukaku Shikaku Dasshu! FP Financial Planning Ginou Kentei Shiken 2-kyuu Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "マル合格資格奪取！　ＦＰファイナンシャル・プランニング　技能検定試験　２級　ＰＯＲＴＡＢＬＥ"
+	},
 	"Maru Goukaku Shikaku Dasshu! FP Financial Planning Ginou Kentei Shiken 3-kyuu Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "マル合格資格奪取！　ＦＰファイナンシャル・プランニング　技能検定試験　３級　ＰＯＲＴＡＢＬＥ"
+	},
+	"Maru Goukaku Shikaku Dasshu! IT Passport Shiken Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "マル合格資格奪取！　ＩＴパスポート試験　ポータブル"
 	},
 	"Maru Goukaku Shikaku Dasshu! Kihon Jouhou Gijutsusha Shiken Portable (Japan)": {
 		"languages": ["Ja"],
@@ -6213,6 +6387,14 @@
 	"Maru Goukaku Shikaku Dasshu! Shouken Gaimuin Shiken Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "マル合格資格奪取！　証券外務員試験　ＰＯＲＴＡＢＬＥ"
+	},
+	"Maru Goukaku Shikaku Dasshu! TOEIC Test Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "マル合格資格奪取！　ＴＯＥＩＣ　ＴＥＳＴ　ポータブル"
+	},
+	"Maru Goukaku Shikaku Dasshu! Takken Shiken Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "マル合格資格奪取！　宅建試験　ポータブル"
 	},
 	"Marvel - Ultimate Alliance (Europe) (En,It)": {
 		"languages": ["En", "It"]
@@ -6260,9 +6442,9 @@
 		"languages": ["Ko"],
 		"localName": "마와스케스"
 	},
-	"Mawaskes - Based on Carton-kun (Asia)": {
+	"Mawaskes - Based on Carton-kun (Japan, Asia)": {
 		"languages": ["Ja"],
-		"localName": "マワスケス　ｂａｓｅｄ　ｏｎ　Ｃａｒｔｏｎ－ｋｕｎ　"
+		"localName": "マワスケス　ｂａｓｅｄ　ｏｎ　＂Ｃａｒｔｏｎ－ｋｕｎ＂"
 	},
 	"Mawaskes Puzzle (Europe) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
@@ -6328,6 +6510,10 @@
 	"MediEvil - Resurrection (USA)": {
 		"languages": ["En"]
 	},
+	"Medical 91 for Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "メディカル９１　ｆｏｒ　ポータブル"
+	},
 	"Mega Man - Maverick Hunter X (Europe)": {
 		"languages": ["En"]
 	},
@@ -6353,13 +6539,29 @@
 		"languages": ["Ja"],
 		"localName": "メガミの笑壷"
 	},
-	"Megpoid the Music (Japan)": {
+	"Megpoid the Music# (Japan)": {
 		"languages": ["Ja"],
 		"localName": "メグッポイド　ザ　ミュージック　シャープ"
+	},
+	"Meiji Tokyo Renka (Japan)": {
+		"languages": ["Ja"],
+		"localName": "明治東亰恋伽"
+	},
+	"Meiji Tokyo Renka - Twilight Kiss (Japan)": {
+		"languages": ["Ja"],
+		"localName": "明治東亰恋伽　トワヰライト・キス"
 	},
 	"Meitantei Conan - Kako kara no Prelude (Japan)": {
 		"languages": ["Ja"],
 		"localName": "名探偵コナン　過去からの前奏曲"
+	},
+	"Memories Off #5 - Togireta Film (Japan)": {
+		"languages": ["Ja"],
+		"localName": "メモリーズオフ＃５　とぎれたフィルム"
+	},
+	"Memories Off #5 Encore (Japan)": {
+		"languages": ["Ja"],
+		"localName": "メモリーズオフ＃５　ｅｎｃｏｒｅ"
 	},
 	"Memories Off (Japan)": {
 		"languages": ["Ja"],
@@ -6376,14 +6578,6 @@
 	"Memories Off 2nd (Japan)": {
 		"languages": ["Ja"],
 		"localName": "メモリーズオフ　２ｎｄ"
-	},
-	"Memories Off 5 - Togireta Film (Japan)": {
-		"languages": ["Ja"],
-		"localName": "メモリーズオフ＃５　とぎれたフィルム"
-	},
-	"Memories Off 5 Encore (Japan)": {
-		"languages": ["Ja"],
-		"localName": "メモリーズオフ＃５　ｅｎｃｏｒｅ"
 	},
 	"Memories Off 6 - Next Relation (Japan)": {
 		"languages": ["Ja"],
@@ -6402,19 +6596,25 @@
 	"Mercury Meltdown (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
+	"Mermaid Gothic (Japan)": {
+		"languages": ["Ja"],
+		"localName": "マーメイド・ゴシック"
+	},
 	"Metal Fight Beyblade Portable - Chouzetsu Tensei! Vulcan Horuseus (Japan)": {
 		"languages": ["Ja"],
 		"localName": "メタルファイト　ベイブレード　ポータブル　超絶転生！バルカンホルセウス"
 	},
 	"Metal Gear Acid (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Metal Gear Ac!d"
 	},
 	"Metal Gear Acid (Japan)": {
 		"languages": ["Ja"],
 		"localName": "メタルギア　アシッド"
 	},
 	"Metal Gear Acid (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Metal Gear Ac!d"
 	},
 	"Metal Gear Acid 2 (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
@@ -6429,13 +6629,20 @@
 		"localName": "메탈 기어 애시드 2"
 	},
 	"Metal Gear Acid 2 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Metal Gear Ac!d²"
+	},
+	"Metal Gear Solid - Bande Dessinee (Japan)": {
+		"languages": ["Ja"]
 	},
 	"Metal Gear Solid - Digital Graphic Novel (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Metal Gear Solid - Digital Graphic Novel (USA)": {
 		"languages": ["En"]
+	},
+	"Metal Gear Solid - Peace Walker (Asia) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
 	},
 	"Metal Gear Solid - Peace Walker (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -6477,7 +6684,8 @@
 		"languages": ["En"]
 	},
 	"Metal Gear Solid - Portable Ops Plus (Asia)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "METAL GEAR SOLID PORTABLE OPS +"
 	},
 	"Metal Gear Solid - Portable Ops Plus (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -6614,6 +6822,10 @@
 		"languages": ["Ja"],
 		"localName": "みんなの地図２　地域版　中日本編"
 	},
+	"Minna no Chizu 2 Chiikiban - Nishi Nihon-hen (Japan)": {
+		"languages": ["Ja"],
+		"localName": "みんなの地図２　地域版　西日本編"
+	},
 	"Minna no Chizu 3 (Japan) (Disc 1)": {
 		"languages": ["Ja"],
 		"localName": "みんなの地図３"
@@ -6642,6 +6854,10 @@
 		"languages": ["Ja"],
 		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．１"
 	},
+	"Minna no Golf-jou Vol. 1 (Japan) (Disc 1) (Doukonban)": {
+		"languages": ["Ja"],
+		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．１"
+	},
 	"Minna no Golf-jou Vol. 1 (Japan) (Disc 2)": {
 		"languages": ["Ja"],
 		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．１"
@@ -6654,15 +6870,23 @@
 		"languages": ["Ja"],
 		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．２"
 	},
+	"Minna no Golf-jou Vol. 2 (Japan) (Disc 1) (Doukonban)": {
+		"languages": ["Ja"],
+		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．２"
+	},
 	"Minna no Golf-jou Vol. 2 (Japan) (Disc 2)": {
 		"languages": ["Ja"],
 		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．２"
 	},
-	"Minna no Golf-jou Vol. 3 (Japan) (Disc 1)": {
+	"Minna no Golf-jou Vol. 2 (Japan) (Disc 2) (Doukonban)": {
+		"languages": ["Ja"],
+		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．２"
+	},
+	"Minna no Golf-jou Vol. 3 (Japan) (Disc 1) (Doukonban)": {
 		"languages": ["Ja"],
 		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．３"
 	},
-	"Minna no Golf-jou Vol. 3 (Japan) (Disc 2)": {
+	"Minna no Golf-jou Vol. 3 (Japan) (Disc 2) (Doukonban)": {
 		"languages": ["Ja"],
 		"localName": "みんなのＧＯＬＦ場　Ｖｏｌ．３"
 	},
@@ -6734,7 +6958,7 @@
 		"languages": ["En", "Ko", "Zh"],
 		"localName": "摩登大賽車"
 	},
-	"ModNation Racers (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
+	"ModNation Racers (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"ModNation Racers (USA) (En,Fr,Es)": {
@@ -6765,7 +6989,8 @@
 		"localName": "モンハン日記　ぽかぽかアイルー村Ｇ"
 	},
 	"Mondiali FIFA 2006 (Italy)": {
-		"languages": ["It"]
+		"languages": ["It"],
+		"localName": "FIFA World Cup Germany 2006"
 	},
 	"Monochrome (Japan)": {
 		"languages": ["Ja"],
@@ -6968,7 +7193,8 @@
 		"languages": ["En", "Fr"]
 	},
 	"N Plus (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "N+"
 	},
 	"N Plus (USA)": {
 		"languages": ["En"]
@@ -7152,6 +7378,10 @@
 	"NBA Street Showdown (Europe) (En,Fr,De)": {
 		"languages": ["De", "En", "Fr"]
 	},
+	"NBA Street Showdown (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＮＢＡストリート　ショウダウン"
+	},
 	"NBA Street Showdown (USA)": {
 		"languages": ["En"]
 	},
@@ -7219,6 +7449,10 @@
 	"Nana - Subete wa Daimaou no Omichibiki (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ＮＡＮＡ　すべては大魔王のお導き！？"
+	},
+	"Nanatama - Chronicle of Dungeon Maker (Japan)": {
+		"languages": ["Ja"],
+		"localName": "七魂（ＮＡＮＡＴＡＭＡ）　～クロニクルオブダンジョンメーカー～"
 	},
 	"Nano Diver (Japan)": {
 		"languages": ["Ja"],
@@ -7317,7 +7551,7 @@
 	},
 	"Need for Speed - Carbon - Own the City (Korea)": {
 		"languages": ["Ko"],
-		"localName": "니드포스피드： 카본： 온더시티"
+		"localName": "니드포스피드 카본 온더시티"
 	},
 	"Need for Speed - Carbon - Own the City (USA)": {
 		"languages": ["En"]
@@ -7483,6 +7717,10 @@
 		"languages": ["Ja"],
 		"localName": "ニコリの数独ＬＩＴＥ　第三集"
 	},
+	"Nikoli no Sudoku Lite Daiyonshuu (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ニコリの数独ＬＩＴＥ　第四集"
+	},
 	"Ninja Katsugeki - Tenchu - Kurenai Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "忍者活劇　天誅　紅　Ｐｏｒｔａｂｌｅ"
@@ -7503,7 +7741,7 @@
 		"languages": ["Ja"],
 		"localName": "二世の契り　想い出の先へ"
 	},
-	"Nishimura Kyoutarou Travel Mystery - Akugyaku no Kisetsu - Tokyo ~ Nanki-Shirahama Renzoku Satsujin Jiken (Japan)": {
+	"Nishimura Kyoutarou Travel Mystery - Akugyaku no Kisetsu - Tokyo - Nanki-Shirahama Renzoku Satsujin Jiken (Japan)": {
 		"languages": ["Ja"],
 		"localName": "西村京太郎トラベルミステリー　悪逆の季節　東京～南紀白浜連続殺人事件"
 	},
@@ -7535,6 +7773,10 @@
 		"languages": ["Ja"],
 		"localName": "乃木坂春香の秘密　こすぷれ、はじめました♥　秘密のラジオ"
 	},
+	"Norn9 - Norn + Nonette (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＮＯＲＮ９　ノルン＋ノネット"
+	},
 	"Numpla & Oekaki Puzzle (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ナンプレ＆お絵かきパズル"
@@ -7552,10 +7794,12 @@
 		"localName": "Облачно, возможны осадки в виде фрикаделек"
 	},
 	"Obscure - The Aftermath (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "ObsCure - The Aftermath"
 	},
 	"Obscure - The Aftermath (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "ObsCure - The Aftermath"
 	},
 	"Off Road (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -7567,6 +7811,10 @@
 	"Oh Seoktae-ui Malhaneun Yeongeo (Korea) (Disc 2)": {
 		"languages": ["Ko"],
 		"localName": "오석태의 말하는 영어"
+	},
+	"Okashi na Shima no Peter Pan - Sweet Never Land (Japan)": {
+		"languages": ["Ja"],
+		"localName": "お菓子な島のピーターパン～Ｓｗｅｅｔ　Ｎｅｖｅｒ　Ｌａｎｄ～"
 	},
 	"Omerta - Chinmoku no Okite - The Legacy (Japan)": {
 		"languages": ["Ja"],
@@ -7584,7 +7832,7 @@
 		"languages": ["Ja"],
 		"localName": "ワンピース　ＲＯＭＡＮＣＥ　ＤＡＷＮ　冒険の夜明け"
 	},
-	"OneChanbara Special (Japan)": {
+	"Oneechanbara Special (Japan)": {
 		"languages": ["Ja"],
 		"localName": "お姉チャンバラ ＳＰＥＣＩＡＬ"
 	},
@@ -7609,8 +7857,8 @@
 	"Open Season (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "No", "Sv"]
 	},
-	"Open Season (Europe) (En,Fr,Es,Da)": {
-		"languages": ["Da", "En", "Es", "Fr"]
+	"Open Season (Europe) (En,Fr,Es,Nl)": {
+		"languages": ["En", "Es", "Fr", "Nl"]
 	},
 	"Open Season (USA) (En,Fr,Es,Nl)": {
 		"languages": ["En", "Es", "Fr", "Nl"]
@@ -7651,11 +7899,15 @@
 		"languages": ["Ja"],
 		"localName": "俺たちのサバゲー　ＰＯＲＴＡＢＬＥ"
 	},
+	"Oretachi no Sabage Versus (Japan)": {
+		"languages": ["Ja"],
+		"localName": "俺たちのサバゲー　ＶＥＲＳＵＳ"
+	},
 	"Otome wa Oanesama Boku ni Koi Shiteru Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "乙女はお姉さまに恋してる　Ｐｏｒｔａｂｌｅ"
 	},
-	"Otome-teki Koi Kakumei - Love Revo!! Portable (Japan)": {
+	"Otometeki Koi Kakumei - Love Revo!! Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "乙女的恋革命★ラブレボ！！　ポータブル"
 	},
@@ -7689,7 +7941,8 @@
 		"localName": "ＰＣ　Ｅｎｇｉｎｅ　Ｂｅｓｔ　Ｃｏｌｌｅｃｔｉｏｎ：　天外魔境コレクション"
 	},
 	"PDC World Championship Darts (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "PDC World Championship Darts 2008"
 	},
 	"PDC World Championship Darts (USA) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
@@ -7790,11 +8043,17 @@
 	"PQ2 - Practical Intelligence Quotient 2 (USA)": {
 		"languages": ["En"]
 	},
+	"PSP (PlayStation Portable) Go Bonus 3-Game DVD (USA) (Alt)": {
+		"languages": [],
+		"localName": "PSPgo 3-Game Bonus DVD ~ DVD Contenant 3 Jeux PSPgo en Bonus ~ DVD Gratis con 3 Juegos PSPgo"
+	},
 	"PSP (PlayStation Portable) Go Bonus 3-Game DVD (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "PSPgo 3-Game Bonus DVD ~ DVD Contenant 3 Jeux PSPgo en Bonus ~ DVD Gratis con 3 Juegos PSPgo"
 	},
 	"PSP (PlayStation Portable) Go Promotion Disc (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "PSP (PlayStation Portable) Go Promotional Disc"
 	},
 	"PSP Camera 01 (Japan)": {
 		"languages": [],
@@ -7808,17 +8067,20 @@
 		"languages": [],
 		"localName": "ＰＳＰ製造検査ＤＩＳＣ（１）"
 	},
-	"PSP System Best Buy Kiosk Disc 4 (USA)": {
+	"PSP System Best Buy Kiosk Disc #4 (USA)": {
 		"languages": ["En"]
 	},
-	"PSP System Kiosk Disc 1 (USA)": {
-		"languages": ["En"]
+	"PSP System Kiosk Disc #1 (USA)": {
+		"languages": ["En"],
+		"localName": "PSP Kiosk Disc #1"
 	},
-	"PSP System Kiosk Disc 3 - Yellow (USA)": {
-		"languages": ["En"]
+	"PSP System Kiosk Disc #3 - Yellow (USA)": {
+		"languages": ["En"],
+		"localName": "PSP Kiosk Disc #3"
 	},
-	"PSP System Kiosk Disc 4 (USA)": {
-		"languages": ["En"]
+	"PSP System Kiosk Disc #4 (USA)": {
+		"languages": ["En"],
+		"localName": "PSP Kiosk Disc #4"
 	},
 	"PSP System Software Update Disc Ver. 3.11 (Japan)": {
 		"languages": [],
@@ -7868,7 +8130,8 @@
 		"languages": ["It"]
 	},
 	"Page Zero (Europe) (En,Fr,De,Es,It) (Beta) (2009-02-20)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Comic Viewer Prototype Page Zero"
 	},
 	"Pangya - Fantasy Golf (USA)": {
 		"languages": ["En"]
@@ -7981,7 +8244,7 @@
 		"languages": ["Ja"],
 		"localName": "ペルソナ２　罰"
 	},
-	"Persona 2 - Tsumi - Innocent Sin (Japan)": {
+	"Persona 2 - Tsumi - Innocent Sin (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "ペルソナ２　罪"
 	},
@@ -8111,9 +8374,9 @@
 		"languages": ["Ko"],
 		"localName": "삐뽀사루 아카데미~아 -사고뭉치 능력평가 완전정복-"
 	},
-	"Piposaru Academia 2 - Aiai Saruge Janken Battle (Japan)": {
+	"Piposaru Academia 2 - Aiai Saruge Janken Battle! (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ピポサルアカデミ～ア２： あいあいサルゲ～ジャンケンバトル"
+		"localName": "ピポサルアカデミ～ア２　－あいあいサルゲ～ジャンケンバトル！－"
 	},
 	"Piposaru Get You P! (Korea)": {
 		"languages": ["Ko"],
@@ -8263,7 +8526,8 @@
 		"languages": ["En"]
 	},
 	"Practical IQ - Test Your Intelligence (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Practical I.Q."
 	},
 	"PriPia - Prince Pia Carrot (Japan)": {
 		"languages": ["Ja"],
@@ -8306,6 +8570,10 @@
 	"Princess Evangile Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "プリンセス　エヴァンジール　ＰＯＲＴＡＢＬＥ"
+	},
+	"Princess Frontier Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "プリンセス　フロンティア　ポータブル"
 	},
 	"Prinny - Can I Really Be the Hero (Europe) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -8491,6 +8759,9 @@
 	"Puzzle Quest - Challenge of the Warlords (USA)": {
 		"languages": ["En"]
 	},
+	"Puzzle Quest - Challenge of the Warlords (USA) (Beta) (2006-10-11)": {
+		"languages": ["En"]
+	},
 	"Puzzle Quest - Challenge of the Warlords (USA) (Demo)": {
 		"languages": ["En"]
 	},
@@ -8558,6 +8829,10 @@
 	"Rainbow Islands Evolution (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
+	"Rakuen Danshi (Japan)": {
+		"languages": ["Ja"],
+		"localName": "楽園男子"
+	},
 	"Ranshima Monogatari - Lair Land Story - Shoujo no Yakujou (Japan)": {
 		"languages": ["Ja"],
 		"localName": "蘭島物語　レアランドストーリー　少女の約定"
@@ -8614,6 +8889,10 @@
 	"Rei Chou Aniki (Japan)": {
 		"languages": ["Ja"],
 		"localName": "零・超兄貴"
+	},
+	"Reishiki Kanjou Sentouki - Seikuuou (Japan)": {
+		"languages": ["Ja"],
+		"localName": "零式艦上戦闘記　征空王"
 	},
 	"Remember 11 - The Age of Infinity (Japan)": {
 		"languages": ["Ja"],
@@ -8789,9 +9068,9 @@
 		"languages": ["Ja"],
 		"localName": "るろうに剣心　－明治剣客浪漫譚－　完醒"
 	},
-	"Rurouni Kenshin - Meiji Kenkaku Romantan Saisen (Japan)": {
+	"Rurouni Kenshin - Meiji Kenkaku Romantan Saisen (Japan, Asia)": {
 		"languages": ["Ja"],
-		"localName": "るろうに剣心−明治剣客浪漫譚−　再閃"
+		"localName": "るろうに剣心　−明治剣客浪漫譚−　再閃"
 	},
 	"Rush (USA)": {
 		"languages": ["En"]
@@ -8954,6 +9233,14 @@
 		"languages": ["Ja"],
 		"localName": "最後の約束の物語"
 	},
+	"Saikyou Shogi Bonanza (Japan)": {
+		"languages": ["Ja"],
+		"localName": "最強将棋　ＢＯＮＡＮＺＡ"
+	},
+	"Saikyou Toudai Shogi Deluxe (Japan)": {
+		"languages": ["Ja"],
+		"localName": "最強　東大将棋　デラックス"
+	},
 	"Saikyou Toudai Shougi Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "最強　東大将棋　ポータブル"
@@ -8993,9 +9280,9 @@
 	"Sampler Disc for PSP Vol. 1 (USA)": {
 		"languages": ["En"]
 	},
-	"Samurai Dou 2 Portable (Asia)": {
+	"Samurai Dou 2 Portable (Japan, Asia)": {
 		"languages": ["Ja"],
-		"localName": "侍道2ポータブル"
+		"localName": "侍道２ポータブル"
 	},
 	"Samurai Dou Portable (Japan)": {
 		"languages": ["Ja"],
@@ -9019,6 +9306,22 @@
 	"Samurai Warriors - State of War (USA)": {
 		"languages": ["En"]
 	},
+	"Sangoku Hime - Sangoku Ranse - Haten no Saihai (Japan)": {
+		"languages": ["Ja"],
+		"localName": "三極姫～三国乱世･覇天の采配～"
+	},
+	"Sangoku Hime 2 - Tenka Hatou - Shishi no Keishousha (Japan)": {
+		"languages": ["Ja"],
+		"localName": "三極姫２　～天下覇統・獅志の継承者～"
+	},
+	"Sangoku Rensenki - Omoidegaeshi - CS Edition (Japan) (Disc 1)": {
+		"languages": ["Ja"],
+		"localName": "三国恋戦記　～思いでがえし～　ＣＳ　Ｅｄｉｔｉｏｎ"
+	},
+	"Sangoku Rensenki - Omoidegaeshi - CS Edition (Japan) (Disc 2)": {
+		"languages": ["Ja"],
+		"localName": "三国恋戦記　～思いでがえし～　ＣＳ　Ｅｄｉｔｉｏｎ"
+	},
 	"Sangoku Rensenki - Otome no Heihou! (Japan) (Disc 1)": {
 		"languages": ["Ja"],
 		"localName": "三国恋戦記　～オトメの兵法！～"
@@ -9026,14 +9329,6 @@
 	"Sangoku Rensenki - Otome no Heihou! (Japan) (Disc 2)": {
 		"languages": ["Ja"],
 		"localName": "三国恋戦記　～オトメの兵法！～"
-	},
-	"Sangoku-hime - Sangoku Ranse - Haten no Saihai (Japan)": {
-		"languages": ["Ja"],
-		"localName": "三極姫～三国乱世・覇天の采配～"
-	},
-	"Sangoku-hime 2 - Tenka Hatou - Shishi no Keishousha (Japan)": {
-		"languages": ["Ja"],
-		"localName": "三極姫２　～天下覇統・獅志の継承者～"
 	},
 	"Sangokushi IX with Power-Up Kit (Japan)": {
 		"languages": ["Ja"],
@@ -9091,6 +9386,18 @@
 		"languages": ["Ja"],
 		"localName": "里見八犬伝～浜路姫之記～"
 	},
+	"Satomi Hakkenden - Murasamemaru no Ki (Japan)": {
+		"languages": ["Ja"],
+		"localName": "里見八犬伝　～村雨丸之記～"
+	},
+	"Scared Rider Xechs (Japan)": {
+		"languages": ["Ja"],
+		"localName": "スカーレッドライダーゼクス"
+	},
+	"Scared Rider Xechs - Stardust Lovers (Japan)": {
+		"languages": ["Ja"],
+		"localName": "スカーレッドライダーゼクス　スターダストラバーズ"
+	},
 	"Scarface - Money. Power. Respect. (Europe)": {
 		"languages": ["En"]
 	},
@@ -9113,7 +9420,7 @@
 	},
 	"School Wars - Sotsugyou Sensen (Japan)": {
 		"languages": ["Ja"],
-		"localName": "スクール・ウォーズ～卒業戦線～"
+		"localName": "スクール・ウォーズ　～卒業戦線～"
 	},
 	"Scooby-Doo! Qui Regarde Qui (France) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -9123,7 +9430,7 @@
 	},
 	"Scooby-Doo! Who's Watching Who (Europe) (Es,It)": {
 		"languages": ["Es", "It"],
-		"localName": "Scooby-Doo! Chi sta guardando chi- - Scooby-Doo! ¿Quién está mirando a quién-"
+		"localName": "Scooby-Doo! Chi sta guardando chi? / Scooby-Doo! ¿Quién está mirando a quién?"
 	},
 	"Scooby-Doo! Who's Watching Who (USA)": {
 		"languages": ["En"]
@@ -9243,6 +9550,26 @@
 		"languages": ["Ja"],
 		"localName": "戦国絵札遊戯　不如帰　大乱"
 	},
+	"Sengoku Hime - Senran ni Mau Otometachi (Japan) (v1.02)": {
+		"languages": ["Ja"],
+		"localName": "戦極姫　～戦乱に舞う乙女達～"
+	},
+	"Sengoku Hime - Senran ni Mau Otometachi (Japan) (v2.01)": {
+		"languages": ["Ja"],
+		"localName": "戦極姫　～戦乱に舞う乙女達～"
+	},
+	"Sengoku Hime 2 - Ran - Hyakka, Senran Tatsukaze no Gotoku (Japan)": {
+		"languages": ["Ja"],
+		"localName": "戦極姫２・嵐　～百華、戦乱辰風の如く～"
+	},
+	"Sengoku Hime 3 - Tenka o Kirisaku Hikari to Kage (Japan)": {
+		"languages": ["Ja"],
+		"localName": "戦極姫３　～天下を切り裂く光と影～"
+	},
+	"Sengoku Hime 4 - Souhahyakkei, Hana Mamoru Chikai (Japan)": {
+		"languages": ["Ja"],
+		"localName": "戦極姫４　～争覇百計、花守る誓い～"
+	},
 	"Sengoku Musou 3 Z Special (Japan)": {
 		"languages": ["Ja"],
 		"localName": "戦国無双３　Ｚ　Ｓｐｅｃｉａｌ"
@@ -9254,10 +9581,6 @@
 	"Sengoku Tenka Touitsu (Japan) (v2.00)": {
 		"languages": ["Ja"],
 		"localName": "戦国天下統一"
-	},
-	"Sengoku-hime - Senran ni Mau Otome-tachi (Japan)": {
-		"languages": ["Ja"],
-		"localName": "戦極姫　～戦乱に舞う乙女達～"
 	},
 	"Senjou no Valkyria 2 - Gallia Ouritsu Shikan Gakkou (Japan)": {
 		"languages": ["Ja"],
@@ -9339,7 +9662,7 @@
 	},
 	"Shin Master of Monsters Final EX - Mukunaru Nageki, Tenmei no Saika (Japan)": {
 		"languages": ["Ja"],
-		"localName": "真・マスターオブモンスターズ　Ｆｉｎａｌ　ＥＸ　～無垢なる嘆き、天冥の災禍～"
+		"localName": "真･マスターオブモンスターズ　Ｆｉｎａｌ　ＥＸ　～無垢なる嘆き､天冥の災禍～"
 	},
 	"Shin Megami Tensei - Devil Summoner (Japan, Asia)": {
 		"languages": ["Ja"],
@@ -9370,23 +9693,23 @@
 		"languages": ["Ja"],
 		"localName": "真・三國無双"
 	},
-	"Shin Sangoku Musou - Multi Raid (Japan)": {
-		"languages": ["Ja"],
-		"localName": "真・三國無双　ＭＵＬＴＩ　ＲＡＩＤ"
-	},
 	"Shin Sangoku Musou - Multi Raid (Japan) (Taikenban)": {
 		"languages": ["Ja"],
 		"localName": "真・三國無双　ＭＵＬＴＩ　ＲＡＩＤ"
 	},
-	"Shin Sangoku Musou - Multi Raid 2 (Japan)": {
+	"Shin Sangoku Musou - Multi Raid (Japan, Asia)": {
 		"languages": ["Ja"],
-		"localName": "真・三國無双マルチレイド２"
+		"localName": "真・三國無双　ＭＵＬＴＩ　ＲＡＩＤ"
 	},
 	"Shin Sangoku Musou - Multi Raid 2 (Japan) (Taikenban)": {
 		"languages": ["Ja"],
 		"localName": "真・三國無双　ＭＵＬＴＩ　ＲＡＩＤ　２"
 	},
-	"Shin Sangoku Musou 2nd Evolution (Japan)": {
+	"Shin Sangoku Musou - Multi Raid 2 (Japan, Asia)": {
+		"languages": ["Ja"],
+		"localName": "真・三國無双マルチレイド２"
+	},
+	"Shin Sangoku Musou 2nd Evolution (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "真・三國無双　２ｎｄ　Ｅｖｏｌｕｔｉｏｎ"
 	},
@@ -9406,9 +9729,9 @@
 		"languages": ["Ja"],
 		"localName": "真・三國無双６　Ｓｐｅｃｉａｌ"
 	},
-	"Shin Seiki Evangelion - Battle Orchestra Portable (Asia)": {
+	"Shin Seiki Evangelion - Battle Orchestra Portable (Japan, Asia)": {
 		"languages": ["Ja"],
-		"localName": "新世紀エヴァンゲリオン バトルオーケストラ PORTABLE"
+		"localName": "新世紀エヴァンゲリオン　バトルオーケストラ　ＰＯＲＴＡＢＬＥ"
 	},
 	"Shin Seiki Evangelion - Koutetsu no Girlfriend 2nd Portable (Japan)": {
 		"languages": ["Ja"],
@@ -9426,9 +9749,9 @@
 		"languages": ["Ja"],
 		"localName": "新世紀エヴァンゲリオン２　造られしセカイ　－ａｎｏｔｈｅｒ　ｃａｓｅｓ－"
 	},
-	"Shin Seiki GPX Cyber Formula VS (Japan)": {
+	"Shinigami Kagyou - Kaidan Romance (Japan)": {
 		"languages": ["Ja"],
-		"localName": "新世紀ＧＰＸサイバーフォーミュラ　ＶＳ"
+		"localName": "死神稼業　～怪談ロマンス～"
 	},
 	"Shinigami Shogyou - Kaidan Romance (Japan)": {
 		"languages": ["Ja"],
@@ -9473,6 +9796,10 @@
 		"languages": ["Ja"],
 		"localName": "忍道　焔"
 	},
+	"Shinsouban Clover no Kuni no Alice - Wonderful Wonder World (Japan)": {
+		"languages": ["Ja"],
+		"localName": "新装版クローバーの国のアリス　～Ｗｏｎｄｅｒｆｕｌ　Ｗｏｎｄｅｒ　Ｗｏｒｌｄ～"
+	},
 	"Shinsouban Heart no Kuni no Alice - Wonderful Wonder World (Japan)": {
 		"languages": ["Ja"],
 		"localName": "新装版ハートの国のアリス～Ｗｏｎｄｅｒｆｕｌ　Ｗｏｎｄｅｒ　Ｗｏｒｌｄ～"
@@ -9505,6 +9832,10 @@
 		"languages": ["Ja"],
 		"localName": "しろくまベルスターズ♪　ハッピーホリデーズ！"
 	},
+	"Shougi World Champion - Gekisashi Portable (Japan)": {
+		"languages": ["Ja"],
+		"localName": "将棋ワールドチャンピオン　激指ポータブル"
+	},
 	"Shougi ga Tsuyokunaru - Gekisashi - Jouseki Doujou (Japan)": {
 		"languages": ["Ja"],
 		"localName": "将棋が強くなる　激指　定跡道場"
@@ -9517,7 +9848,7 @@
 		"languages": ["Ja"],
 		"localName": "首都高バトル"
 	},
-	"Shutsugeki!! Otome-tachi no Senjou 2 - Amakakeru Shougeki no Kizuna (Japan)": {
+	"Shutsugeki!! Otometachi no Senjou 2 - Amakakeru Shougeki no Kizuna (Japan)": {
 		"languages": ["Ja"],
 		"localName": "出撃‼乙女たちの戦場２　～天翔ける衝撃の絆～"
 	},
@@ -9635,7 +9966,7 @@
 	"Simpsons Game, The (Asia)": {
 		"languages": ["En"]
 	},
-	"Simpsons Game, The (Europe)": {
+	"Simpsons Game, The (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Simpsons Game, The (USA)": {
@@ -9691,6 +10022,14 @@
 	"Skate Park City (Europe)": {
 		"languages": ["En"]
 	},
+	"Slotter Mania P - Mach Go Go Go III (Japan)": {
+		"languages": ["Ja"],
+		"localName": "スロッターマニアＰ　マッハＧｏＧｏＧｏⅢ"
+	},
+	"Slotter Mania P - SanSan HanaHana & SanSan Oasis (Japan)": {
+		"languages": ["Ja"],
+		"localName": "スロッターマニアＰ　サンサンハナハナ＆サンサンオアシス"
+	},
 	"Smart Bomb (USA)": {
 		"languages": ["En"]
 	},
@@ -9712,7 +10051,7 @@
 	},
 	"Snow Bound Land (Japan)": {
 		"languages": ["Ja"],
-		"localName": "スノウ　バウンド　ランド"
+		"localName": "スノウ・バウンド・ランド"
 	},
 	"Snow Portable (Japan)": {
 		"languages": ["Ja"],
@@ -9725,6 +10064,10 @@
 	"Sol Trigger (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ソールトリガー"
+	},
+	"Solfege - Sweet Harmony (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ソルフェージュ　～Ｓｗｅｅｔ　ｈａｒｍｏｎｙ～"
 	},
 	"Solomon's Ring - Chi no Shou (Japan)": {
 		"languages": ["Ja"],
@@ -9748,7 +10091,7 @@
 	"Sonic Rivals (USA)": {
 		"languages": ["En"]
 	},
-	"Sonic Rivals 2 (Europe) (En,Fr,De,Es,It)": {
+	"Sonic Rivals 2 (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Sonic Rivals 2 (USA)": {
@@ -9862,7 +10205,7 @@
 	},
 	"Spider-Man - Friend or Foe (Europe) (Fr,Es)": {
 		"languages": ["Es", "Fr"],
-		"localName": "Spider-Man - Allié Ou Ennemi - Spider-Man - Amigo o Enemigo"
+		"localName": "Spider-Man - Allié Ou Ennemi / Spider-Man - Amigo o Enemigo"
 	},
 	"Spider-Man - Friend or Foe (USA)": {
 		"languages": ["En"]
@@ -10044,7 +10387,8 @@
 		"languages": ["En"]
 	},
 	"Stealth + Wipeout Pure (Australia)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Stealth + WipEout Pure"
 	},
 	"Stealth + Wipeout Pure (Europe) (En,Es,It)": {
 		"languages": ["En", "Es", "It"],
@@ -10055,7 +10399,8 @@
 		"localName": "Stealth + WipEout Pure"
 	},
 	"Stealth + Wipeout Pure (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Stealth + WipEout Pure"
 	},
 	"Stealth feat. Wipeout Pure Stealth Edition (Japan)": {
 		"languages": ["Ja"],
@@ -10083,6 +10428,10 @@
 		"localName": "ステラ☆シアター　ポータブル"
 	},
 	"Sto-Mani - Strobe-Mania (Japan)": {
+		"languages": ["Ja"],
+		"localName": "スト☆マニ　～Ｓｔｒｏｂｅ☆Ｍａｎｉａ～"
+	},
+	"Sto-Mani - Strobe-Mania (Japan) (Shokai Seisanban)": {
 		"languages": ["Ja"],
 		"localName": "スト☆マニ　～Ｓｔｒｏｂｅ☆Ｍａｎｉａ～"
 	},
@@ -10120,7 +10469,7 @@
 	"Street Fighter Alpha 3 Max (USA)": {
 		"languages": ["En"]
 	},
-	"Street Fighter Zero 3 Double Upper (Japan)": {
+	"Street Fighter Zero 3 Double Upper (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "ストリートファイターＺＥＲＯ３　ダブルアッパー"
 	},
@@ -10154,7 +10503,8 @@
 		"localName": "ＳＵＤＯＫＵ　数独"
 	},
 	"Sudoku Coach (Australia)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Carol Vorderman's Sudoku"
 	},
 	"Suigetsu Portable (Japan)": {
 		"languages": ["Ja"],
@@ -10201,7 +10551,7 @@
 		"languages": ["Ja"],
 		"localName": "スーパーダンガンロンパ２　さよなら絶望学園"
 	},
-	"Super Fruit Fall (Europe) (En,Fr,De,Es,It)": {
+	"Super Fruit Fall (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Super Hind (Europe) (En,Fr,De,Es,It,Fi)": {
@@ -10241,6 +10591,10 @@
 	"Surf's Up (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
+	"Suzukaze no Melt - Days in the Sanctuary (Japan)": {
+		"languages": ["Ja"],
+		"localName": "涼風のメルト　－ｄａｙｓ　ｉｎ　ｔｈｅ　ｓａｎｃｔｕａｒｙ－"
+	},
 	"Suzumiya Haruhi no Tsuisou (Japan)": {
 		"languages": ["Ja"],
 		"localName": "涼宮ハルヒの追想"
@@ -10266,7 +10620,7 @@
 	},
 	"Sword Art Online - Infinity Moment (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ソードアート・オンライン　－インフィニティ・モーメント－"
+		"localName": "ソードアート･オンライン　－インフィニティ･モーメント－"
 	},
 	"Syphon Filter - Dark Mirror (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -10296,8 +10650,9 @@
 		"languages": [],
 		"localName": "システムソフトウェアアップデート Ｖｅｒ． ３．７３"
 	},
-	"TMNT (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+	"TMNT (Europe, Australia) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "TMNT - Teenage Mutant Ninja Turtles"
 	},
 	"TMNT (USA)": {
 		"languages": []
@@ -10360,6 +10715,10 @@
 		"languages": ["Ja"],
 		"localName": "太閤立志伝Ⅴ"
 	},
+	"Taishou Kitan (Japan)": {
+		"languages": ["Ja"],
+		"localName": "大正鬼譚"
+	},
 	"Taishou Kitan - Kotonoha Sakura (Japan)": {
 		"languages": ["Ja"],
 		"localName": "大正鬼譚　～言ノ葉櫻～"
@@ -10368,7 +10727,7 @@
 		"languages": ["Ja"],
 		"localName": "大正メビウスライン　Ｐｏｒｔａｂｌｅ"
 	},
-	"Taishou Yakyuu Musume. - Otome-tachi no Seishun Nikki (Japan)": {
+	"Taishou Yakyuu Musume. - Otometachi no Seishun Nikki (Japan)": {
 		"languages": ["Ja"],
 		"localName": "大正野球娘。～乙女達乃青春日記～"
 	},
@@ -10381,6 +10740,10 @@
 	"Taito Memories Pocket (Japan)": {
 		"languages": ["Ja"],
 		"localName": "タイトーメモリーズ　ポケット"
+	},
+	"Takuyo Mix Box - First Anniversary (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＴＡＫＵＹＯ　ＭＩＸ　ＢＯＸ　～ファーストアニバーサリー～"
 	},
 	"Tales of Destiny 2 (Japan)": {
 		"languages": ["Ja"],
@@ -10488,6 +10851,14 @@
 		"languages": ["En", "Ja"],
 		"localName": "ＴａｌｋＭａｎ式　しゃべリンガル英会話　ｆｏｒ　Ｋｉｄｓ！"
 	},
+	"Tama-Run (Japan)": {
+		"languages": ["Ja"],
+		"localName": "タマラン"
+	},
+	"Tamayura - Mitama Okuri no Uta (Japan)": {
+		"languages": ["Ja"],
+		"localName": "魂響　～御霊送りの詩～"
+	},
 	"Tantei Jinguuji Saburou - Hai to Diamond (Japan)": {
 		"languages": ["Ja"],
 		"localName": "探偵　神宮寺三郎　灰とダイヤモンド"
@@ -10504,6 +10875,10 @@
 		"languages": ["Ja"],
 		"localName": "たんていぶ　 ＴＨＥ ＤＥＴＥＣＴＩＶＥ ＣＬＵＢ －暗号と密室と怪人と－"
 	},
+	"Tanteibu - The Detective Club - Haibu to Kaiga to Bakudan to (Japan)": {
+		"languages": ["Ja"],
+		"localName": "たんていぶ　 ＴＨＥ ＤＥＴＥＣＴＩＶＥ ＣＬＵＢ －廃部と絵画と爆弾と－"
+	},
 	"Tanteibu - The Detective Club - Tantei to Yuurei to Kaitou to (Japan)": {
 		"languages": ["Ja"],
 		"localName": "たんていぶ　 ＴＨＥ ＤＥＴＥＣＴＩＶＥ ＣＬＵＢ －探偵と幽霊と怪盗と－"
@@ -10511,6 +10886,10 @@
 	"Tasogare no Sinsemilla Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "黄昏のシンセミア　Ｐｏｒｔａｂｌｅ"
+	},
+	"Tasogaredoki - Kaidan Romance (Japan)": {
+		"languages": ["Ja"],
+		"localName": "黄昏時～怪談ロマンス～"
 	},
 	"Te to Te Try On! Tropical (Japan)": {
 		"languages": ["Ja"],
@@ -10552,8 +10931,7 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Tekken 6 (Asia) (En,Ja,Fr,De,Es,It,Ko,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Ru"],
-		"localName": "철권６"
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Ru"]
 	},
 	"Tekken 6 (Europe) (En,Ja,Fr,De,Es,It,Ko,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Ru"]
@@ -10583,10 +10961,6 @@
 	"Tenchi no Mon (Japan) (Taikenban)": {
 		"languages": ["Ja"],
 		"localName": "天地の門"
-	},
-	"Tenchi no Mon 2 - Busouden (Asia)": {
-		"languages": ["Zh"],
-		"localName": "天地之門2 武雙傳"
 	},
 	"Tenchi no Mon 2 - Busouden (Japan)": {
 		"languages": ["Ja"],
@@ -10623,7 +10997,11 @@
 	},
 	"Tenshin Ranman - Happy Go Lucky!! (Japan)": {
 		"languages": ["Ja"],
-		"localName": "天神乱漫　Ｈａｐｐｙ　Ｇｏ　Ｌｕｃｋｙ！！"
+		"localName": "天神乱漫　Ｈａｐｐｙ　ＧＯ　Ｌｕｃｋｙ！！"
+	},
+	"Tenshin Ranman - Happy Go Lucky!! (Japan) (Genteiban)": {
+		"languages": ["Ja"],
+		"localName": "天神乱漫　Ｈａｐｐｙ　ＧＯ　Ｌｕｃｋｙ！！"
 	},
 	"Test Drive Unlimited (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -10656,6 +11034,10 @@
 	"Tiandi Zhi Men (Asia)": {
 		"languages": ["Zh"],
 		"localName": "天地之門"
+	},
+	"Tiandi Zhi Men 2 - Wushuang Chuan (Asia)": {
+		"languages": ["Zh"],
+		"localName": "天地之門2 武雙傳"
 	},
 	"Tiger & Bunny - Hero's Day (Japan)": {
 		"languages": ["Ja"],
@@ -10926,7 +11308,7 @@
 	},
 	"Transformers - Revenge of the Fallen (Europe) (Es,It)": {
 		"languages": ["Es", "It"],
-		"localName": "Transformers - La Vendetta del Caduto - Transformers - La Venganza de los Caídos"
+		"localName": "Transformers - La Vendetta del Caduto / Transformers - La Venganza de los Caídos"
 	},
 	"Transformers - Revenge of the Fallen (Korea)": {
 		"languages": ["En"],
@@ -11077,6 +11459,14 @@
 		"languages": ["Ja"],
 		"localName": "海腹川背Ｐｏｒｔａｂｌｅ"
 	},
+	"Umineko no Naku Koro ni Portable 1 (Japan)": {
+		"languages": ["Ja"],
+		"localName": "うみねこのなく頃に　Ｐｏｒｔａｂｌｅ　１"
+	},
+	"Umineko no Naku Koro ni Portable 2 (Japan)": {
+		"languages": ["Ja"],
+		"localName": "うみねこのなく頃に　Ｐｏｒｔａｂｌｅ　２"
+	},
 	"UnchainBlades EXXiV (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アンチェインブレイズ　エクシヴ"
@@ -11117,7 +11507,7 @@
 	},
 	"Updater Test A0304 - Game (w) 1.50 + Updater (0304) 9999-9.99 (Japan)": {
 		"languages": [],
-		"localName": "アップデータテストＡ０３０４：ゲーム（ｗ）１．５０＋アップデータ（０３０４）９９９９－９．９９"
+		"localName": "アップデータテストＡ０３０４：ゲーム（ｗ）１．５０＋アップデータ（０３０４）９９９９／９．９９"
 	},
 	"Urakata Hakuouki (Japan)": {
 		"languages": ["Ja"],
@@ -11328,6 +11718,10 @@
 	},
 	"WWE SmackDown vs. Raw 2007 (Europe)": {
 		"languages": ["En"]
+	},
+	"WWE SmackDown vs. Raw 2007 (Japan)": {
+		"languages": [],
+		"localName": "ＷＷＥ　２００７　ＳｍａｃｋＤｏｗｎ　ｖｓ　Ｒａｗ"
 	},
 	"WWE SmackDown vs. Raw 2007 (Korea)": {
 		"languages": ["En"],
@@ -11544,22 +11938,28 @@
 		"languages": ["En"]
 	},
 	"Wipeout Pulse (Asia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "WipEout Pulse"
 	},
 	"Wipeout Pulse (Europe) (En,Fr,De,Es,It) (Beta) (v0.02) (2007-05-31)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "WipEout Pulse"
 	},
 	"Wipeout Pulse (Europe) (En,Fr,De,Es,It) (Beta) (v0.07) (2007-08-31)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "WipEout Pulse"
 	},
 	"Wipeout Pulse (Europe, Australia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "WipEout Pulse"
 	},
 	"Wipeout Pulse (USA) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "WipEout Pulse"
 	},
 	"Wipeout Pulse (USA) (En,Fr,De,Es,It) (Beta) (2007-11-27)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "WipEout Pulse"
 	},
 	"Wipeout Pure (Asia) (En,Ja)": {
 		"languages": ["En", "Ja"]
@@ -11589,10 +11989,12 @@
 		"localName": "와이프아웃 퓨어"
 	},
 	"Wipeout Pure (USA) (En,Fr,Es) (v1.04)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "WipEout Pure"
 	},
 	"Wipeout Pure (USA) (En,Fr,Es) (v2.00)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "WipEout Pure"
 	},
 	"Wizardry Empire III - Haou no Keifu (Japan)": {
 		"languages": ["Ja"],
@@ -11647,7 +12049,8 @@
 		"languages": ["En"]
 	},
 	"World Series of Poker 2008 - Battle for the Bracelets (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "World Series of Poker 2008 - The Official Video Game - Battle for the Bracelets"
 	},
 	"World Snooker Challenge 2005 (Europe)": {
 		"languages": ["En"]
@@ -11769,7 +12172,8 @@
 		"languages": ["De"]
 	},
 	"X-Men Legends II - Rise of Apocalypse (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "X-Men Legends 2 - Rise of Apocalypse"
 	},
 	"X-Men Origins - Wolverine (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -11853,6 +12257,10 @@
 	"Yoake Mae yori Ruriiro na Portable (Japan)": {
 		"languages": ["Ja"],
 		"localName": "夜明け前より瑠璃色な　ＰＯＲＴＡＢＬＥ"
+	},
+	"Yoiyo Mori no Hime (Japan)": {
+		"languages": ["Ja"],
+		"localName": "宵夜森ノ姫"
 	},
 	"Youkoso Hitsuji-Mura Portable (Japan)": {
 		"languages": ["Ja"],
@@ -11949,7 +12357,7 @@
 	"Yu-Gi-Oh! GX - Tag Force 2 (Europe) (En,Fr,De,Es,It) (v2.00)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Yu-Gi-Oh! GX - Tag Force 2 (USA)": {
+	"Yu-Gi-Oh! GX - Tag Force 2 (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"Yu-Gi-Oh! GX - Tag Force 3 (Europe) (En,Fr,De,Es,It)": {
@@ -11978,12 +12386,16 @@
 	"Z.H.P. - Unlosing Ranger vs. Darkdeath Evilman (USA) (En,Ja)": {
 		"languages": ["En", "Ja"]
 	},
-	"Zendoku (Europe) (En,Fr,De,Es,It)": {
+	"Zendoku (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Zero Pilot - Daisanji Sekai Taisen 1946 (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ＺＥＲＯ ＰＩＬＯＴ 第三次世界大戦 １９４６"
+	},
+	"Zero Shiki Kanjou Sentouki Ni (Japan)": {
+		"languages": [],
+		"localName": "零式艦上戦闘記　弐"
 	},
 	"Zettai Hero Kaizou Keikaku (Japan, Korea)": {
 		"languages": ["Ja"],
@@ -12000,6 +12412,10 @@
 	"Zettai Zetsumei Toshi 3 - Kowareyuku Machi to Kanojo no Uta (Japan) (v2.00)": {
 		"languages": ["Ja"],
 		"localName": "絶体絶命都市３　～壊れゆく街と彼女の歌～"
+	},
+	"Zhen Sanguo Wushuang - Multi Raid 2 (Asia)": {
+		"languages": ["Zh"],
+		"localName": "真・三國無雙　ＭＵＬＴＩ　ＲＡＩＤ　２"
 	},
 	"Zhuo Hou La - Hou Zi Ai Zuo Zhan (Asia)": {
 		"languages": ["Zh"],

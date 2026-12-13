@@ -40,6 +40,17 @@ should not be manually updated. If the sources stop updating, then so will these
 Metadata files are auto-generated from the Redump and No-Intro databases, and shouldn't be
 manually updated. The metadata is regenerated whenever I have time to refresh it.
 
+The Redump files come from the [SQLite database export](https://redump.info/) with
+[scripts/get_redump_metadata.py](scripts/get_redump_metadata.py). No DAT zips are needed:
+the DAT game names are rebuilt from the database columns, including the filename sanitizer
+rules and the language parenthetical, validated disc-id-by-disc-id against the current
+Sony - PlayStation DAT.
+
+```sh
+uv run scripts/get_redump_metadata.py --db redump-discs.sqlite --system PSX
+uv run scripts/get_redump_metadata.py --db redump-discs.sqlite --all
+```
+
 If there's an error in the metadata and you're sure that the metadata in this repository
 isn't just out of date, don't submit a PR. Instead, report the issue upstream to the
 relevant group:

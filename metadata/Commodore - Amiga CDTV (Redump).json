@@ -11,19 +11,14 @@
 	"17 Bit - Continuation Disc (Europe)": {
 		"languages": ["En"]
 	},
+	"17 Bit - Continuation Disc (Europe) (Alt)": {
+		"languages": []
+	},
 	"AMOS PD (UK)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "The Official AMOS PD Library for Amiga CD"
 	},
 	"Advanced Military Systems (Europe)": {
-		"languages": ["En"]
-	},
-	"Almathera Clipart & Fonts CD, The (Europe)": {
-		"languages": ["En"]
-	},
-	"Almathera Comms & Networking CD (Europe)": {
-		"languages": ["En"]
-	},
-	"Almathera Photo Library CD, The (Europe)": {
 		"languages": ["En"]
 	},
 	"American Heritage - Illustrated Encyclopedic Dictionary - 1991a Edition (USA)": {
@@ -42,22 +37,20 @@
 		"languages": ["En"]
 	},
 	"CDPD 1 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "CDPD"
 	},
 	"CDPD 1 (Europe) (CD32 Compatible)": {
-		"languages": ["En"]
-	},
-	"CDPD 1 (Europe) (Rerelease)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "CDPD"
 	},
 	"CDPD 2 (Europe)": {
-		"languages": ["En"]
-	},
-	"CDPD 2 (Europe) (Rerelease)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "CDPD II"
 	},
 	"CDPD 3 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "CDPD III"
 	},
 	"CDTV Demo Disc (Europe) (Disc 1) (Amiga CD Psygnosis Demo)": {
 		"languages": ["En"]
@@ -74,7 +67,7 @@
 	"Classic Board Games (Europe) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Curse of RA, The (Germany)": {
+	"Curse of Ra, The (Germany)": {
 		"languages": ["En"]
 	},
 	"Defender of the Crown (Europe)": {
@@ -86,23 +79,32 @@
 	"Defender of the Crown II (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Demo 1 (Europe)": {
-		"languages": ["En"]
-	},
 	"Demo Collection for Amiga CDTV, The (Europe) (Black Disc)": {
 		"languages": ["En"]
 	},
 	"Demo II - Amiga Public Domain Collection (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Demo II - Public Domain Collection for CDTV"
 	},
 	"Deutschland Kompakt (Germany)": {
 		"languages": ["De"]
 	},
+	"Electric Crayon - All Dogs Go to Heaven (USA)": {
+		"languages": ["En"],
+		"localName": "All Dogs Go to Heaven - Talking Electric Crayon"
+	},
+	"Enciclopedia Elettronica Multimediale Grolier - Edizione 1996 (Italy)": {
+		"languages": []
+	},
 	"Fantastic Voyage (USA)": {
 		"languages": ["En"]
 	},
-	"Games & Goodies (UK)": {
+	"Fractal Universe (Europe)": {
 		"languages": []
+	},
+	"Games & Goodies (UK)": {
+		"languages": [],
+		"localName": "Games 3 - Games & Goodies"
 	},
 	"Garden Fax - Fruits, Vegetables & Herbs (USA)": {
 		"languages": ["En"]
@@ -119,11 +121,9 @@
 	"Hutchinson Encyclopedia, The (Europe)": {
 		"languages": ["En"]
 	},
-	"Illustrated Works of Shakespeare (Europe)": {
-		"languages": ["En"]
-	},
 	"Insight Dinosaurs (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Optonica Presents - Insight Dinosaurs"
 	},
 	"Insight Technology (Europe)": {
 		"languages": ["En"]
@@ -143,13 +143,14 @@
 	"New Basics Electronic Cookbook, The - 1991a Edition (USA)": {
 		"languages": ["En"]
 	},
-	"Now That's What I Call Games (UK)": {
+	"North Polar Expedition (Europe)": {
 		"languages": []
 	},
-	"Pandora's CD (Europe)": {
-		"languages": ["En"]
+	"Now That's What I Call Games (UK)": {
+		"languages": [],
+		"localName": "Games 1 - Now That's What I Call Games"
 	},
-	"Pandora's CD (Europe) (Alt)": {
+	"Pandora's CD (Europe)": {
 		"languages": ["En"]
 	},
 	"Prehistorik (Europe)": {
@@ -168,9 +169,6 @@
 		"languages": ["En"]
 	},
 	"Team Yankee (Europe)": {
-		"languages": ["En"]
-	},
-	"Team Yankee (Europe) (Ten on Ten)": {
 		"languages": ["En"]
 	},
 	"Time Table of History - Business, Politics & Media - 1991a Edition (USA)": {
@@ -197,8 +195,8 @@
 	"Will Bridge Vol. 1 - Initiation aux Encheres - Practice (France)": {
 		"languages": ["En"]
 	},
-	"World Vista (Europe)": {
-		"languages": ["En"]
+	"World Vista (USA)": {
+		"languages": []
 	},
 	"Wrath of the Demon (USA)": {
 		"languages": ["En"]

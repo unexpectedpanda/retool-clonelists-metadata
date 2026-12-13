@@ -193,6 +193,10 @@
 	"Agent Hugo - Lemoon Twist (Scandinavia) (En,Sv,No,Da,Fi)": {
 		"languages": ["Da", "En", "Fi", "No", "Sv"]
 	},
+	"Aging Disc RVL Ver. 2.0 Hard Coating (Japan)": {
+		"languages": ["En"],
+		"localName": "エージングディスク　ＲＶＬ　Ｖｅｒ．　２．０　ハードコーティング"
+	},
 	"Akko de Pon! Ikasama Hourou-ki (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アッコでポン！～イカサマ放浪記～"
@@ -208,7 +212,8 @@
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
 	},
 	"Alan Hansen's Sports Challenge (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Sports Challenge"
 	},
 	"Alien Monster Bowling League (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -328,10 +333,10 @@
 	"Animal Crossing - City Folk (USA, Asia) (En,Fr,Es) (Rev 1)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It)": {
+	"Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Animal Crossing - Let's Go to the City (Europe) (En,Fr,De,Es,It) (Rev 1)": {
+	"Animal Crossing - Let's Go to the City (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Animal Kingdom - Wildlife Expedition (USA)": {
@@ -474,7 +479,8 @@
 		"languages": ["En"]
 	},
 	"Auto Erase Disc (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Auto Delete Disc"
 	},
 	"Baby and Me (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -522,7 +528,7 @@
 	"Bakugan - Battle Brawlers (Europe) (En,Fr,De,Es,It,Nl,Sv)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Sv"]
 	},
-	"Bakugan - Battle Brawlers (Europe) (En,Fr,De,Es,It,Nl,Sv) (Toys R Us)": {
+	"Bakugan - Battle Brawlers (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv) (Toys R Us)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Sv"]
 	},
 	"Bakugan - Battle Brawlers (USA) (En,Fr)": {
@@ -723,7 +729,7 @@
 	"Ben 10 - Alien Force (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Ben 10 - Alien Force - Vilgax Attacks (Europe) (En,Fr,De,Es,It)": {
+	"Ben 10 - Alien Force - Vilgax Attacks (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Ben 10 - Alien Force - Vilgax Attacks (USA) (En,Fr,Es)": {
@@ -765,7 +771,7 @@
 	"Ben 10 - Ultimate Alien - Cosmic Destruction (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Benjamin Bluemchen - Toeroeoeoe im Zoo (Germany)": {
+	"Benjamin Blumchen - Torooo im Zoo (Germany)": {
 		"languages": ["De"]
 	},
 	"Bermuda Triangle (Europe) (En,Fr,De,Es,It)": {
@@ -795,7 +801,7 @@
 	"Bienvenue chez les Ch'tis (France)": {
 		"languages": ["Fr"]
 	},
-	"Big Beach Sports (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Big Beach Sports (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Big Beach Sports (USA) (En,Fr,Es)": {
@@ -810,7 +816,7 @@
 	"Big Brain Academy - Wii Degree (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Big Brain Academy for Wii (Europe) (En,Fr,De,Es,It)": {
+	"Big Brain Academy for Wii (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Big Buck Hunter Pro (USA)": {
@@ -883,7 +889,7 @@
 	},
 	"Biohazard - The Darkside Chronicles (Japan)": {
 		"languages": ["Ja"],
-		"localName": "バイオハザード　－　ダークサイド・クロニクルズ"
+		"localName": "バイオハザード　／　ダークサイド・クロニクルズ"
 	},
 	"Biohazard - The Darkside Chronicles (Korea)": {
 		"languages": ["Ko"],
@@ -1043,7 +1049,7 @@
 	"Boogie (USA) (Beta) (2007-07-02)": {
 		"languages": []
 	},
-	"Boogie (USA) (En,Fr,Es)": {
+	"Boogie (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Boogie SuperStar (Europe) (En,Fr,De,Es,It,Nl)": {
@@ -1072,7 +1078,7 @@
 	"Boom Blox (USA) (En,Fr,Es) (Demo)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Boom Blox Bash Party (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Boom Blox Bash Party (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Boom Blox Bash Party (USA) (En,Fr,Es)": {
@@ -1349,7 +1355,8 @@
 		"languages": ["En"]
 	},
 	"Call of Duty - Modern Warfare - Reflex (Europe) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "Call of Duty - Modern Warfare - Reflex Edition"
 	},
 	"Call of Duty - Modern Warfare - Reflex (Europe) (Es,It)": {
 		"languages": ["Es", "It"]
@@ -1406,7 +1413,7 @@
 	"Call of Duty 3 (Germany)": {
 		"languages": ["De"]
 	},
-	"Call of Duty 3 (UK)": {
+	"Call of Duty 3 (UK, Australia)": {
 		"languages": ["En"]
 	},
 	"Call of Duty 3 (USA)": {
@@ -1459,8 +1466,9 @@
 		"languages": ["Ja"],
 		"localName": "キャプテン★レインボー"
 	},
-	"Carnival Funfair Games (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	"Carnival Funfair Games (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Carnival Games"
 	},
 	"Carnival Games (USA)": {
 		"languages": ["En"]
@@ -1471,7 +1479,7 @@
 	"Carnival Games (USA) (Rev 2)": {
 		"languages": ["En"]
 	},
-	"Carnival Games - MiniGolf (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Carnival Games - MiniGolf (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Carnival Games - MiniGolf (USA) (En,Fr,Es)": {
@@ -1550,7 +1558,7 @@
 	"Championship Foosball (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Chaos a la Maison (France)": {
+	"Chaos a la maison (France)": {
 		"languages": ["Fr"]
 	},
 	"Chaotic - Shadow Warriors (USA) (En,Fr)": {
@@ -1658,7 +1666,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Circus Games (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Family Fest Presents Circus Games"
 	},
 	"City Builder (USA)": {
 		"languages": ["En"]
@@ -1717,14 +1726,15 @@
 	"Code Lyoko - Quest for Infinity (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Code de la Route (France)": {
+	"Code de la route (France)": {
 		"languages": ["Fr"]
 	},
 	"Cold Stone Creamery - Scoop It Up (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Colin McRae - Dirt 2 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Colin McRae - DiRT 2"
 	},
 	"Combat of Giants - Dinosaurs Strike (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
@@ -1822,7 +1832,7 @@
 	"Cranium Kabookii (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Crash - Mind over Mutant (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Crash - Mind over Mutant (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Crash - Mind over Mutant (Scandinavia) (En,Sv,No,Da,Fi)": {
@@ -1882,7 +1892,8 @@
 		"languages": ["En"]
 	},
 	"Crazy Quiz! (Europe) (En,Fr,De,Es)": {
-		"languages": ["De", "En", "Es", "Fr"]
+		"languages": ["De", "En", "Es", "Fr"],
+		"localName": "Crazy Quiz! Are You Crazy Enough?"
 	},
 	"Create (Europe) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
@@ -2073,24 +2084,29 @@
 	"Dawn of Discovery (USA)": {
 		"languages": ["En"]
 	},
-	"De Blob (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	"De Blob (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "de Blob"
 	},
 	"De Blob (Scandinavia) (En,Sv,No,Da,Fi)": {
-		"languages": ["Da", "En", "Fi", "No", "Sv"]
+		"languages": ["Da", "En", "Fi", "No", "Sv"],
+		"localName": "de Blob"
 	},
 	"De Blob (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "de Blob"
 	},
 	"De Blob - Color Revolution (Korea)": {
 		"languages": ["Ko"],
 		"localName": "더 블랍 - 컬러 레볼루션"
 	},
 	"De Blob 2 (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "de Blob 2"
 	},
 	"De Blob 2 (USA) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "de Blob 2"
 	},
 	"Dead Rising - Chop Till You Drop (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -2127,7 +2143,7 @@
 	"Deal or No Deal (USA)": {
 		"languages": ["En"]
 	},
-	"Deal or No Deal - Der Banker schlaegt zurueck (Germany)": {
+	"Deal or No Deal - Der Banker schlagt zuruck (Germany)": {
 		"languages": ["De"]
 	},
 	"Deal or No Deal - Special Edition (USA) (En,Fr,Es)": {
@@ -2148,11 +2164,11 @@
 	},
 	"Deca Sporta - Wiiro Jeulgineun Sports 10 Jongmok! (Korea)": {
 		"languages": ["Ko"],
-		"localName": "데카스포르타 Wii로 즐기는 스포츠 '10'종목!"
+		"localName": "데카스포르타 Wii로 즐기는 스포츠 \"10\"종목!"
 	},
 	"Deca Sporta - Wiiro Jeulgineun Sports 10 Jongmok! (Korea) (Rev 1)": {
 		"languages": ["Ko"],
-		"localName": "데카스포르타 Wii로 즐기는 스포츠 '10'종목!"
+		"localName": "데카스포르타 Wii로 즐기는 스포츠 \"10\"종목!"
 	},
 	"Deca Sporta 2 - Wii de Sports 10 Shumoku! (Japan)": {
 		"languages": ["Ja"],
@@ -2270,7 +2286,8 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Dirt 2 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "DiRT 2"
 	},
 	"Disaster - Day of Crisis (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -2302,7 +2319,8 @@
 		"languages": ["Da", "En", "No", "Sv"]
 	},
 	"Disney Bolt (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Walt Disney Pictures Bolt"
 	},
 	"Disney Channel - All Star Party (Europe) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
@@ -2334,7 +2352,7 @@
 	"Disney Epic Mickey (USA) (Demo)": {
 		"languages": ["En"]
 	},
-	"Disney Epic Mickey (USA) (En,Fr,Es)": {
+	"Disney Epic Mickey (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Disney Epic Mickey - Mickey Mouse to Mahou no Fude (Japan)": {
@@ -2362,7 +2380,8 @@
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Disney G-Force (Europe) (De,It)": {
-		"languages": ["De", "It"]
+		"languages": ["De", "It"],
+		"localName": "Disney G-Force - Agenten mit Biss / Disney G-Force - Superspie in Missione"
 	},
 	"Disney G-Force (Europe) (En,Fr,Es,Nl)": {
 		"languages": ["En", "Es", "Fr", "Nl"]
@@ -2376,9 +2395,6 @@
 	},
 	"Disney G-Force (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
-	},
-	"Disney Guilty Party - Mystery Fun for Everyone! (USA)": {
-		"languages": ["En"]
 	},
 	"Disney Hannah Montana - Spotlight World Tour (Europe) (En,De,Es)": {
 		"languages": ["De", "En", "Es"]
@@ -2411,7 +2427,7 @@
 		"languages": ["Ja"],
 		"localName": "ハイスクール・ミュージカル　ＤＡＮＣＥ！"
 	},
-	"Disney Infinity (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Disney Infinity (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Disney Infinity (Scandinavia) (En,Sv,No,Da,Fi)": {
@@ -2513,7 +2529,8 @@
 		"languages": ["Da", "En", "No", "Sv"]
 	},
 	"Disney Sing It - High School Musical 3 - Senior Year (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Disney Sing It - Disney High School Musical 3 - Senior Year"
 	},
 	"Disney Sing It - Party Hits (Europe) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
@@ -2556,29 +2573,36 @@
 		"localName": "ディズニー・シンク　早押しクイズ"
 	},
 	"Disney Think Fast (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Disney Th!nk Fast"
 	},
 	"Disney Think Fast (Europe) (Es,It)": {
-		"languages": ["Es", "It"]
+		"languages": ["Es", "It"],
+		"localName": "Disney Th!nk Fast"
 	},
 	"Disney Think Fast (Russia)": {
 		"languages": ["Ru"],
 		"localName": "Disney ОТВЕЧАЙ НЕ ЗЕВАЙ"
 	},
 	"Disney Think Fast (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Disney TH!NK Fast"
 	},
 	"Disney Think Fast - The Quiz Game (Europe) (Fr,Nl)": {
-		"languages": ["Fr", "Nl"]
+		"languages": ["Fr", "Nl"],
+		"localName": "Disney Th!nk Fast"
 	},
 	"Disney Tron - Evolution - Battle Grids (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Disney TRON - Evolution - Battle Grids"
 	},
 	"Disney Tron - Evolution - Battle Grids (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Disney TRON - Evolution - Battle Grids"
 	},
 	"Disney Tron - Evolution - Battle Grids (USA) (En,Fr,Es) (Championship Edition)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Disney TRON - Evolution - Battle Grids"
 	},
 	"Disney Universe (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
@@ -2617,7 +2641,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Disney-Pixar Brave (Scandinavia) (En,Sv,No,Da)": {
-		"languages": ["Da", "En", "No", "Sv"]
+		"languages": ["Da", "En", "No", "Sv"],
+		"localName": "Brave - The Video Game"
 	},
 	"Disney-Pixar Brave (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
@@ -2629,11 +2654,11 @@
 	"Disney-Pixar Cars (Europe) (De,It)": {
 		"languages": ["De", "It"]
 	},
-	"Disney-Pixar Cars (Europe) (En,Es)": {
-		"languages": ["En", "Es"]
-	},
 	"Disney-Pixar Cars (Europe) (Fr,Nl)": {
 		"languages": ["Fr", "Nl"]
+	},
+	"Disney-Pixar Cars (Europe, Australia) (En,Es)": {
+		"languages": ["En", "Es"]
 	},
 	"Disney-Pixar Cars (Japan)": {
 		"languages": ["Ja"],
@@ -2643,13 +2668,14 @@
 		"languages": ["En", "Es"]
 	},
 	"Disney-Pixar Cars - Mater-National Championship (Europe) (De,It)": {
-		"languages": ["De", "It"]
-	},
-	"Disney-Pixar Cars - Mater-National Championship (Europe) (En,Es)": {
-		"languages": ["En", "Es"]
+		"languages": ["De", "It"],
+		"localName": "Disney/Pixar Cars - Hook International / Disney/Pixar Cars - Motori Ruggenti - La Coppa Internazionale di Carl Attrezzi"
 	},
 	"Disney-Pixar Cars - Mater-National Championship (Europe) (Fr,Nl)": {
 		"languages": ["Fr", "Nl"]
+	},
+	"Disney-Pixar Cars - Mater-National Championship (Europe, Australia) (En,Es)": {
+		"languages": ["En", "Es"]
 	},
 	"Disney-Pixar Cars - Mater-National Championship (USA) (Beta)": {
 		"languages": []
@@ -2657,11 +2683,11 @@
 	"Disney-Pixar Cars - Mater-National Championship (USA) (En,Es)": {
 		"languages": ["En", "Es"]
 	},
-	"Disney-Pixar Cars - Race-O-Rama (Europe) (En,Fr,Es,It)": {
-		"languages": ["En", "Es", "Fr", "It"]
-	},
 	"Disney-Pixar Cars - Race-O-Rama (Europe) (Fr,De)": {
 		"languages": ["De", "Fr"]
+	},
+	"Disney-Pixar Cars - Race-O-Rama (Europe, Australia) (En,Fr,Es,It)": {
+		"languages": ["En", "Es", "Fr", "It"]
 	},
 	"Disney-Pixar Cars - Race-O-Rama (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -2705,7 +2731,7 @@
 	"Disney-Pixar Ratatouille (Scandinavia) (Sv,No,Da,Fi)": {
 		"languages": ["Da", "Fi", "No", "Sv"]
 	},
-	"Disney-Pixar Ratatouille (UK)": {
+	"Disney-Pixar Ratatouille (UK, Australia)": {
 		"languages": ["En"]
 	},
 	"Disney-Pixar Ratatouille (USA)": {
@@ -2742,7 +2768,7 @@
 	"Disney-Pixar Toy Story Mania! (Europe) (En,Es,Sv,No,Da)": {
 		"languages": ["Da", "En", "Es", "No", "Sv"]
 	},
-	"Disney-Pixar Toy Story Mania! (Europe) (En,Fr,De,It,Nl)": {
+	"Disney-Pixar Toy Story Mania! (Europe, Australia) (En,Fr,De,It,Nl)": {
 		"languages": ["De", "En", "Fr", "It", "Nl"]
 	},
 	"Disney-Pixar Toy Story Mania! (Russia)": {
@@ -2795,7 +2821,7 @@
 	},
 	"Disney-Pixar WALL-E (Russia)": {
 		"languages": ["Ru"],
-		"localName": "Disney-Pixar ВАЛЛ-И"
+		"localName": "Disney/Pixar ВАЛЛ-И"
 	},
 	"Disney-Pixar WALL-E (Scandinavia) (En,Sv,No,Da)": {
 		"languages": ["Da", "En", "No", "Sv"]
@@ -2812,10 +2838,10 @@
 	"Disney-Pixar WALL-E (USA) (En,Fr,Es) (Rev 2)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Disney-Pixar WALL-E - Der Letzte raeumt die Erde auf (Germany)": {
+	"Disney-Pixar WALL-E - Der Letzte raumt die Erde auf (Germany)": {
 		"languages": ["De"]
 	},
-	"Disney-Pixar WALL-E - Der Letzte raeumt die Erde auf (Germany) (Rev 1)": {
+	"Disney-Pixar WALL-E - Der Letzte raumt die Erde auf (Germany) (Rev 1)": {
 		"languages": ["De"]
 	},
 	"Diva Ballerina (Europe) (En,Fr,De,Es,It)": {
@@ -2887,16 +2913,22 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Donkey Kong Jungle Beat (Europe, Australia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "New Play Control! Donkey Kong Jungle Beat"
 	},
 	"Donkey Kong Jungle Beat (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ドンキーコング　ジャングルビート"
 	},
 	"Donkey Kong Jungle Beat (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "New Play Control! Donkey Kong Jungle Beat"
 	},
 	"Donkey Kong Returns (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ドンキーコング　リターンズ"
+	},
+	"Donkey Kong Returns (Japan) (Rev 1)": {
 		"languages": ["Ja"],
 		"localName": "ドンキーコング　リターンズ"
 	},
@@ -2904,7 +2936,7 @@
 		"languages": ["Ja"],
 		"localName": "ドンキーコング　たるジェットレース　"
 	},
-	"Dood's Big Adventure (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Dood's Big Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Dood's Big Adventure (USA) (En,Fr)": {
@@ -2978,7 +3010,7 @@
 		"languages": ["Ja"],
 		"localName": "ドラゴンクエスト　モンスターバトルロードビクトリー"
 	},
-	"Dragon Quest 25 Shuunen Kinen - Famicom & Super Famicom Dragon Quest I-II-III (Japan)": {
+	"Dragon Quest 25-shuunen Kinen - Famicom & Super Famicom Dragon Quest I-II-III (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ドラゴンクエスト２５周年記念　ファミコン＆スーパーファミコン　ドラゴンクエストⅠ・Ⅱ・Ⅲ"
 	},
@@ -3310,7 +3342,7 @@
 		"languages": [],
 		"localName": "縁日の達人"
 	},
-	"Entraineur Cerebral et Sportif, L' (France)": {
+	"Entraineur cerebral et sportif, L' (France)": {
 		"languages": ["Fr"]
 	},
 	"Era Glaciale 3, L' - L'Alba dei Dinosauri (Italy)": {
@@ -3363,18 +3395,20 @@
 	"Expeditie Robinson (Netherlands)": {
 		"languages": ["Nl"]
 	},
-	"Eyeshield 21 - Field Saikyou no Senshi-tachi (Japan)": {
+	"Eyeshield 21 - Field Saikyou no Senshitachi (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アイシールド２１　フィールド最強の戦士たち"
 	},
 	"F1 2009 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Formula 1 2009"
 	},
 	"F1 2009 (Japan)": {
 		"languages": []
 	},
 	"F1 2009 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Formula 1 2009"
 	},
 	"FIFA 08 (Europe) (En,Nl)": {
 		"languages": ["En", "Nl"]
@@ -3392,23 +3426,27 @@
 		"languages": []
 	},
 	"FIFA 08 (USA) (En,Es)": {
-		"languages": ["En", "Es"]
+		"languages": ["En", "Es"],
+		"localName": "FIFA Soccer 08"
 	},
 	"FIFA 08 - World Class Soccer (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ＦＩＦＡ　０８　ワールドクラス　サッカー"
 	},
 	"FIFA 09 - All-Play (Canada) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "FIFA Soccer 09"
 	},
 	"FIFA 09 - All-Play (Europe) (Es,It)": {
-		"languages": ["Es", "It"]
+		"languages": ["Es", "It"],
+		"localName": "FIFA 09"
 	},
 	"FIFA 09 - All-Play (Europe) (Fr,De)": {
 		"languages": ["De", "Fr"]
 	},
 	"FIFA 09 - All-Play (Europe, Australia) (En,Nl)": {
-		"languages": ["En", "Nl"]
+		"languages": ["En", "Nl"],
+		"localName": "FIFA 09"
 	},
 	"FIFA 09 - All-Play (Japan)": {
 		"languages": [],
@@ -3421,13 +3459,16 @@
 		"languages": ["Ru"]
 	},
 	"FIFA 09 - All-Play (USA) (Beta) (2008-07-04)": {
-		"languages": []
+		"languages": [],
+		"localName": "FIFA 09"
 	},
 	"FIFA 09 - All-Play (USA) (En,Es)": {
-		"languages": ["En", "Es"]
+		"languages": ["En", "Es"],
+		"localName": "FIFA Soccer 09"
 	},
 	"FIFA 10 (Canada) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "FIFA Soccer 10"
 	},
 	"FIFA 10 (Europe) (En,Nl)": {
 		"languages": ["En", "Nl"]
@@ -3448,7 +3489,8 @@
 		"languages": []
 	},
 	"FIFA 10 (USA) (En,Es)": {
-		"languages": ["En", "Es"]
+		"languages": ["En", "Es"],
+		"localName": "FIFA Soccer 10"
 	},
 	"FIFA 10 - World Class Soccer (Japan)": {
 		"languages": ["Ja"],
@@ -3473,7 +3515,8 @@
 		"languages": ["En", "Fr", "Nl"]
 	},
 	"FIFA 14 (Latin America) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "FIFA 14 - Edición Legado"
 	},
 	"FIFA 14 - Legacy Edition (Europe) (De,Es,It)": {
 		"languages": ["De", "Es", "It"]
@@ -3662,7 +3705,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Ferrari Challenge - Trofeo Pirelli (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Ferrari Challenge - Trofeo Pirelli Deluxe"
 	},
 	"Ferrari Challenge - Trofeo Pirelli (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -3855,10 +3899,10 @@
 	"Fun Park Party (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Funfair Party (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Funfair Party (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Funfair Party (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)": {
+	"Funfair Party (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Furu Furu Park (Japan)": {
@@ -3868,7 +3912,7 @@
 	"Furu Furu Park (USA)": {
 		"languages": ["En"]
 	},
-	"Fushigi no Dungeon - Fuurai no Shiren 3 - Karakuri Yashiki no Nemuri-hime (Japan)": {
+	"Fushigi no Dungeon - Fuurai no Shiren 3 - Karakuri Yashiki no Nemurihime (Japan)": {
 		"languages": ["Ja"],
 		"localName": "不思議のダンジョン　風来のシレン３～からくり屋敷の眠り姫～"
 	},
@@ -3924,7 +3968,7 @@
 	"Gallop & Ride! (USA)": {
 		"languages": ["En"]
 	},
-	"Game Party (Europe) (En,Fr,De,Es,It)": {
+	"Game Party (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Game Party (USA)": {
@@ -3936,14 +3980,15 @@
 	"Game Party 2 (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Game Party 3 (Europe) (En,Fr,De,Es,It)": {
+	"Game Party 3 (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Game Party 3 (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Games Island (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Games Island Oops!"
 	},
 	"Garfield Show, The - Threat of the Space Lasagna (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
@@ -4195,16 +4240,23 @@
 		"languages": ["En"]
 	},
 	"Guilty Gear XX Accent Core (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Guilty Gear XX Λ Core"
 	},
 	"Guilty Gear XX Accent Core (USA) (Beta) (2007-07-06)": {
-		"languages": []
+		"languages": [],
+		"localName": "Guilty Gear XX Λ Core"
 	},
 	"Guilty Gear XX Accent Core Plus (Europe)": {
 		"languages": ["En"]
 	},
 	"Guilty Gear XX Accent Core Plus (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Guilty Gear XX Λ Core Plus"
+	},
+	"Guilty Party - Mystery Fun for Everyone! (USA)": {
+		"languages": ["En"],
+		"localName": "Disney Guilty Party - Mystery Fun for Everyone!"
 	},
 	"Guinness World Records - The Videogame (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -4445,7 +4497,7 @@
 	"Harvey Birdman - Attorney at Law (USA) (Beta) (2007-06-10)": {
 		"languages": []
 	},
-	"Hasbro Family Game Night (Europe) (En,Fr,De,Es,Nl)": {
+	"Hasbro Family Game Night (Europe, Australia) (En,Fr,De,Es,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "Nl"]
 	},
 	"Hasbro Family Game Night (Scandinavia)": {
@@ -4469,10 +4521,10 @@
 	"Hasbro Family Game Night Value Pack (USA)": {
 		"languages": ["En"]
 	},
-	"Hasbro Family Game Night Vol 2 (Europe) (En,Fr,De,Es,Nl)": {
+	"Hasbro Family Game Night Vol 2 (Europe, Australia) (En,Fr,De,Es,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "Nl"]
 	},
-	"Hasbro Family Game Night Vol 3 (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Hasbro Family Game Night Vol 3 (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Hasbro Family Party (Italy)": {
@@ -4515,7 +4567,7 @@
 	"Heavy Fire - Afghanistan (USA)": {
 		"languages": ["En"]
 	},
-	"Hell's Kitchen - The Game (Europe) (En,Fr,De,Es,It)": {
+	"Hell's Kitchen - The Game (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Hell's Kitchen - The Game (USA) (En,Fr,Es)": {
@@ -4579,6 +4631,9 @@
 	"Horrible Histories - Ruthless Romans (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
+	"Horrible Histories - Ruthless Romans (Europe) (En,Fr,De,Es,It) (Beta) (2009-03-17)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
 	"Horrid Henry - Missions of Mischief (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
@@ -4591,7 +4646,7 @@
 	"Horse Life Adventures (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Hoshi no Kirby - 20 Shuunen Special Collection (Japan)": {
+	"Hoshi no Kirby - 20-shuunen Special Collection (Japan)": {
 		"languages": ["Ja"],
 		"localName": "星のカービィ　２０周年スペシャルコレクション"
 	},
@@ -4776,7 +4831,8 @@
 		"localName": "イナズマイレブン　ストライカーズ　２０１２エクストリーム"
 	},
 	"Incredible Hulk, The (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Incredible Hulk, The - The Official Videogame"
 	},
 	"Incredible Hulk, The (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -5033,7 +5089,7 @@
 	"Jurassic - The Hunted (USA)": {
 		"languages": ["En"]
 	},
-	"Just Dance (Europe) (En,Fr,De,Es,It)": {
+	"Just Dance (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Just Dance (USA) (En,Fr,Es)": {
@@ -5075,7 +5131,7 @@
 	"Just Dance 2 (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Just Dance 2 (USA) (En,Fr,Es) (Best Buy Edition)": {
+	"Just Dance 2 (USA) (En,Fr,Es) (Best Buy)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Just Dance 2 - Extra Songs (Europe) (En,Fr,De,Es,It)": {
@@ -5180,7 +5236,7 @@
 	"Just Dance Kids 2 (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Just Dance Kids 2014 (Europe) (En,Fr,Es)": {
+	"Just Dance Kids 2014 (Europe, Australia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Just Dance Kids 2014 (USA) (En,Fr,Es)": {
@@ -5229,7 +5285,7 @@
 	},
 	"Karaoke Joysound Wii (Japan)": {
 		"languages": ["Ja"],
-		"localName": "カラオケ　ＪＯＹＳＯＵＮＤ　Ｗｉｉ"
+		"localName": "カラオケＪＯＹＳＯＵＮＤ　Ｗｉｉ"
 	},
 	"Karaoke Joysound Wii - Duet Kyoku-hen (Japan) (Rev 1)": {
 		"languages": ["Ja"],
@@ -5257,28 +5313,36 @@
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Karaoke Revolution Glee (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Glee Karaoke Revolution"
 	},
 	"Karaoke Revolution Glee (USA) (Beta) (2010-07-21)": {
-		"languages": []
+		"languages": [],
+		"localName": "Glee Karaoke Revolution"
 	},
 	"Karaoke Revolution Glee (USA) (Beta) (2010-08-02)": {
-		"languages": []
+		"languages": [],
+		"localName": "Glee Karaoke Revolution"
 	},
 	"Karaoke Revolution Glee (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Glee Karaoke Revolution"
 	},
 	"Karaoke Revolution Glee - Volume 2 (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Glee Karaoke Revolution - Volume 2"
 	},
 	"Karaoke Revolution Glee - Volume 2 (USA) (En,Fr,Es) (Rev 1)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Glee Karaoke Revolution - Volume 2"
 	},
 	"Karaoke Revolution Glee - Volume 3 (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Glee Karaoke Revolution - Volume 3"
 	},
 	"Karaoke Revolution Glee - Volume 3 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Glee Karaoke Revolution - Volume 3"
 	},
 	"Karaoke Revolution Presents - American Idol Encore (USA)": {
 		"languages": ["En"]
@@ -5487,128 +5551,6 @@
 		"languages": ["Ja"],
 		"localName": "恐怖体感　呪怨"
 	},
-	"LEGO Batman - The Videogame (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Batman - The Videogame (Europe) (En,Fr,De,Es,It,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Batman - The Videogame (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Batman 2 - DC Super Heroes (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Batman 2 - DC Super Heroes (Korea)": {
-		"languages": ["Ko"],
-		"localName": "레고 배트맨 2 - DC 슈퍼 히어로즈"
-	},
-	"LEGO Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Harry Potter - Years 1-4 (USA) (En,Fr,Es) (Rev 1)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt) (Rev 1)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Indiana Jones - The Original Adventures (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Indiana Jones - The Original Adventures (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (USA) (Beta) (2009-08-10)": {
-		"languages": []
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (USA) (Beta) (2009-08-17)": {
-		"languages": []
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es) (Rev 1)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es) (Rev 1)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Rock Band (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Rock Band (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars - The Complete Saga (Europe) (Beta)": {
-		"languages": []
-	},
-	"LEGO Star Wars - The Complete Saga (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars - The Complete Saga (Europe) (En,Fr,De,Es,It,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars - The Complete Saga (Japan)": {
-		"languages": ["Ja"],
-		"localName": "レゴ　スター・ウォーズ　コンプリート　サーガ"
-	},
-	"LEGO Star Wars - The Complete Saga (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars - The Complete Saga (USA) (En,Fr,Es) (Rev 1)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars III - The Clone Wars (Europe, Australia) (En,Fr,De,Es,It,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars III - The Clone Wars (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars III - The Clone Wars (USA) (En,Fr,Es) (Rev 1)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO The Lord of the Rings (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO The Lord of the Rings (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
 	"Lara Croft Tomb Raider - Anniversary (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
@@ -5665,9 +5607,6 @@
 	"Legend of Spyro, The - The Eternal Night (USA) (Beta) (2007-08-22)": {
 		"languages": []
 	},
-	"Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
-	},
 	"Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Demo)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
@@ -5675,6 +5614,9 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Legend of Zelda, The - Skyward Sword (Europe) (En,Fr,De,Es,It) (Rev 2)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
+	"Legend of Zelda, The - Skyward Sword (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Legend of Zelda, The - Skyward Sword (Korea)": {
@@ -5706,7 +5648,7 @@
 	"Legend of Zelda, The - Twilight Princess (USA) (Demo)": {
 		"languages": ["En"]
 	},
-	"Legend of Zelda, The - Twilight Princess (USA) (En,Fr,Es) (Rev 2)": {
+	"Legend of Zelda, The - Twilight Princess (USA, Canada) (En,Fr,Es) (Rev 2)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Legend of the Dragon (Europe) (En,Fr,De,Es,It)": {
@@ -5719,6 +5661,130 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Legend of the Guardians - The Owls of Ga'Hoole (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Batman - The Videogame (Europe) (En,Fr,De,Es,It,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Batman - The Videogame (Europe, Australia) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Batman - The Videogame (USA, Canada) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Batman 2 - DC Super Heroes (Europe, Australia) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Batman 2 - DC Super Heroes (Korea)": {
+		"languages": ["Ko"],
+		"localName": "레고 배트맨 2 - DC 슈퍼 히어로즈"
+	},
+	"Lego Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (Europe, Australia) (En,Fr,De,Es,It,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Harry Potter - Years 1-4 (USA) (En,Fr,Es) (Rev 1)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt) (Rev 1)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Indiana Jones - The Original Adventures (Europe, Australia) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Indiana Jones - The Original Adventures (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (USA) (Beta) (2009-08-10)": {
+		"languages": []
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (USA) (Beta) (2009-08-17)": {
+		"languages": []
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es) (Rev 1)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"],
+		"localName": "LEGO Disney Pirates of the Caribbean - The Video Game"
+	},
+	"Lego Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"],
+		"localName": "LEGO Disney Pirates of the Caribbean - The Video Game"
+	},
+	"Lego Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es) (Rev 1)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Rock Band (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Rock Band (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars - The Complete Saga (Europe) (Beta)": {
+		"languages": []
+	},
+	"Lego Star Wars - The Complete Saga (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars - The Complete Saga (Europe) (En,Fr,De,Es,It,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars - The Complete Saga (Japan)": {
+		"languages": ["Ja"],
+		"localName": "レゴ　スター・ウォーズ　コンプリート　サーガ"
+	},
+	"Lego Star Wars - The Complete Saga (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars - The Complete Saga (USA) (En,Fr,Es) (Rev 1)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars III - The Clone Wars (Europe, Australia) (En,Fr,De,Es,It,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars III - The Clone Wars (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars III - The Clone Wars (USA) (En,Fr,Es) (Rev 1)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego The Lord of the Rings (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego The Lord of the Rings (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Lernerfolg Grundschule Deutsch (Germany) (De,Tr)": {
@@ -5837,7 +5903,7 @@
 		"languages": ["Ja"],
 		"localName": "リンクのボウガントレーニング"
 	},
-	"Link's Crossbow Training (Europe) (En,Fr,De,Es,It)": {
+	"Link's Crossbow Training (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Link's Crossbow Training (USA) (En,Fr,Es)": {
@@ -5890,12 +5956,14 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"London Taxi - Rushour (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "London Taxi - Rush Hour"
 	},
 	"London Taxi - Rushour (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "London Taxi - Rush Hour"
 	},
-	"Looney Tunes - Acme Arsenal (Europe) (En,Fr,De,Es,It)": {
+	"Looney Tunes - Acme Arsenal (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Looney Tunes - Acme Arsenal (USA)": {
@@ -6078,7 +6146,8 @@
 		"languages": ["En"]
 	},
 	"Major League Baseball 2K12 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "MLB 2K12"
 	},
 	"Major League Baseball 2K8 (USA)": {
 		"languages": ["En"]
@@ -6140,7 +6209,7 @@
 		"languages": ["Ja"],
 		"localName": "マリオ＆ソニック　ＡＴ　バンクーバーオリンピック"
 	},
-	"Mario & Sonic at the London 2012 Olympic Games (Europe) (En,Ja,Fr,De,Es,It,Nl,Ko)": {
+	"Mario & Sonic at the London 2012 Olympic Games (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl"]
 	},
 	"Mario & Sonic at the London 2012 Olympic Games (USA) (En,Ja,Fr,Es)": {
@@ -6167,7 +6236,7 @@
 	},
 	"Mario Kart Wii (Korea)": {
 		"languages": ["Ko"],
-		"localName": "마리오 카트 Ｗｉｉ"
+		"localName": "마리오 카트 Wii"
 	},
 	"Mario Kart Wii (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
@@ -6194,7 +6263,7 @@
 	},
 	"Mario Party 9 (Asia)": {
 		"languages": ["Zh"],
-		"localName": "瑪利歐派對９"
+		"localName": "瑪利歐派對9"
 	},
 	"Mario Party 9 (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -6214,11 +6283,13 @@
 		"languages": ["Ko"],
 		"localName": "마리오 파워 사커"
 	},
-	"Mario Power Tennis (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+	"Mario Power Tennis (Europe, Australia) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "New Play Control! Mario Power Tennis"
 	},
 	"Mario Power Tennis (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "New Play Control! Mario Power Tennis"
 	},
 	"Mario Sports Mix (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -6568,7 +6639,7 @@
 		"localName": "みんなで冒険！ファミリートレーナー"
 	},
 	"Minna no Joushiki Ryoku TV (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "みんなの常識力テレビ"
 	},
 	"Minna no Rhythm Tengoku (Japan)": {
@@ -6597,10 +6668,10 @@
 		"languages": ["Ja"],
 		"localName": "桃太郎電鉄２０１０　戦国・維新のヒーロー大集合！の巻"
 	},
-	"Mon Coach Personnel - J'enrichis Mon Vocabulaire (France)": {
+	"Mon coach personnel - J'enrichis mon vocabulaire (France)": {
 		"languages": ["Fr"]
 	},
-	"Mon Premier Karaoke (France)": {
+	"Mon premier karaoke (France)": {
 		"languages": ["Fr"]
 	},
 	"Monkey King, The - The Legend Begins (USA) (Rev 1)": {
@@ -6612,7 +6683,7 @@
 	"Monkey Mischief! Party Time (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Monopoly (Europe) (En,Fr,De,Es,Nl,Sv,Fi)": {
+	"Monopoly (Europe, Australia) (En,Fr,De,Es,Nl,Sv,Fi)": {
 		"languages": ["De", "En", "Es", "Fi", "Fr", "Nl", "Sv"]
 	},
 	"Monopoly (Japan)": {
@@ -6628,7 +6699,7 @@
 	"Monopoly Collection (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Monopoly Streets (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Monopoly Streets (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Monopoly Streets (USA) (En,Fr,Es)": {
@@ -6650,7 +6721,7 @@
 	"Monster 4x4 - World Circuit (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Monster High - 13 Wishes (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
+	"Monster High - 13 Wishes (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
 	},
 	"Monster High - 13 Wishes (USA) (En,Fr,Es)": {
@@ -6672,9 +6743,10 @@
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Monster High - Scuola da Paura (Italy) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Monster High - Ghoul Spirit"
 	},
-	"Monster High - Skultimate Roller Maze (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
+	"Monster High - Skultimate Roller Maze (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
 	},
 	"Monster High - Skultimate Roller Maze (USA) (En,Fr,Es)": {
@@ -6780,7 +6852,8 @@
 		"languages": ["En", "Fr"]
 	},
 	"Movie Games (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Family Fest Presents Movie Games"
 	},
 	"Movie Studios Party (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
@@ -6929,7 +7002,7 @@
 	"My Word Coach - Verbeter Je Woordenschat (Netherlands)": {
 		"languages": ["Nl"]
 	},
-	"MySims (Europe) (En,Fr,De,Es,It,Nl)": {
+	"MySims (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"MySims (USA) (Beta) (2007-07-24)": {
@@ -7350,7 +7423,7 @@
 	},
 	"New Super Mario Bros. Wii (Asia)": {
 		"languages": ["Zh"],
-		"localName": "新　超級瑪利歐兄弟　Ｗｉｉ"
+		"localName": "新 超級瑪利歐兄弟 Wii"
 	},
 	"New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -7419,7 +7492,7 @@
 	"Nickelodeon Avatar - The Legend of Aang (Europe, Australia) (En,Fr,De,Nl) (Rev 1)": {
 		"languages": ["De", "En", "Fr", "Nl"]
 	},
-	"Nickelodeon Avatar - The Legend of Aang - Into the Inferno (Europe) (En,De,Nl,Sv,No,Da,Fi)": {
+	"Nickelodeon Avatar - The Legend of Aang - Into the Inferno (Europe, Australia) (En,De,Nl,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Fi", "Nl", "No", "Sv"]
 	},
 	"Nickelodeon Avatar - The Legend of Aang - The Burning Earth (Europe) (En,Fr,De,Nl)": {
@@ -7441,9 +7514,10 @@
 		"languages": ["Es"]
 	},
 	"Nickelodeon Bob Esponja - Botes de Choque (Spain) (En,Es)": {
-		"languages": ["En", "Es"]
+		"languages": ["En", "Es"],
+		"localName": "Nickelodeon SpongeBob SquarePants - Boating Bash"
 	},
-	"Nickelodeon Dance (Europe) (En,Fr,Es,Nl)": {
+	"Nickelodeon Dance (Europe, Australia) (En,Fr,Es,Nl)": {
 		"languages": ["En", "Es", "Fr", "Nl"]
 	},
 	"Nickelodeon Dance (USA)": {
@@ -7540,7 +7614,7 @@
 	"Nickelodeon SpongeBob SquarePants - Plankton's Robotic Revenge (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Nickelodeon SpongeBob SquarePants - SpongeBob to Nakama-tachi - Toybot no Kougeki (Japan)": {
+	"Nickelodeon SpongeBob SquarePants - SpongeBob to Nakamatachi - Toybot no Kougeki (Japan)": {
 		"languages": ["Ja"],
 		"localName": "スポンジ・ボブとなかまたち　トイボットのこうげき"
 	},
@@ -7708,7 +7782,7 @@
 	"No More Heroes (USA) (Beta) (2007-11-14)": {
 		"languages": []
 	},
-	"No More Heroes (USA) (En,Fr,Es)": {
+	"No More Heroes (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"No More Heroes 2 - Desperate Struggle (Europe) (En,Fr,De,Es,It)": {
@@ -7753,13 +7827,16 @@
 		"localName": "朧村正"
 	},
 	"Obscure - The Aftermath (USA) (Beta) (2008-01-22)": {
-		"languages": []
+		"languages": [],
+		"localName": "ObsCure - The Aftermath"
 	},
 	"Obscure - The Aftermath (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "ObsCure - The Aftermath"
 	},
 	"Obscure II (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "ObsCure II"
 	},
 	"Ocean Commander (USA)": {
 		"languages": ["En"]
@@ -7789,6 +7866,15 @@
 	"Oha Suta Produce! Gentei Collabo Game Disc!! (Japan)": {
 		"languages": ["Ja"],
 		"localName": "おはスタプロデュース！限定コラボゲームディスク！！"
+	},
+	"Okami (Europe, Australia) (En,Fr,De)": {
+		"languages": ["De", "En", "Fr"]
+	},
+	"Okami (USA)": {
+		"languages": ["En"]
+	},
+	"Okami (USA) (Beta) (2008-02-06)": {
+		"languages": []
 	},
 	"Once Upon a Time (USA) (En,Fr,Es) (Rev 1)": {
 		"languages": ["En", "Es", "Fr"]
@@ -7829,20 +7915,12 @@
 		"languages": []
 	},
 	"Ontdekker en het Mysterie van de Diamanten Scarabee, De (Netherlands) (En,Nl)": {
-		"languages": ["En", "Nl"]
-	},
-	"Ookami (Europe) (En,Fr,De)": {
-		"languages": ["De", "En", "Fr"]
+		"languages": ["En", "Nl"],
+		"localName": "The Explorer and the Mystery of the Diamond Scarab"
 	},
 	"Ookami (Japan)": {
 		"languages": ["Ja"],
 		"localName": "大神"
-	},
-	"Ookami (USA)": {
-		"languages": ["En"]
-	},
-	"Ookami (USA) (Beta) (2008-02-06)": {
-		"languages": []
 	},
 	"Oops! Prank Party (USA) (En,Fr,Es) (Demo)": {
 		"languages": ["En", "Es", "Fr"]
@@ -7904,7 +7982,8 @@
 		"localName": "王様物語"
 	},
 	"Outdoor Action Double Pack (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Outdoor Action Double Pack - Remington Great American Bird Hunt and Shimano Xtreme Fishing"
 	},
 	"Overlord - Dark Legend (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -8153,7 +8232,8 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Pikmin (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "New Play Control! Pikmin"
 	},
 	"Pikmin (Japan)": {
 		"languages": ["Ja"],
@@ -8164,10 +8244,12 @@
 		"localName": "피크민"
 	},
 	"Pikmin (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "New Play Control! Pikmin"
 	},
 	"Pikmin 2 (Europe, Australia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "New Play Control! Pikmin 2"
 	},
 	"Pikmin 2 (Japan) (Rev 1)": {
 		"languages": ["Ja"],
@@ -8266,10 +8348,10 @@
 		"languages": ["En"]
 	},
 	"PokePark Wii - Pikachu no Daibouken (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "ポケパークＷｉｉ　ピカチュウの大冒険"
 	},
-	"PokePark Wii - Pikachu's Adventure (Europe) (En,Fr,De,Es,It)": {
+	"PokePark Wii - Pikachu's Adventure (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"PokePark Wii - Pikachu's Adventure (USA)": {
@@ -8337,10 +8419,12 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Power Rangers Samurai (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Saban's Power Rangers Samurai"
 	},
 	"Power Rangers Samurai (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Saban's Power Rangers Samurai"
 	},
 	"Precure All Stars - Zenin Shuugou Let's Dance! (Japan)": {
 		"languages": ["Ja"],
@@ -8383,7 +8467,8 @@
 		"languages": ["En"]
 	},
 	"Princess Lillifee - The Big Fairy Party (Europe) (En,Fr,De)": {
-		"languages": ["De", "En", "Fr"]
+		"languages": ["De", "En", "Fr"],
+		"localName": "Prinzessin Lillifee - Die große Feenparty"
 	},
 	"Pro Golfer Saru (Japan)": {
 		"languages": ["Ja"],
@@ -8406,7 +8491,8 @@
 		"languages": ["En"]
 	},
 	"Project Treasure Island Z (USA) (En,Ja) (Beta) (2007-05-01)": {
-		"languages": ["En", "Ja"]
+		"languages": ["En", "Ja"],
+		"localName": "Zack & Wiki - Quest for Barbaros' Treasure"
 	},
 	"Project Zero 2 - Wii Edition (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -8430,7 +8516,7 @@
 	"Punch-Out!! (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Punch-Out!! (USA) (En,Fr,Es) (Rev 1)": {
+	"Punch-Out!! (USA, Asia) (En,Fr,Es) (Rev 1)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Puppy Luv - Your New Best Friend (Europe) (En,Fr,Es,It)": {
@@ -8691,7 +8777,7 @@
 	"Reader Rabbit - 2nd Grade (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Reader Rabbit - Kindergarten (Scandinavia) (Sv,No,Da,Fi)": {
+	"Reader Rabbit - Kindergarten (Europe) (Sv,No,Da,Fi)": {
 		"languages": ["Da", "Fi", "No", "Sv"]
 	},
 	"Reader Rabbit - Kindergarten (USA) (En,Fr,Es)": {
@@ -9201,7 +9287,8 @@
 		"languages": ["En"]
 	},
 	"Scene It Ciak! Si Gira! (Italy)": {
-		"languages": ["It"]
+		"languages": ["It"],
+		"localName": "Scene It? Bright Lights! Big Screen!"
 	},
 	"Scene It Estrellas en la Pantalla Gigante (Spain)": {
 		"languages": ["Es"]
@@ -9303,7 +9390,7 @@
 		"languages": ["Ja"],
 		"localName": "戦国ＢＡＳＡＲＡ３　宴"
 	},
-	"Sengoku Musou - Katana (Japan)": {
+	"Sengoku Musou - Katana (Japan, Asia)": {
 		"languages": [],
 		"localName": "戦国無双　ＫＡＴＡＮＡ"
 	},
@@ -9531,7 +9618,7 @@
 	},
 	"Simpsons Game, The (Europe) (Es,It)": {
 		"languages": ["Es", "It"],
-		"localName": "Simpson, Los - El Videojuego - I Simpson - Il Videogioco"
+		"localName": "Los Simpson - El Videojuego / I Simpson - Il Videogioco"
 	},
 	"Simpsons Game, The (UK)": {
 		"languages": ["En"]
@@ -9648,10 +9735,6 @@
 	"Skylanders - Giants (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Skylanders - Spyro no Daibouken (Japan)": {
-		"languages": ["Ja"],
-		"localName": "スカイランダーズ　スパイロの大冒険"
-	},
 	"Skylanders - Spyro's Adventure (Brazil) (En,Es)": {
 		"languages": ["En", "Es"]
 	},
@@ -9663,6 +9746,10 @@
 	},
 	"Skylanders - Spyro's Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl) (Rev 3)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Skylanders - Spyro's Adventure (Japan)": {
+		"languages": ["Ja"],
+		"localName": "スカイランダーズ　スパイロの大冒険"
 	},
 	"Skylanders - Spyro's Adventure (Scandinavia) (Sv,No,Da,Fi) (Rev 1)": {
 		"languages": ["Da", "Fi", "No", "Sv"]
@@ -9760,11 +9847,12 @@
 	"Smart Series Presents - Jaja's Adventure (USA)": {
 		"languages": ["En"]
 	},
+	"Smarty Pants (USA)": {
+		"languages": ["En"],
+		"localName": "Smarty Pants - Trivia Fun for Everyone!"
+	},
 	"Smarty Pants - Trivia Fun for Everyone! (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
-	},
-	"Smarty Pants - Trivia Fun for Everyone! (USA)": {
-		"languages": ["En"]
 	},
 	"Smiley World - Island Challenge (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -9787,7 +9875,7 @@
 	"Smurfs, The - Dance Party (USA)": {
 		"languages": ["En"]
 	},
-	"Smurfs, The - Dance Party (USA) (Toys R Us)": {
+	"Smurfs, The - Dance Party (USA, Canada) (SDUX)": {
 		"languages": ["En"]
 	},
 	"Sniper Elite (Europe) (En,Fr,De,Es,It)": {
@@ -9847,7 +9935,7 @@
 	"Sonic and the Black Knight (USA) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Sonic and the Secret Rings (Europe) (En,Ja,Fr,De,Es,It)": {
+	"Sonic and the Secret Rings (Europe, Australia) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Sonic and the Secret Rings (USA) (En,Ja,Fr,De,Es,It)": {
@@ -10013,10 +10101,12 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Spy Fox in Dry Cereal (Europe) (En,Fr,De,Nl)": {
-		"languages": ["De", "En", "Fr", "Nl"]
+		"languages": ["De", "En", "Fr", "Nl"],
+		"localName": "Spy Fox - Dry Cereal"
 	},
 	"Spy Fox in Dry Cereal (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Spy Fox - Dry Cereal"
 	},
 	"Spy Games - Elevator Mission (USA)": {
 		"languages": ["En"]
@@ -10145,7 +10235,8 @@
 		"languages": ["En"]
 	},
 	"Super Fruit Fall (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Super Fruitfall"
 	},
 	"Super Karts (Australia) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -10159,7 +10250,7 @@
 	"Super Mario All-Stars (USA)": {
 		"languages": ["En"]
 	},
-	"Super Mario Collection (Japan)": {
+	"Super Mario Collection (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "スーパーマリオコレクション"
 	},
@@ -10174,12 +10265,12 @@
 		"languages": ["Ja"],
 		"localName": "スーパーマリオギャラクシー"
 	},
-	"Super Mario Galaxy (USA) (En,Fr,Es)": {
+	"Super Mario Galaxy (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Super Mario Galaxy 2 (Asia)": {
 		"languages": ["Zh"],
-		"localName": "超級瑪利歐銀河２"
+		"localName": "超級瑪利歐銀河2"
 	},
 	"Super Mario Galaxy 2 (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -10197,7 +10288,7 @@
 	},
 	"Super Mario Wii - Galaxy Adventure (Korea)": {
 		"languages": ["Ko"],
-		"localName": "슈퍼 마리오 Ｗｉｉ 갤럭시 어드벤처"
+		"localName": "슈퍼 마리오 Wii 갤럭시 어드벤처"
 	},
 	"Super Mario Wii 2 - Galaxy Adventure Together (Korea)": {
 		"languages": ["Ko"],
@@ -10261,10 +10352,10 @@
 		"languages": ["Ja"],
 		"localName": "スーパー戦隊バトル　レンジャークロス"
 	},
-	"Super Smash Bros. Brawl (Europe) (En,Fr,De,Es,It) (Rev 1)": {
+	"Super Smash Bros. Brawl (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Super Smash Bros. Brawl (Europe, Australia) (En,Fr,De,Es,It)": {
+	"Super Smash Bros. Brawl (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Super Smash Bros. Brawl (USA) (Rev 1)": {
@@ -10337,7 +10428,8 @@
 		"languages": ["En"]
 	},
 	"TMNT (Europe, Australia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "TMNT - Teenage Mutant Ninja Turtles"
 	},
 	"TMNT (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
@@ -10348,7 +10440,7 @@
 	"TNA Impact! Total Nonstop Action Wrestling (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"TV Show King Party (Europe) (En,Fr,De,Es,It,Nl)": {
+	"TV Show King Party (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"TV Show King Party (USA) (En,Fr,Es)": {
@@ -10526,7 +10618,8 @@
 		"localName": "テトリスパーティープレミアム"
 	},
 	"Think - Logic Trainer (Europe) (En,De,Es)": {
-		"languages": ["De", "En", "Es"]
+		"languages": ["De", "En", "Es"],
+		"localName": "Think - Sigue Entrenando Tu Cerebro - Mente Sana en Cuerpo Sano"
 	},
 	"Think - Logik Trainer (Germany) (En,De)": {
 		"languages": ["De", "En"],
@@ -10536,7 +10629,8 @@
 		"languages": ["Nl"]
 	},
 	"Think Logic Trainer (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Th!nk Logic Trainer"
 	},
 	"ThinkSMART - Family! (USA) (Rev 1)": {
 		"languages": ["En"]
@@ -10626,10 +10720,12 @@
 		"languages": ["En"]
 	},
 	"Tiger Woods PGA Tour 12 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Tiger Woods PGA Tour 12 - Masters"
 	},
 	"Tiger Woods PGA Tour 12 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Tiger Woods PGA Tour 12 - Masters"
 	},
 	"Titanic Mystery (Europe) (En,Fr,De,Nl) (Rev 1)": {
 		"languages": ["De", "En", "Fr", "Nl"]
@@ -10731,7 +10827,8 @@
 		"languages": ["En"]
 	},
 	"Top Trumps Adventures (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Top Trumps Adventures!"
 	},
 	"Tornado Outbreak (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -10979,11 +11076,11 @@
 	"Ultimate Party Challenge (USA)": {
 		"languages": ["En"]
 	},
-	"Ultimate Red Ball Challenge, The (Europe)": {
-		"languages": ["En"]
-	},
 	"Ultimate Red Ball Challenge, The (Europe) (En,Fr,Nl)": {
 		"languages": ["En", "Fr", "Nl"]
+	},
+	"Ultimate Red Ball Challenge, The (Europe, Australia)": {
+		"languages": ["En"]
 	},
 	"Ultimate Shooting Collection (USA)": {
 		"languages": ["En"]
@@ -11032,7 +11129,7 @@
 	"Victorious Boxers Challenge (Europe)": {
 		"languages": ["En"]
 	},
-	"Virtua Tennis 2009 (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Virtua Tennis 2009 (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Virtua Tennis 2009 (USA) (En,Fr,Es)": {
@@ -11150,7 +11247,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Wacky World of Sports (USA) (Beta) (2009-03-25)": {
-		"languages": []
+		"languages": [],
+		"localName": "Incredible Sports Challenge!"
 	},
 	"Wacky World of Sports (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
@@ -11325,7 +11423,7 @@
 	"Western Heroes (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
 	},
-	"Wheel of Fortune (Europe)": {
+	"Wheel of Fortune (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Wheel of Fortune (USA)": {
@@ -11368,10 +11466,10 @@
 	"Wii Chess (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Wii Fit (Europe) (En,Fr,De,Es,It) (Rev 1)": {
+	"Wii Fit (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Wii Fit (Europe, Australia) (En,Fr,De,Es,It)": {
+	"Wii Fit (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Wii Fit (Japan)": {
@@ -11379,7 +11477,7 @@
 		"localName": "Ｗｉｉフィット"
 	},
 	"Wii Fit (Japan) (Rev 1)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "Ｗｉｉフィット"
 	},
 	"Wii Fit (Japan) (Taikenban)": {
@@ -11408,7 +11506,7 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Wii Fit Plus (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "Ｗｉｉフィット　プラス"
 	},
 	"Wii Fit Plus (Korea)": {
@@ -11428,7 +11526,7 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Wii Music (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "Ｗｉｉ　ミュージック"
 	},
 	"Wii Music (Korea)": {
@@ -11442,7 +11540,7 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Wii Party (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "Ｗｉｉ　パーティ"
 	},
 	"Wii Party (Japan) (Rev 1)": {
@@ -11456,16 +11554,16 @@
 	"Wii Party (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Wii Play (Europe) (En,Fr,De,Es,It) (Rev 1)": {
+	"Wii Play (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Wii Play (Europe, Australia) (En,Fr,De,Es,It)": {
+	"Wii Play (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Wii Play (USA)": {
 		"languages": ["En"]
 	},
-	"Wii Play (USA) (Rev 1)": {
+	"Wii Play (USA, Canada) (Rev 1)": {
 		"languages": ["En"]
 	},
 	"Wii Play - Motion (Europe) (En,Fr,De,Es,It)": {
@@ -11481,6 +11579,10 @@
 	"Wii Remocon Plusro Jeulgineun - Variety Game Box (Korea)": {
 		"languages": ["Ko"],
 		"localName": "Wii 리모컨플러스로 즐기는 버라이어티 게임 박스"
+	},
+	"Wii Sports (Asia)": {
+		"languages": ["Zh"],
+		"localName": "Ｗｉｉ運動"
 	},
 	"Wii Sports (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -11500,10 +11602,6 @@
 		"languages": ["Ko"],
 		"localName": "Ｗｉｉ　스포츠"
 	},
-	"Wii Sports (Taiwan)": {
-		"languages": ["Zh"],
-		"localName": "Ｗｉｉ運動"
-	},
 	"Wii Sports (USA)": {
 		"languages": ["En"]
 	},
@@ -11520,10 +11618,10 @@
 		"languages": ["Zh"],
 		"localName": "Wii運動 度假勝地"
 	},
-	"Wii Sports Resort (Europe) (En,Fr,De,Es,It)": {
+	"Wii Sports Resort (Europe) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Wii Sports Resort (Europe) (En,Fr,De,Es,It) (Rev 1)": {
+	"Wii Sports Resort (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Wii Sports Resort (Japan) (Rev 1)": {
@@ -11719,7 +11817,7 @@
 		"languages": ["Ja"],
 		"localName": "ザ・ワールド・オブ・ゴールデンエッグス　ノリノリリズム系　ＮＩＳＳＡＮ　ＮＯＴＥ　オリジナルバージョン"
 	},
-	"World of Zoo (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)": {
+	"World of Zoo (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Sv"]
 	},
 	"World of Zoo (USA) (En,Fr,Es)": {
@@ -11896,7 +11994,8 @@
 		"languages": ["En"]
 	},
 	"Zumba Fitness (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Zumba Fitness - Join the Party"
 	},
 	"Zumba Fitness (USA)": {
 		"languages": ["En"]
@@ -11933,9 +12032,9 @@
 	},
 	"drei Fragezeichen, Die - Das verfluchte Schloss (Germany) (Rev 1)": {
 		"languages": ["De"],
-		"localName": "Die drei --- - Das verfluchte Schloss"
+		"localName": "drei ???, Die - Das verfluchte Schloss"
 	},
-	"uDraw Studio (Europe) (En,Fr,De,Es,It,Nl,Pt)": {
+	"uDraw Studio (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt"]
 	},
 	"uDraw Studio (USA) (En,Fr,Es)": {

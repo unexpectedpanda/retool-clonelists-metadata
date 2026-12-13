@@ -56,7 +56,7 @@
 	"Alan Wake Remastered (USA)": {
 		"languages": []
 	},
-	"Alekhine's Gun (USA)": {
+	"Alekhine's Gun (USA, Europe)": {
 		"languages": []
 	},
 	"Alex Kidd in Miracle World DX (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru)": {
@@ -69,8 +69,8 @@
 	"Alien - Isolation (USA) (En,Fr,De,Es,It,Pt,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"]
 	},
-	"Aliens - Dark Descent (USA)": {
-		"languages": []
+	"Aliens - Dark Descent (USA) (En,Fr,De,Es,It,Pt,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"]
 	},
 	"Aliens - Fireteam Elite (USA) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Cs)": {
 		"languages": ["Cs", "De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Ru", "Zh"]
@@ -130,8 +130,8 @@
 	"Assassin's Creed IV - Black Flag (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Cs,Hu,Ar) (Rev 1)": {
 		"languages": ["Ar", "Cs", "Da", "De", "En", "Es", "Fi", "Fr", "Hu", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
-	"Assassin's Creed Mirage (Australia)": {
-		"languages": []
+	"Assassin's Creed Mirage (USA, Australia) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Assassin's Creed Odyssey (Russia)": {
 		"languages": [],
@@ -140,8 +140,11 @@
 	"Assassin's Creed Odyssey (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Cs)": {
 		"languages": ["Cs", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Zh"]
 	},
-	"Assassin's Creed Origins (Russia)": {
-		"languages": [],
+	"Assassin's Creed Origins (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Ar) (Rev 1)": {
+		"languages": ["Ar", "Cs", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Assassin's Creed Origins (UK, Russia) (En,Ru,Ar)": {
+		"languages": ["Ar", "En", "Ru"],
 		"localName": "Assassin's Creed Истоки"
 	},
 	"Assassin's Creed Origins (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Cs)": {
@@ -157,35 +160,43 @@
 	"Assassin's Creed Syndicate (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Assassin's Creed Unity (Europe)": {
-		"languages": []
-	},
-	"Assassin's Creed Unity (Europe) (Alt 2)": {
-		"languages": ["En"]
-	},
-	"Assassin's Creed Unity (Europe) (Alt)": {
-		"languages": []
+	"Assassin's Creed Unity (Europe, Asia) (En,Fr,De,Es,It,Nl,Zh,Ko,Pl,Cs,Ar)": {
+		"languages": ["Ar", "Cs", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Zh"]
 	},
 	"Assassin's Creed Unity (Japan)": {
 		"languages": [],
 		"localName": "アサシン　クリード　ユニティ"
 	},
+	"Assassin's Creed Unity (UK) (Rev 1)": {
+		"languages": ["En"]
+	},
+	"Assassin's Creed Unity (UK, Russia) (En,Fr,Ru)": {
+		"languages": ["En", "Fr", "Ru"],
+		"localName": "Assassin's Creed Единство"
+	},
 	"Assassin's Creed Unity (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Assassin's Creed Valhalla (Russia)": {
-		"languages": []
+	"Assassin's Creed Unity (USA) (En,Fr,Es,Pt) (Rev 1)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Assassin's Creed Valhalla (USA) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl)": {
+	"Assassin's Creed Valhalla (Europe) (En,Ru)": {
+		"languages": ["En", "Ru"]
+	},
+	"Assassin's Creed Valhalla (USA, Europe) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Zh"]
 	},
 	"Assetto Corsa (USA, Europe)": {
 		"languages": []
 	},
+	"Asterix & Obelix XXL 3 - The Crystal Menhir (Europe)": {
+		"languages": [],
+		"localName": "Astérix & Obélix XXL 3 - Le Menhir de Cristal"
+	},
 	"Astroneer (USA)": {
 		"languages": []
 	},
-	"Atari 50 - The Anniversary Celebration (USA)": {
+	"Atari 50 - The Anniversary Celebration (USA, Europe)": {
 		"languages": []
 	},
 	"Atari Flashback Classics - Volume 1 (USA)": {
@@ -216,16 +227,16 @@
 	"Baja - Edge of Control HD (USA)": {
 		"languages": []
 	},
-	"Balan Wonderworld (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Zh,Ko,Pl,Ru,El,Cs,Hu,Ar,Tr)": {
+	"Balan Wonderworld (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Zh,Ko,Pl,Ru,El,Cs,Hu,Ar,Tr)": {
 		"languages": ["Ar", "Cs", "Da", "De", "El", "En", "Es", "Fr", "Hu", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr", "Zh"]
 	},
 	"Baldur's Gate - Enhanced Edition & Baldur's Gate II - Enhanced Edition (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Uk,Cs,Hu,Tr)": {
-		"languages": ["Cs", "De", "En", "Es", "Fr", "Hu", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Tr", "Zh"]
+		"languages": ["Cs", "De", "En", "Es", "Fr", "Hu", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Tr", "Uk", "Zh"]
 	},
 	"Bard's Tale IV, The - Director's Cut (USA) (En,Fr,De,Es,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "Pl", "Ru"]
 	},
-	"Bassmaster Fishing 2022 (USA)": {
+	"Bassmaster Fishing 2022 - Deluxe Edition (USA)": {
 		"languages": []
 	},
 	"Batman - Arkham Knight (USA, Europe) (En,Fr,De,Es,It,Ko,Pl,Ru)": {
@@ -258,11 +269,16 @@
 	"Battlefield 2042 (USA)": {
 		"languages": ["En"]
 	},
-	"Battlefield 4 (USA, Europe)": {
+	"Battlefield 4 (USA) (Rev 1)": {
 		"languages": []
 	},
-	"Battlefield Hardline (USA, Europe)": {
-		"languages": []
+	"Battlefield 4 (World) (En,Ja,Fr,De,Es,It,Pl,Ru,Ar)": {
+		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Pl", "Ru"],
+		"localName": "バトルフィールド　４"
+	},
+	"Battlefield Hardline (World)": {
+		"languages": [],
+		"localName": "バトルフィールド　ハードライン"
 	},
 	"Battlefield V (USA)": {
 		"languages": []
@@ -311,8 +327,11 @@
 	"Biomutant (Russia)": {
 		"languages": []
 	},
-	"Black Mirror (USA)": {
-		"languages": []
+	"Black Desert (Germany) (En,Ja,Fr,De,Es,Zh,Ko)": {
+		"languages": ["De", "En", "Es", "Fr", "Ja", "Ko", "Zh"]
+	},
+	"Black Mirror (USA, Europe)": {
+		"languages": ["En"]
 	},
 	"Blackguards 2 (USA)": {
 		"languages": []
@@ -343,11 +362,17 @@
 		"languages": [],
 		"localName": "ブレイブルー　クロノファンタズマ　エクステンド"
 	},
+	"Bleeding Edge (Scandinavia)": {
+		"languages": []
+	},
 	"Blood Bowl 2 (USA)": {
 		"languages": []
 	},
 	"Bloodstained - Ritual of the Night (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pt", "Ru", "Zh"]
+	},
+	"Bluey - The Videogame (USA, Canada) (En,Es)": {
+		"languages": ["En", "Es"]
 	},
 	"Book of Unwritten Tales 2, The (USA)": {
 		"languages": []
@@ -397,18 +422,24 @@
 	"Call of Duty - Advanced Warfare (Europe) (Rev 1)": {
 		"languages": []
 	},
-	"Call of Duty - Advanced Warfare (Japan) (Jimakuban)": {
+	"Call of Duty - Advanced Warfare (Japan)": {
 		"languages": ["Ja"],
 		"localName": "コール　オブ　デューティ　アドバンスド・ウォーフェア"
 	},
 	"Call of Duty - Advanced Warfare (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Call of Duty - Black Ops 6 (Japan)": {
-		"languages": ["Ja"],
+	"Call of Duty - Black Ops 4 (USA)": {
+		"languages": []
+	},
+	"Call of Duty - Black Ops 6 (USA, Japan)": {
+		"languages": [],
 		"localName": "コール　オブ　デューティ　ブラックオプス６"
 	},
-	"Call of Duty - Black Ops Cold War (USA)": {
+	"Call of Duty - Black Ops 7 (USA)": {
+		"languages": []
+	},
+	"Call of Duty - Black Ops Cold War (USA, Europe)": {
 		"languages": []
 	},
 	"Call of Duty - Black Ops III (Japan)": {
@@ -432,13 +463,16 @@
 		"languages": ["Ja"],
 		"localName": "コール　オブ　デューティ　インフィニット・ウォーフェア"
 	},
-	"Call of Duty - Infinite Warfare (Russia)": {
-		"languages": []
-	},
 	"Call of Duty - Infinite Warfare (USA, Europe) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
+	"Call of Duty - Infinite Warfare - Legacy Edition (Russia)": {
+		"languages": []
+	},
 	"Call of Duty - Modern Warfare (USA)": {
+		"languages": []
+	},
+	"Call of Duty - Modern Warfare (USA) (Rev 1)": {
 		"languages": []
 	},
 	"Call of Duty - Modern Warfare II (USA)": {
@@ -453,7 +487,7 @@
 	"Call of Duty - Vanguard (USA)": {
 		"languages": []
 	},
-	"Call of Duty - WWII (USA)": {
+	"Call of Duty - WWII (USA, Europe)": {
 		"languages": []
 	},
 	"Capcom Fighting Collection (USA)": {
@@ -481,8 +515,8 @@
 	"Children of Morta (USA)": {
 		"languages": []
 	},
-	"Chivalry II (USA)": {
-		"languages": []
+	"Chivalry II (USA, Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Cities - Skylines - Xbox One Edition (USA)": {
 		"languages": []
@@ -505,10 +539,10 @@
 	"Control (USA) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
 	},
-	"Control - Ultimate Edition (Europe)": {
+	"Control - Ultimate Edition (USA, Europe)": {
 		"languages": []
 	},
-	"Council, The (USA)": {
+	"Council, The - Complete Edition (USA)": {
 		"languages": []
 	},
 	"Crackdown 3 (Europe)": {
@@ -520,7 +554,7 @@
 	"Crash Bandicoot 4 - It's About Time (USA) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru,Ar)": {
 		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"]
 	},
-	"Crash Team Racing - Nitro-Fueled (USA) (En,Ja,Fr,De,Es,It,Pt,Ar)": {
+	"Crash Team Racing - Nitro-Fueled (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Ar)": {
 		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Pt"]
 	},
 	"Crash Team Rumble (USA)": {
@@ -568,6 +602,12 @@
 	"Dangerous Driving (USA)": {
 		"languages": []
 	},
+	"Dark Pictures Anthology, The - House of Ashes (USA)": {
+		"languages": []
+	},
+	"Dark Pictures Anthology, The - Little Hope (USA)": {
+		"languages": []
+	},
 	"Dark Pictures Anthology, The - The Devil in Me (USA)": {
 		"languages": []
 	},
@@ -598,7 +638,13 @@
 	"Darksiders - Warmastered Edition (USA) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru,Cs)": {
 		"languages": ["Cs", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru"]
 	},
+	"Darksiders - Warmastered Edition (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Cs) (Rev 1)": {
+		"languages": ["Cs", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
+	},
 	"Darksiders II - Deathinitive Edition (USA) (En,Ja,Fr,De,Es,It,Nl,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pl", "Ru"]
+	},
+	"Darksiders II - Deathinitive Edition (USA) (En,Ja,Fr,De,Es,It,Nl,Pl,Ru) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pl", "Ru"]
 	},
 	"Darksiders III (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Ar)": {
@@ -623,7 +669,7 @@
 		"languages": ["Ja"],
 		"localName": "デッドライジング３"
 	},
-	"Dead Rising 3 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Ko,Ru)": {
+	"Dead Rising 3 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Ko,Ru) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pt", "Ru"]
 	},
 	"Dead Rising 3 (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Ru)": {
@@ -687,11 +733,14 @@
 	"Devil May Cry 5 (USA, Europe)": {
 		"languages": []
 	},
+	"Diablo III - Eternal Collection (Europe) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
 	"Diablo III - Eternal Collection (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Diablo III - Reaper of Souls - Ultimate Evil Edition (Europe)": {
-		"languages": []
+	"Diablo III - Reaper of Souls - Ultimate Evil Edition (Europe) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Diablo III - Reaper of Souls - Ultimate Evil Edition (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
@@ -705,27 +754,34 @@
 	"Diofield Chronicle, The (USA)": {
 		"languages": []
 	},
-	"Dirt 4 (USA)": {
-		"languages": []
+	"Dirt 4 (USA, Europe)": {
+		"languages": [],
+		"localName": "DiRT 4"
 	},
 	"Dirt 5 (USA, Europe)": {
 		"languages": []
 	},
 	"Dirt Rally (Europe)": {
-		"languages": [],
+		"languages": ["En"],
 		"localName": "DiRT Rally"
 	},
 	"Dirt Rally (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "DiRT Rally"
 	},
 	"Dirt Rally 2.0 (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "DiRT Rally 2.0"
 	},
 	"Disciples - Liberation (USA)": {
 		"languages": []
 	},
 	"Disco Elysium - The Final Cut (USA)": {
 		"languages": []
+	},
+	"Dishonored - Death of the Outsider (Germany)": {
+		"languages": [],
+		"localName": "Dishonored - Der Tod Des Outsiders"
 	},
 	"Dishonored - Death of the Outsider (Japan)": {
 		"languages": [],
@@ -741,7 +797,8 @@
 		"languages": []
 	},
 	"Dishonored 2 (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Dishonored 2 - Das Vermächtnis der Maske"
 	},
 	"Dishonored 2 (Japan)": {
 		"languages": [],
@@ -760,8 +817,8 @@
 	"Disney Classic Games - Aladdin and The Lion King (USA) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Disney Classic Games Collection - Aladdin, The Lion King, and The Jungle Book (USA)": {
-		"languages": []
+	"Disney Classic Games Collection - The Jungle Book, Aladdin, and The Lion King (USA, Europe)": {
+		"languages": ["En"]
 	},
 	"Disney Epic Mickey - Rebrushed (USA) (En,Ja,Fr,De,Es,It,Nl,Sv,No,Zh,Pl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "No", "Pl", "Sv", "Zh"]
@@ -780,7 +837,7 @@
 	},
 	"Disney-Pixar Cars 3 - Driven to Win (Russia)": {
 		"languages": [],
-		"localName": "Disney-Pixar Тачки 3 - Навстречу победе"
+		"localName": "Disney/Pixar Тачки 3 - Навстречу победе"
 	},
 	"Disneyland Adventures (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Zh"]
@@ -811,6 +868,9 @@
 	},
 	"Doom (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Doom Eternal (Europe) (En,Fr,De,Es,It,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Ru"]
 	},
 	"Doom Eternal (USA) (En,Fr,Es,Pt,Zh,Ko)": {
 		"languages": ["En", "Es", "Fr", "Ko", "Pt", "Zh"]
@@ -881,8 +941,12 @@
 		"languages": [],
 		"localName": "ダイイングライト ザ・フォロイング エンハンスト・エディション"
 	},
-	"Dying Light 2 - Stay Human (USA)": {
+	"Dying Light - The Following - Enhanced Edition (USA)": {
 		"languages": []
+	},
+	"Dying Light 2 - Stay Human (USA)": {
+		"languages": [],
+		"localName": "Dying Light 2 Stay Human"
 	},
 	"Dynasty Warriors 8 - Empires (USA)": {
 		"languages": []
@@ -894,6 +958,9 @@
 		"languages": []
 	},
 	"EA Sports FC 24 (USA)": {
+		"languages": []
+	},
+	"EA Sports FC 26 (USA)": {
 		"languages": []
 	},
 	"EA Sports UFC (Japan)": {
@@ -908,6 +975,9 @@
 	"EA Sports UFC 3 (USA)": {
 		"languages": []
 	},
+	"EA Sports UFC 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
+	},
 	"ELEX (USA)": {
 		"languages": []
 	},
@@ -920,8 +990,8 @@
 	"Elden Ring (USA) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Elden Ring - Nightreign (USA)": {
-		"languages": []
+	"Elden Ring - Nightreign (USA) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Elder Scrolls Online, The - Tamriel Unlimited (USA, Europe) (En,Fr,De)": {
 		"languages": ["De", "En", "Fr"]
@@ -931,6 +1001,9 @@
 	},
 	"Elder Scrolls V, The - Skyrim Special Edition (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
+	},
+	"Elf on the Shelf, The - Christmas Heroes (USA)": {
+		"languages": []
 	},
 	"Elite Dangerous (USA)": {
 		"languages": []
@@ -971,10 +1044,13 @@
 	"Evil Within, The (Europe)": {
 		"languages": []
 	},
+	"Evil Within, The (Germany)": {
+		"languages": []
+	},
 	"Evil Within, The (USA)": {
 		"languages": []
 	},
-	"Evolve (USA, Europe)": {
+	"Evolve (World)": {
 		"languages": []
 	},
 	"F1 2015 (USA, Europe)": {
@@ -1022,13 +1098,16 @@
 	"FIFA 17 (Japan)": {
 		"languages": []
 	},
-	"FIFA 17 (USA, Europe)": {
-		"languages": []
+	"FIFA 17 (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru,Cs,Tr)": {
+		"languages": ["Cs", "Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"]
 	},
 	"FIFA 18 (Japan)": {
 		"languages": []
 	},
 	"FIFA 18 (USA, Europe)": {
+		"languages": []
+	},
+	"FIFA 19 (Germany)": {
 		"languages": []
 	},
 	"FIFA 19 (Japan)": {
@@ -1071,7 +1150,7 @@
 	"Fallout 4 (USA) (Rev 1)": {
 		"languages": []
 	},
-	"Fallout 76 (USA)": {
+	"Fallout 76 (USA, Europe)": {
 		"languages": []
 	},
 	"Far Cry - New Dawn (Russia)": {
@@ -1093,12 +1172,12 @@
 	"Far Cry 4 (USA, Europe) (Rev 1)": {
 		"languages": []
 	},
+	"Far Cry 5 (Europe)": {
+		"languages": []
+	},
 	"Far Cry 5 (Japan)": {
 		"languages": [],
 		"localName": "ファークライ５"
-	},
-	"Far Cry 5 (Russia)": {
-		"languages": []
 	},
 	"Far Cry 5 (USA)": {
 		"languages": []
@@ -1144,7 +1223,7 @@
 	"Final Fantasy Type-0 HD (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Zh"]
 	},
-	"Final Fantasy X + X-2 - HD Remaster (USA)": {
+	"Final Fantasy X X-2 - HD Remaster (USA)": {
 		"languages": []
 	},
 	"Final Fantasy XII - The Zodiac Age (USA)": {
@@ -1155,7 +1234,8 @@
 		"localName": "最终幻想15铁盒版"
 	},
 	"Final Fantasy XV (World) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pt", "Ru", "Zh"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pt", "Ru", "Zh"],
+		"localName": "ファイナルファンタジーⅩⅤ"
 	},
 	"Fisherman, The - Fishing Planet (USA)": {
 		"languages": []
@@ -1196,14 +1276,18 @@
 	"Forza Horizon 3 (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Forza Horizon 4 (USA) (Rev 1)": {
+	"Forza Horizon 4 (USA, Europe)": {
 		"languages": []
 	},
-	"Forza Horizon 4 (USA, Europe)": {
+	"Forza Horizon 4 (USA, Europe) (Rev 1)": {
 		"languages": []
 	},
 	"Forza Horizon 5 (USA)": {
 		"languages": []
+	},
+	"Forza Motorsport 5 (China)": {
+		"languages": [],
+		"localName": "极限竞速5"
 	},
 	"Forza Motorsport 5 (Europe)": {
 		"languages": []
@@ -1211,11 +1295,11 @@
 	"Forza Motorsport 5 (Japan, Europe)": {
 		"languages": []
 	},
+	"Forza Motorsport 5 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Ko,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pt", "Ru"]
+	},
 	"Forza Motorsport 5 (USA, Europe)": {
 		"languages": []
-	},
-	"Forza Motorsport 5 - Racing Game of the Year (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Ko,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pt", "Ru"]
 	},
 	"Forza Motorsport 6 (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,He)": {
 		"languages": ["Ar", "De", "En", "Es", "Fr", "He", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
@@ -1223,8 +1307,8 @@
 	"Forza Motorsport 7 (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar)": {
 		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Friday the 13th - The Game (USA)": {
-		"languages": []
+	"Friday the 13th - The Game (USA, Europe)": {
+		"languages": ["En"]
 	},
 	"Friday the 13th - The Game - Ultimate Slasher Edition (USA)": {
 		"languages": []
@@ -1250,8 +1334,8 @@
 	"Garfield Lasagna Party (USA)": {
 		"languages": []
 	},
-	"Gears 5 (Germany)": {
-		"languages": []
+	"Gears 5 (Europe)": {
+		"languages": ["En"]
 	},
 	"Gears of War - Ultimate Edition (USA, Europe) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Ru", "Zh"]
@@ -1274,8 +1358,8 @@
 	"Gigantosaurus - The Game (USA)": {
 		"languages": []
 	},
-	"Goat Simulator - The Bundle (Europe)": {
-		"languages": []
+	"Goat Simulator - The Bundle (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ru,Ar)": {
+		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Pt", "Ru", "Zh"]
 	},
 	"Golf Club 2, The (USA)": {
 		"languages": []
@@ -1311,23 +1395,30 @@
 	"Guitar Hero Live (USA)": {
 		"languages": ["En"]
 	},
-	"Gungrave G.O.R.E (USA)": {
+	"Gungrave G.O.R.E (USA, Europe)": {
 		"languages": []
 	},
 	"Hades (USA)": {
 		"languages": []
 	},
-	"Halo - The Master Chief Collection (Europe) (Rev 1)": {
+	"Halo - The Master Chief Collection (China)": {
+		"languages": [],
+		"localName": "光环 士官长合集"
+	},
+	"Halo - The Master Chief Collection (Europe)": {
 		"languages": []
 	},
-	"Halo - The Master Chief Collection (Japan, Europe)": {
-		"languages": []
+	"Halo - The Master Chief Collection (Japan, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,No,Da,Zh,Ko,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Halo - The Master Chief Collection (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
+	"Halo - The Master Chief Collection (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,No,Da,Zh,Ko,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Halo 5 - Guardians (Brazil) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Halo 5 - Guardians (Europe)": {
-		"languages": []
+	"Halo 5 - Guardians (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Halo 5 - Guardians (Japan)": {
 		"languages": []
@@ -1338,11 +1429,14 @@
 	"Halo 5 - Guardians (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Halo Infinite (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru)": {
+	"Halo Infinite (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Halo Wars 2 (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Harry Potter - Quidditch Champions (USA)": {
+		"languages": []
 	},
 	"Has-Been Heroes (USA)": {
 		"languages": []
@@ -1371,7 +1465,7 @@
 	"Hitman - The Complete First Season (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"]
 	},
-	"Hitman 2 (USA) (En,Ja,Fr,De,Es,Pt,Zh,Pl,Ru)": {
+	"Hitman 2 (USA, Europe) (En,Ja,Fr,De,Es,Pt,Zh,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "Ja", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Hitman 3 (USA) (En,Fr,De,Es,It)": {
@@ -1432,7 +1526,8 @@
 		"languages": []
 	},
 	"Inside & Limbo (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "Inside / Limbo - Double Pack"
 	},
 	"Insurgency - Sandstorm (USA)": {
 		"languages": []
@@ -1440,7 +1535,7 @@
 	"Invisible Hours, The (USA)": {
 		"languages": []
 	},
-	"Isonzo (USA)": {
+	"Isonzo - Deluxe Edition (USA)": {
 		"languages": []
 	},
 	"It Takes Two (USA)": {
@@ -1495,13 +1590,24 @@
 	"Just Dance 2014 (USA)": {
 		"languages": []
 	},
+	"Just Dance 2015 (China)": {
+		"languages": [],
+		"localName": "舞力全开 2015"
+	},
 	"Just Dance 2015 (Europe)": {
 		"languages": []
 	},
-	"Just Dance 2015 (Europe) (Alt)": {
+	"Just Dance 2015 (Europe) (Rev 1)": {
 		"languages": ["En"]
 	},
+	"Just Dance 2017 (China)": {
+		"languages": [],
+		"localName": "舞力全开 2017"
+	},
 	"Just Dance 2017 (Europe)": {
+		"languages": ["En"]
+	},
+	"Just Dance 2017 (USA)": {
 		"languages": ["En"]
 	},
 	"Just Dance 2018 (Europe)": {
@@ -1513,8 +1619,8 @@
 	"Just Dance 2020 (Europe)": {
 		"languages": ["En"]
 	},
-	"Just Die Already (USA)": {
-		"languages": []
+	"Just Die Already (USA, Europe)": {
+		"languages": ["En"]
 	},
 	"Kao the Kangaroo (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Cs,Hu)": {
 		"languages": ["Cs", "De", "En", "Es", "Fr", "Hu", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
@@ -1534,6 +1640,10 @@
 	"Killing Floor 2 (USA)": {
 		"languages": []
 	},
+	"Kinect Sports Rivals (China)": {
+		"languages": [],
+		"localName": "KINECT 体育竞技"
+	},
 	"Kinect Sports Rivals (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,No,Da,Fi,Zh,Ko,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Zh"]
 	},
@@ -1549,7 +1659,7 @@
 	"Kingdom Come - Deliverance - Royal Edition (USA)": {
 		"languages": []
 	},
-	"Kingdom Hearts III (USA) (En,Fr,De,Es,It)": {
+	"Kingdom Hearts III (USA, Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Kingdom Majestic (USA)": {
@@ -1567,92 +1677,93 @@
 	"L.O.L. Surprise! B.B.s Born to Travel (USA)": {
 		"languages": []
 	},
-	"LEGO 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Th", "Zh"]
-	},
-	"LEGO 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Th", "Zh"]
-	},
-	"LEGO Batman 3 - Beyond Gotham (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr)": {
-		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Tr", "Zh"]
-	},
-	"LEGO City Undercover (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO DC Super-Villains (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Dimensions (USA) (En,Fr,De,Es,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "Nl"]
-	},
-	"LEGO Harry Potter Collection (USA) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Jurassic World (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Jurassic World (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Marvel Avengers (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Marvel Avengers (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Marvel Collection (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar) (Disc 1)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Marvel Collection (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar) (Disc 2)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt"]
-	},
-	"LEGO Marvel Super Heroes (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt"]
-	},
-	"LEGO Marvel Super Heroes 2 (USA, Korea) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Movie 2, The - Videogame (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Movie, The - Videogame (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Movie, The - Videogame (USA) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru)": {
-		"languages": ["Da", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Ninjago Movie, The - Videogame (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Star Wars - The Force Awakens (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Pl,Ru,Ar)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Star Wars - The Force Awakens (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO Star Wars - The Skywalker Saga (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO The Hobbit (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
-	},
-	"LEGO The Incredibles (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
-		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
-	},
-	"LEGO Worlds (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Zh,Ko,Pl,Ru,Cs,Hu,Ar,Tr)": {
-		"languages": ["Ar", "Cs", "Da", "De", "En", "Es", "Fr", "Hu", "It", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr", "Zh"]
-	},
 	"La-Mulana 1 & 2 (USA)": {
 		"languages": []
 	},
 	"Last Kids on Earth and the Staff of Doom, The (USA)": {
 		"languages": []
+	},
+	"Lego 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Th", "Zh"]
+	},
+	"Lego 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Th", "Zh"]
+	},
+	"Lego Batman 3 - Beyond Gotham (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr)": {
+		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Tr", "Zh"]
+	},
+	"Lego City Undercover (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego DC Super-Villains (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego Dimensions (USA) (En,Fr,De,Es,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "Nl"]
+	},
+	"Lego Harry Potter Collection (USA) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Jurassic World (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Jurassic World (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Marvel Avengers (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Marvel Avengers (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Marvel Collection (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar) (Disc 1)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego Marvel Collection (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar) (Disc 2)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt"]
+	},
+	"Lego Marvel Super Heroes (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt"]
+	},
+	"Lego Marvel Super Heroes 2 (World) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"],
+		"localName": "레고 마블 슈퍼히어로즈 2"
+	},
+	"Lego Movie 2, The - Videogame (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego Movie, The - Videogame (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Movie, The - Videogame (USA) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru)": {
+		"languages": ["Da", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Ninjago Movie, The - Videogame (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego Star Wars - The Force Awakens (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Pl,Ru,Ar)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego Star Wars - The Force Awakens (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego Star Wars - The Skywalker Saga (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego The Hobbit (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Lego The Incredibles (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)": {
+		"languages": ["Ar", "Da", "De", "En", "Es", "Fr", "It", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"Lego Worlds (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Zh,Ko,Pl,Ru,Cs,Hu,Ar,Tr)": {
+		"languages": ["Ar", "Cs", "Da", "De", "En", "Es", "Fr", "Hu", "It", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr", "Zh"]
 	},
 	"Lemon Cake (USA)": {
 		"languages": []
@@ -1663,7 +1774,10 @@
 	"Lies of P (USA)": {
 		"languages": []
 	},
-	"Life Is Strange (USA)": {
+	"Life Is Strange (USA) (En,Fr,Es,It,Nl,Pt)": {
+		"languages": ["En", "Es", "Fr", "It", "Nl", "Pt"]
+	},
+	"Like a Dragon - Infinite Wealth (USA, Canada)": {
 		"languages": []
 	},
 	"Like a Dragon - Ishin! (USA)": {
@@ -1672,7 +1786,7 @@
 	"Little Nightmares (USA)": {
 		"languages": []
 	},
-	"Little Nightmares (USA, Europe)": {
+	"Little Nightmares (USA, Europe) (Rev 1)": {
 		"languages": []
 	},
 	"Little Nightmares II (USA)": {
@@ -1774,7 +1888,7 @@
 	},
 	"Mafia III (Japan)": {
 		"languages": [],
-		"localName": "マフィア　ＩＩＩ"
+		"localName": "マフィアⅢ"
 	},
 	"Mafia III (USA, Europe)": {
 		"languages": []
@@ -1782,7 +1896,7 @@
 	"Maneater (USA)": {
 		"languages": []
 	},
-	"Maneater - Apex Edition (USA)": {
+	"Maneater (USA) (Rev 1)": {
 		"languages": []
 	},
 	"Mark McMorris Infinite Air (USA, Europe)": {
@@ -1803,8 +1917,8 @@
 	"Marvel Pinball Epic Collection Vol. 1 (USA)": {
 		"languages": []
 	},
-	"Marvel vs. Capcom - Infinite (USA)": {
-		"languages": []
+	"Marvel vs. Capcom - Infinite (USA, Europe)": {
+		"languages": ["En"]
 	},
 	"Mass Effect - Andromeda (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"]
@@ -1817,6 +1931,9 @@
 	},
 	"Mega Man 11 (USA)": {
 		"languages": []
+	},
+	"Mega Man X Legacy Collection 1 (USA) (En,Ja)": {
+		"languages": ["En", "Ja"]
 	},
 	"Mega Man X Legacy Collection 2 (USA)": {
 		"languages": []
@@ -1837,6 +1954,9 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Metal Gear Survive (USA)": {
+		"languages": []
+	},
+	"Metro - Last Light Redux (Europe)": {
 		"languages": []
 	},
 	"Metro Exodus (Japan)": {
@@ -1881,10 +2001,13 @@
 	"Middle-Earth - Shadow of War - Definitive Edition (Canada) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Ar) (Disc 2)": {
 		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Ru", "Zh"]
 	},
-	"Mighty No. 9 (Europe)": {
+	"Mighty No. 9 (USA, Europe)": {
 		"languages": []
 	},
-	"Minecraft - Story Mode - A Telltale Games Series - Season Pass Disc (USA)": {
+	"Minecraft (USA)": {
+		"languages": []
+	},
+	"Minecraft - Story Mode - A Telltale Games Series (USA)": {
 		"languages": []
 	},
 	"Minecraft - Story Mode - A Telltale Games Series - The Complete Adventure (USA)": {
@@ -1893,14 +2016,14 @@
 	"Minecraft - Story Mode - Season Two - The Telltale Series (USA)": {
 		"languages": []
 	},
-	"Minecraft - Xbox One Edition (USA) (Includes Explorer Pack)": {
-		"languages": []
-	},
 	"Minecraft - Xbox One Edition (USA, Europe)": {
 		"languages": []
 	},
 	"Minecraft - Xbox One Edition (USA, Europe) (Includes Favorites Pack)": {
 		"languages": []
+	},
+	"Minecraft Dungeons - Hero Edition (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Sv,Ko,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"Minecraft Legends (USA)": {
 		"languages": []
@@ -2158,6 +2281,9 @@
 	"New Super Lucky's Tale (USA)": {
 		"languages": []
 	},
+	"Nickelodeon All-Star Brawl (USA)": {
+		"languages": []
+	},
 	"Nickelodeon Kart Racers (USA)": {
 		"languages": []
 	},
@@ -2167,8 +2293,12 @@
 	"Nickelodeon Kart Racers 3 - Slime Speedway (USA)": {
 		"languages": []
 	},
-	"Nier Replicant Ver. 1.22474487139... (USA)": {
+	"Nickelodeon SpongeBob SquarePants - The Cosmic Shake (USA)": {
 		"languages": []
+	},
+	"Nier Replicant Ver. 1.22474487139... (USA)": {
+		"languages": [],
+		"localName": "NieR Replicant Ver. 1.22474487139..."
 	},
 	"Nikoderiko - The Magical World - Director's Cut (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pt", "Ru", "Zh"]
@@ -2188,6 +2318,9 @@
 	},
 	"Offroad Racing - Buggy X ATV X Moto (USA)": {
 		"languages": []
+	},
+	"Okami HD (USA) (En,Ja,Fr,De)": {
+		"languages": ["De", "En", "Fr", "Ja"]
 	},
 	"Olympic Games Tokyo 2020 - The Official Video Game (USA)": {
 		"languages": []
@@ -2210,9 +2343,6 @@
 	"Onrush (USA, Europe)": {
 		"languages": []
 	},
-	"Ookami HD (USA) (En,Ja,Fr,De)": {
-		"languages": ["De", "En", "Fr", "Ja"]
-	},
 	"Ori and the Blind Forest - Definitive Edition (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pt", "Ru", "Zh"]
 	},
@@ -2222,10 +2352,10 @@
 	"Outer Worlds, The (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Outlast + Outlast - Whistleblower (USA, Korea)": {
+	"Outlast Trinity (USA, Korea) (Outlast + Outlast - Whistleblower)": {
 		"languages": []
 	},
-	"Outlast II (USA, Korea)": {
+	"Outlast Trinity (USA, Korea) (Outlast II)": {
 		"languages": []
 	},
 	"Outriders (Russia)": {
@@ -2247,6 +2377,9 @@
 		"languages": []
 	},
 	"Override - Mech City Brawl (USA)": {
+		"languages": []
+	},
+	"Override 2 - Super Mech League (Europe)": {
 		"languages": []
 	},
 	"Overwatch (Europe)": {
@@ -2273,7 +2406,7 @@
 	"PGA Tour 2K23 (USA)": {
 		"languages": []
 	},
-	"PGA Tour 2K23 (USA) (Xbox Series X Hybrid)": {
+	"PGA Tour 2K23 (USA) (Rev 1)": {
 		"languages": []
 	},
 	"PJ Masks - Heroes of the Night (USA)": {
@@ -2284,6 +2417,9 @@
 	},
 	"Pac-Man Museum+ (USA)": {
 		"languages": []
+	},
+	"Pac-Man World 2 Re-Pac (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pt", "Ru", "Zh"]
 	},
 	"Pac-Man World Re-Pac (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Ru", "Zh"]
@@ -2318,6 +2454,12 @@
 	"Peppa Pig - World Adventures (USA)": {
 		"languages": []
 	},
+	"Persona 3 Reload (Europe)": {
+		"languages": []
+	},
+	"Persona 5 Royal (USA)": {
+		"languages": []
+	},
 	"Persona 5 Tactica (USA)": {
 		"languages": []
 	},
@@ -2336,6 +2478,9 @@
 	"Pillars of Eternity - Complete Edition (USA) (En,Fr,De,Es,It,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Ru"]
 	},
+	"Pillars of Eternity II - Deadfire - Ultimate Edition (USA) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Ru", "Zh"]
+	},
 	"PixARK (USA)": {
 		"languages": []
 	},
@@ -2351,17 +2496,19 @@
 	"Plants vs. Zombies - Battle for Neighborville (USA)": {
 		"languages": []
 	},
-	"Plants vs. Zombies - Garden Warfare (USA)": {
+	"Plants vs. Zombies - Garden Warfare (USA) (Rev 1)": {
 		"languages": []
 	},
-	"Plants vs. Zombies - Garden Warfare (USA, Japan) (Rev 1)": {
-		"languages": []
+	"Plants vs. Zombies - Garden Warfare (USA, Japan)": {
+		"languages": [],
+		"localName": "プラント　ｖｓ．　ゾンビ　ガーデンウォーフェア"
 	},
 	"Plants vs. Zombies - Garden Warfare 2 (USA)": {
 		"languages": []
 	},
 	"PlayerUnknown's Battlegrounds (USA, Asia)": {
-		"languages": []
+		"languages": [],
+		"localName": "絕地求生"
 	},
 	"Port Royale 4 (USA) (En,Fr,De,Es,It,Pt,Zh,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pt", "Ru", "Zh"]
@@ -2387,8 +2534,8 @@
 	"Prey (USA)": {
 		"languages": []
 	},
-	"Prince of Persia - The Lost Crown (USA)": {
-		"languages": []
+	"Prince of Persia - The Lost Crown (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Ar,Fa)": {
+		"languages": ["Ar", "De", "En", "Es", "Fa", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Prison Architect (USA)": {
 		"languages": []
@@ -2396,7 +2543,7 @@
 	"Professor Rubik's Brain Fitness (USA)": {
 		"languages": []
 	},
-	"Project Cars (USA)": {
+	"Project Cars (USA, Europe)": {
 		"languages": []
 	},
 	"Project Cars - Game of the Year Edition (USA)": {
@@ -2422,9 +2569,16 @@
 		"languages": ["Ja"],
 		"localName": "サイコブレイク　２"
 	},
+	"Psycho-Pass - Mandatory Happiness (Asia)": {
+		"languages": [],
+		"localName": "心靈判官：無法抉擇的幸福."
+	},
 	"Psycho-Pass - Sentaku Naki Koufuku (Japan)": {
 		"languages": [],
 		"localName": "ＰＳＹＣＨＯ－ＰＡＳＳ　サイコパス　選択なき幸福"
+	},
+	"Psychonauts 2 (Europe)": {
+		"languages": []
 	},
 	"Puyo Puyo Tetris (Japan)": {
 		"languages": ["Ja"],
@@ -2440,7 +2594,8 @@
 		"languages": []
 	},
 	"R.B.I. Baseball 17 (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "R.B.I. Baseball 2017"
 	},
 	"R.B.I. Baseball 18 (USA)": {
 		"languages": []
@@ -2461,6 +2616,9 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"]
 	},
 	"Rabbids Invasion - The Interactive TV Show (USA)": {
+		"languages": []
+	},
+	"Race with Ryan - Road Trip Deluxe Edition (USA)": {
 		"languages": []
 	},
 	"Rad Rodgers (Europe)": {
@@ -2492,6 +2650,10 @@
 	},
 	"Rare Replay (USA, Europe)": {
 		"languages": []
+	},
+	"Rayman Legends (China)": {
+		"languages": [],
+		"localName": "雷曼 传奇"
 	},
 	"Rayman Legends (USA, Europe)": {
 		"languages": []
@@ -2541,6 +2703,9 @@
 	"Resident Evil 3 (USA)": {
 		"languages": []
 	},
+	"Resident Evil 4 (USA)": {
+		"languages": []
+	},
 	"Resident Evil 5 (Europe)": {
 		"languages": []
 	},
@@ -2575,13 +2740,18 @@
 		"languages": []
 	},
 	"Rime (USA) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"],
+		"localName": "RiME"
 	},
 	"Rims Racing (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "RiMS Racing"
 	},
 	"Rise of the Tomb Raider (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
+	},
+	"River City Girls 2 (USA)": {
+		"languages": []
 	},
 	"Road Rage (USA)": {
 		"languages": []
@@ -2595,10 +2765,10 @@
 	"Rocket League (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Ko,Ru,Tr)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pt", "Ru", "Tr"]
 	},
-	"Rocket League (USA) (Rev 1)": {
+	"Rocket League - Collector's Edition (USA, Europe)": {
 		"languages": []
 	},
-	"Rocket League (USA, Europe)": {
+	"Rocket League - Ultimate Edition (USA)": {
 		"languages": []
 	},
 	"Rogue Stormers (USA, Europe)": {
@@ -2666,12 +2836,13 @@
 		"languages": ["Zh"],
 		"localName": "三國志 13"
 	},
-	"Scarlet Nexus (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru)": {
+	"Scarlet Nexus (USA, Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pt", "Ru", "Zh"],
 		"localName": "スカーレットネクサス"
 	},
 	"ScreamRide (World) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"],
+		"localName": "スクリームライド"
 	},
 	"Scribblenauts Showdown (USA)": {
 		"languages": []
@@ -2680,7 +2851,7 @@
 		"languages": []
 	},
 	"Sebastien Loeb Rally Evo (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Sega Genesis Classics (USA)": {
 		"languages": []
@@ -2704,10 +2875,13 @@
 	"Shadow of the Tomb Raider - Definitive Edition (USA) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
+	"Shadow of the Tomb Raider - Definitive Edition (USA) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru) (Rev 1)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ko", "Pl", "Pt", "Ru", "Zh"]
+	},
 	"Shadows - Awakening (USA)": {
 		"languages": []
 	},
-	"Shape Up (USA)": {
+	"Shape Up (USA, Europe)": {
 		"languages": []
 	},
 	"Shaq Fu - A Legend Reborn (USA, Europe)": {
@@ -2805,10 +2979,14 @@
 	"Sonic Colors - Ultimate (USA)": {
 		"languages": []
 	},
-	"Sonic Frontiers (USA) (En,Ja,Fr,De,Es,It)": {
+	"Sonic Forces (China)": {
+		"languages": [],
+		"localName": "索尼克力量"
+	},
+	"Sonic Frontiers (USA, Europe) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Sonic Mania Plus (USA)": {
+	"Sonic Mania Plus (USA, Europe)": {
 		"languages": []
 	},
 	"Sonic Origins Plus (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
@@ -2819,6 +2997,9 @@
 	},
 	"Sonic X Shadow Generations (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Th)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Th", "Zh"]
+	},
+	"Soul Hackers 2 (USA, Europe) (En,Ja)": {
+		"languages": ["En", "Ja"]
 	},
 	"Soulcalibur VI (USA, Europe) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
@@ -2844,14 +3025,17 @@
 	"Spintires - Mudrunner - American Wilds (USA)": {
 		"languages": []
 	},
-	"Spyro - Reignited Trilogy (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ar) (Rev 1)": {
+	"Spyro - Reignited Trilogy (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ar)": {
 		"languages": ["Ar", "Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Sv"]
 	},
-	"Spyro - Reignited Trilogy (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ar)": {
+	"Spyro - Reignited Trilogy (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ar) (Rev 1)": {
 		"languages": ["Ar", "Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Sv"]
 	},
 	"Star Ocean - The Divine Force (USA)": {
 		"languages": []
+	},
+	"Star Trek - Resurgence (USA) (En,Fr,De,Es,Zh)": {
+		"languages": ["De", "En", "Es", "Fr", "Zh"]
 	},
 	"Star Trek Prodigy - Supernova (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ar)": {
 		"languages": ["Ar", "Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Sv"]
@@ -2895,7 +3079,7 @@
 	"Steep (USA, Europe)": {
 		"languages": []
 	},
-	"Steven Universe - Save the Light & OK K.O.! Let's Play Heroes 2 Games in 1 (USA)": {
+	"Steven Universe - Save the Light & OK K.O.! Let's Play Heroes (USA)": {
 		"languages": []
 	},
 	"Story of Seasons - Friends of Mineral Town (USA)": {
@@ -2948,7 +3132,8 @@
 		"languages": []
 	},
 	"Sunset Overdrive (World) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"],
+		"localName": "サンセット オーバードライブ"
 	},
 	"Super Bomberman R (USA)": {
 		"languages": []
@@ -3011,7 +3196,8 @@
 		"languages": []
 	},
 	"Tekken 7 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "鉄拳７"
 	},
 	"Tempest 4000 (USA)": {
 		"languages": []
@@ -3028,6 +3214,9 @@
 	"Terminator - Resistance (USA) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Pt", "Ru"]
 	},
+	"Terminator 2D - No Fate (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Uk)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Uk", "Zh"]
+	},
 	"Terraria (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
@@ -3035,9 +3224,17 @@
 		"languages": []
 	},
 	"TheHunter - Call of the Wild (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "theHunter - Call of the Wild"
 	},
 	"TheHunter - Call of the Wild - 2019 Edition (USA)": {
+		"languages": [],
+		"localName": "theHunter - Call of the Wild - 2019 Edition"
+	},
+	"Them's Fightin' Herds (USA, Europe)": {
+		"languages": []
+	},
+	"Thief (Canada)": {
 		"languages": []
 	},
 	"Thief (Japan)": {
@@ -3045,7 +3242,7 @@
 		"localName": "シーフ"
 	},
 	"Thief (USA)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"This War of Mine - The Little Ones (Europe)": {
 		"languages": []
@@ -3056,7 +3253,7 @@
 	"Tiny Tina's Wonderlands (USA)": {
 		"languages": []
 	},
-	"Tiny Tina's Wonderlands (USA) (Rev 1)": {
+	"Tiny Tina's Wonderlands - Next-Level Edition (USA)": {
 		"languages": []
 	},
 	"Titan Quest (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru)": {
@@ -3078,14 +3275,20 @@
 	"Tom Clancy's Ghost Recon - Wildlands (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Ar)": {
 		"languages": ["Ar", "Cs", "De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Tom Clancy's Rainbow Six Siege (Europe)": {
-		"languages": []
+	"Tom Clancy's Rainbow Six Extraction (Europe)": {
+		"languages": ["En"]
 	},
 	"Tom Clancy's Rainbow Six Siege (Japan, Europe)": {
 		"languages": [],
 		"localName": "レインボーシックス　シージ"
 	},
+	"Tom Clancy's Rainbow Six Siege (USA, Europe)": {
+		"languages": []
+	},
 	"Tom Clancy's The Division (USA, Europe)": {
+		"languages": []
+	},
+	"Tom Clancy's The Division 2 (Europe)": {
 		"languages": []
 	},
 	"Tom Clancy's The Division 2 (Russia)": {
@@ -3099,6 +3302,12 @@
 		"localName": "トゥームレイダー　ディフィニティブエディション"
 	},
 	"Tomb Raider - Definitive Edition (USA) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,Ar)": {
+		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Tomb Raider - Definitive Edition (USA) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,Ar) (Rev 1)": {
+		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+	},
+	"Tomb Raider - Definitive Edition (USA) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,Ar) (Rev 2)": {
 		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
 	},
 	"Tony Hawk's Pro Skater 1 + 2 (Australia)": {
@@ -3128,13 +3337,13 @@
 	"Tour de France, Le - Season 2018 (France)": {
 		"languages": []
 	},
-	"Tower of Guns - Special Edition (Europe)": {
-		"languages": []
+	"Tower of Guns - Special Edition (Europe, Brazil)": {
+		"languages": ["En"]
 	},
 	"Town of Light, The (USA)": {
 		"languages": []
 	},
-	"Toy Soldiers - War Chest - Hall of Fame Edition (USA)": {
+	"Toy Soldiers - War Chest (USA)": {
 		"languages": []
 	},
 	"Trackmania Turbo (USA, Europe)": {
@@ -3164,10 +3373,14 @@
 	"Transformers - Rise of the Dark Spark (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
+	"Trials Fusion (China)": {
+		"languages": [],
+		"localName": "特技摩托：聚变"
+	},
 	"Trials Fusion (USA)": {
 		"languages": []
 	},
-	"Trials Fusion - The Awesome MAX Edition (Europe)": {
+	"Trials Fusion - The Awesome Max Edition (Europe)": {
 		"languages": []
 	},
 	"Trials Rising (USA)": {
@@ -3190,6 +3403,9 @@
 	},
 	"Truck Racing Championship (USA)": {
 		"languages": []
+	},
+	"Tunic (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Uk,El,Cs,Hu,Ar,Tr,Ro,Bg)": {
+		"languages": ["Ar", "Bg", "Cs", "Da", "De", "El", "En", "Es", "Fi", "Fr", "Hu", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ro", "Ru", "Sv", "Tr", "Uk", "Zh"]
 	},
 	"UglyDolls - An Imperfect Adventure (USA)": {
 		"languages": []
@@ -3215,10 +3431,13 @@
 	"Vampyr (USA)": {
 		"languages": []
 	},
-	"Victor Vran - Overkill Edition (Europe)": {
+	"Victor Vran (Europe)": {
 		"languages": []
 	},
 	"Vikings - Wolves of Midgard (USA)": {
+		"languages": []
+	},
+	"Voice of Germany, The - I Want You (Germany)": {
 		"languages": []
 	},
 	"WRC 5 (USA, Europe)": {
@@ -3306,8 +3525,8 @@
 	"Watch Dogs - Legion (Russia)": {
 		"languages": []
 	},
-	"Watch Dogs - Legion (USA)": {
-		"languages": []
+	"Watch Dogs - Legion (USA, Europe)": {
+		"languages": ["En"]
 	},
 	"Watch Dogs 2 (Japan)": {
 		"languages": [],
@@ -3335,11 +3554,11 @@
 	"Who Wants to Be a Millionaire (USA)": {
 		"languages": []
 	},
-	"Witcher 3, The - Wild Hunt (Europe)": {
-		"languages": []
+	"Witcher 3, The - Wild Hunt (Europe) (En,Pl,Ru,Cs,Hu)": {
+		"languages": ["Cs", "En", "Hu", "Pl", "Ru"]
 	},
-	"Witcher 3, The - Wild Hunt (Japan)": {
-		"languages": [],
+	"Witcher 3, The - Wild Hunt (Japan) (En,Ja)": {
+		"languages": ["En", "Ja"],
 		"localName": "ウィッチャー３　ワイルドハント"
 	},
 	"Witcher 3, The - Wild Hunt (USA) (En,Fr,Es,Pt,Pl)": {
@@ -3393,18 +3612,21 @@
 	"Wolfenstein - The Old Blood (USA, Europe) (En,Fr,Es,It,Pl,Ru)": {
 		"languages": ["En", "Es", "Fr", "It", "Pl", "Ru"]
 	},
-	"Wolfenstein - Youngblood (Russia)": {
-		"languages": []
+	"Wolfenstein - Youngblood (Europe) (En,Fr,Es,It,Pl,Ru)": {
+		"languages": ["En", "Es", "Fr", "It", "Pl", "Ru"]
 	},
 	"Wolfenstein - Youngblood (USA) (En,Fr,Es,Pt,Zh,Ko)": {
 		"languages": ["En", "Es", "Fr", "Ko", "Pt", "Zh"]
+	},
+	"Wolfenstein II - The New Colossus (Europe) (En,Fr,Es,It)": {
+		"languages": ["En", "Es", "Fr", "It"]
 	},
 	"Wolfenstein II - The New Colossus (Japan)": {
 		"languages": [],
 		"localName": "ウルフェンシュタインＩＩ：ザ　ニューコロッサス"
 	},
-	"Wolfenstein II - The New Colossus (Russia)": {
-		"languages": []
+	"Wolfenstein II - The New Colossus (UK, Russia) (En,Pl,Ru)": {
+		"languages": ["En", "Pl", "Ru"]
 	},
 	"Wolfenstein II - The New Colossus (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
@@ -3428,14 +3650,18 @@
 	"Worms Battlegrounds + Worms W.M.D (USA)": {
 		"languages": []
 	},
-	"Worms Rumble (USA)": {
-		"languages": []
+	"Worms Rumble (USA, Europe) (En,Fr)": {
+		"languages": ["En", "Fr"]
 	},
 	"Worms W.M.D (USA)": {
 		"languages": []
 	},
 	"Wreckfest (USA)": {
 		"languages": []
+	},
+	"Wushuang Dashe 2 Zhongji Ban (China)": {
+		"languages": [],
+		"localName": "无双大蛇2 终极版"
 	},
 	"XCOM 2 (USA, Europe)": {
 		"languages": []
@@ -3467,11 +3693,15 @@
 	"Yoku's Island Express (USA)": {
 		"languages": []
 	},
-	"Yooka-Laylee (USA) (En,Fr,De,Es,It,Ru)": {
+	"Yooka-Laylee (USA, Europe) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
 	},
-	"Yooka-Laylee and the Impossible Lair (USA) (En,Fr,De,Es,Zh)": {
+	"Yooka-Laylee and the Impossible Lair (USA, Europe) (En,Fr,De,Es,Zh)": {
 		"languages": ["De", "En", "Es", "Fr", "Zh"]
+	},
+	"Zhen Sanguo Wushuang 7 - Diguo (China)": {
+		"languages": [],
+		"localName": "真三国无双7帝国"
 	},
 	"Zhen Sanguo Wushuang 7 - Empires (Asia)": {
 		"languages": ["Zh"],
@@ -3489,6 +3719,10 @@
 	"Zombieland - Double Tap - Roadtrip (USA) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
+	"Zoo Tycoon (China)": {
+		"languages": [],
+		"localName": "动物园大亨"
+	},
 	"Zoo Tycoon (Japan, Europe)": {
 		"languages": [],
 		"localName": "ズー　タイクーン"
@@ -3502,7 +3736,7 @@
 	"Zumba Fitness - World Party (USA)": {
 		"languages": []
 	},
-	"eFootball PES 2020 (Latin America)": {
+	"eFootball PES 2020 (USA)": {
 		"languages": []
 	},
 	"eFootball PES 2021 - Season Update (USA)": {

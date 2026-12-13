@@ -24,7 +24,8 @@
 		"languages": ["En"]
 	},
 	"4x4 Evo (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "4x4 Evolution"
 	},
 	"90 Minutes - Sega Championship Football (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -38,7 +39,7 @@
 	"Action Replay CDX Version 3.0 (France) (Unl)": {
 		"languages": ["Fr"]
 	},
-	"Advanced Daisenryaku - Sturm ueber Europa - Der Deutsche Blitzkrieg (Japan)": {
+	"Advanced Daisenryaku - Sturm uber Europa - Der Deutsche Blitzkrieg (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アドバンスド大戦略　～ヨーロッパの嵐・ドイツ電撃作戦～"
 	},
@@ -117,6 +118,9 @@
 	"AirForce Delta (USA)": {
 		"languages": ["En"]
 	},
+	"AirForce Delta (USA) (Demo)": {
+		"languages": ["En"]
+	},
 	"Akihabara Dennou-gumi Pata Pies! (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アキハバラ電脳組　パタＰｉｅｓ！"
@@ -134,7 +138,8 @@
 		"languages": ["En"]
 	},
 	"Alien Front Online (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Alienfront Online"
 	},
 	"Alone in the Dark - The New Nightmare (Europe) (Disc 1)": {
 		"languages": ["En"]
@@ -186,7 +191,7 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Army Men - Sarge's Heroes (USA)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Army Men - Sarge's Heroes (USA) (Demo)": {
 		"languages": []
@@ -214,7 +219,7 @@
 		"languages": ["Ja"],
 		"localName": "あつまれ！ぐるぐる温泉ＢＢ"
 	},
-	"Bakumatsu Roman Daini Maku - Gekka no Kenshi - Final Edition (Japan)": {
+	"Bakumatsu Roman Dainimaku - Gekka no Kenshi - Final Edition (Japan)": {
 		"languages": ["Ja"],
 		"localName": "幕末浪漫第二幕　月華の剣士　～ファイナル・エディション～"
 	},
@@ -259,7 +264,7 @@
 		"localName": "ビックリマン　２０００　－　ビバ！フェスチバァ！"
 	},
 	"Biohazard - Code - Veronica (Japan) (Disc 1)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "バイオハザード　コード：ベロニカ"
 	},
 	"Biohazard - Code - Veronica (Japan) (Disc 1) (Genteiban)": {
@@ -267,7 +272,7 @@
 		"localName": "バイオハザード　コード：ベロニカ"
 	},
 	"Biohazard - Code - Veronica (Japan) (Disc 2)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "バイオハザード　コード：ベロニカ"
 	},
 	"Biohazard - Code - Veronica (Japan) (Disc 2) (Genteiban)": {
@@ -291,10 +296,12 @@
 		"localName": "バイオハザード　コード：ベロニカ　トライアル　エディション"
 	},
 	"Biohazard 2 - Value Plus (Japan) (Disc 1)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "バイオハザード２　バリュー　プラス"
 	},
 	"Biohazard 2 - Value Plus (Japan) (Disc 2)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "バイオハザード２　バリュー　プラス"
 	},
 	"Biohazard 3 - Last Escape (Japan)": {
 		"languages": ["Ja"],
@@ -308,21 +315,32 @@
 		"languages": ["Ja"],
 		"localName": "ブラックマトリクス　アドヴァンスト"
 	},
+	"Bleem! for Gran Turismo 2 (USA) (Unl)": {
+		"languages": ["En"]
+	},
+	"Bleem! for Metal Gear Solid (USA) (Unl)": {
+		"languages": ["En"],
+		"localName": "Bleemcast! for Metal Gear Solid"
+	},
+	"Bleem! for Tekken 3 (USA) (Unl)": {
+		"languages": ["En"],
+		"localName": "Bleemcast! for Tekken 3"
+	},
 	"Blue Stinger (Europe)": {
 		"languages": ["En"]
 	},
 	"Blue Stinger (France)": {
 		"languages": ["Fr"]
 	},
-	"Blue Stinger (Germany) (En,De)": {
-		"languages": ["De", "En"]
+	"Blue Stinger (Germany)": {
+		"languages": ["De"]
 	},
 	"Blue Stinger (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ブルー　スティンガー"
 	},
 	"Blue Stinger (USA)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Blue-Sky-Blue[s] - Sora o Mau Tsubasa (Japan)": {
 		"languages": ["Ja"],
@@ -360,7 +378,8 @@
 		"localName": "バウンティハンターサラ　ホーリーマウンテンの帝王"
 	},
 	"Breakers (USA, Japan) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "ブレイカーズ"
 	},
 	"Broadband Passport (Japan)": {
 		"languages": ["Ja"],
@@ -435,7 +454,7 @@
 	},
 	"Capcom vs. SNK - Millennium Fight 2000 (Japan) (Tentou Taikenban)": {
 		"languages": ["Ja"],
-		"localName": "カプコンバーサスエスエヌケイ　ミレニアムファイト　２０００"
+		"localName": "カプコン　バーサス　エス・エヌ・ケイ　ミレニアムファイト　２０００"
 	},
 	"Capcom vs. SNK - Millennium Fight 2000 Pro (Japan)": {
 		"languages": ["Ja"],
@@ -446,7 +465,8 @@
 		"localName": "カプコン　バーサス　エス・エヌ・ケイ　２　ミリオネア　ファイティング　２００１"
 	},
 	"Captain Tomaday (USA, Japan) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "キャプテン・トマディ"
 	},
 	"Card of Destiny - Hikari to Yami no Tougousha (Japan)": {
 		"languages": ["Ja"],
@@ -473,8 +493,8 @@
 	"Centipede (USA)": {
 		"languages": ["En"]
 	},
-	"Championship Surfer (Europe) (Beta) (2000-10-24)": {
-		"languages": []
+	"Championship Surfer (Europe) (En,Fr,De) (Beta) (2000-10-24)": {
+		"languages": ["De", "En", "Fr"]
 	},
 	"Championship Surfer (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -535,9 +555,13 @@
 		"languages": ["Ja"],
 		"localName": "超鋼戦紀キカイオー"
 	},
+	"Choukou Senki Kikaioh (Japan) (Tentou Taikenban)": {
+		"languages": ["Ja"],
+		"localName": "超鋼戦紀　キカイオー"
+	},
 	"Choukou Senki Kikaioh for Matching Service (Japan)": {
 		"languages": ["Ja"],
-		"localName": "超鋼戦紀キカイオー　ｆｏｒ　Ｍａｔｃｈｉｎｇ　Ｓｅｒｖｉｃｅ"
+		"localName": "超鋼戦紀　キカイオー　ｆｏｒ　Ｍａｔｃｈｉｎｇ　Ｓｅｒｖｉｃｅ"
 	},
 	"Christmas Seaman - Omoi o Tsutaeru Mou Hitotsu no Houhou (Japan) (Message Disc)": {
 		"languages": ["Ja"],
@@ -552,7 +576,7 @@
 		"localName": "チューチューロケット！"
 	},
 	"Chu-Chu Rocket! (Japan) (Taikenban)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "チューチューロケット！"
 	},
 	"ChuChu Rocket! (Europe) (En,Ja,Fr,De,Es)": {
@@ -583,11 +607,19 @@
 	"Coaster Works (USA)": {
 		"languages": ["En"]
 	},
-	"Comic Party (Japan) (Disc 1)": {
+	"Comic Party (Japan) (Disc 1) (Rev A)": {
+		"languages": ["Ja"],
+		"localName": "こみっくパーティー"
+	},
+	"Comic Party (Japan) (Disc 1) (Rev B)": {
 		"languages": ["Ja"],
 		"localName": "こみっくパーティー"
 	},
 	"Comic Party (Japan) (Disc 2)": {
+		"languages": ["Ja"],
+		"localName": "こみっくパーティー"
+	},
+	"Comic Party (Japan) (Disc 2) (Rev B)": {
 		"languages": ["Ja"],
 		"localName": "こみっくパーティー"
 	},
@@ -598,8 +630,8 @@
 		"languages": ["De", "En", "Es", "Fr", "Ja"],
 		"localName": "コンフィデンシャル・ミッション"
 	},
-	"Confidential Mission (USA)": {
-		"languages": []
+	"Confidential Mission (USA) (En,Ja,Fr,De,Es)": {
+		"languages": ["De", "En", "Es", "Fr", "Ja"]
 	},
 	"Conflict Zone (Europe) (En,Fr,De)": {
 		"languages": ["De", "En", "Fr"]
@@ -637,8 +669,8 @@
 		"languages": ["Ja"],
 		"localName": "クレイジータクシー"
 	},
-	"Crazy Taxi (USA)": {
-		"languages": ["En"]
+	"Crazy Taxi (USA) (En,Ja)": {
+		"languages": ["En", "Ja"]
 	},
 	"Crazy Taxi 2 (Europe) (En,Ja,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr", "Ja"]
@@ -807,11 +839,11 @@
 	"Death Crimson OX (USA)": {
 		"languages": ["En"]
 	},
-	"Debug Indie Sampler 1 (UK) (Unl)": {
+	"Debug Indie Sampler #1 (UK) (Unl)": {
 		"languages": ["En"]
 	},
-	"Debug Indie Sampler 2 (UK) (Unl)": {
-		"languages": []
+	"Debug Indie Sampler #2 (UK) (Unl)": {
+		"languages": ["En"]
 	},
 	"Deep Fighter (Europe) (En,It) (Disc 1)": {
 		"languages": ["En", "It"]
@@ -912,8 +944,8 @@
 	"Disney's Dinosaur (Europe) (En,Fr,De,Es,It) (Beta) (2000-10-05)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Disney's Dinosaur (USA)": {
-		"languages": ["En"]
+	"Disney's Dinosaur (USA) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Disney's Donald Duck - Goin' Quackers (USA)": {
 		"languages": []
@@ -922,27 +954,31 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Disney-Pixar Buzz Lightyear of Star Command (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Disney/Pixar's Buzz Lightyear of Star Command"
 	},
 	"Disney-Pixar Buzz Lightyear of Star Command (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Disney/Pixar's Buzz Lightyear of Star Command"
 	},
 	"Disney-Pixar Captain Buzz Lightyear - Star Command (Germany)": {
 		"languages": ["De"]
 	},
-	"Disney-Pixar Les Aventures de Buzz L'Eclair (France)": {
+	"Disney-Pixar Les Aventures de Buzz l'Eclair (France)": {
 		"languages": ["Fr"]
 	},
 	"Disney-Pixar Toy Story 2 - Buzz Lightyear eilt zur Hilfe! (Germany)": {
 		"languages": ["De"]
 	},
 	"Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Disney/Pixar's Toy Story 2 - Buzz Lightyear to the Rescue!"
 	},
 	"Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Disney/Pixar's Toy Story 2 - Buzz Lightyear to the Rescue!"
 	},
-	"Disney-Pixar Toy Story 2 - Buzz l'Eclair a la Rescousse ! (France)": {
+	"Disney-Pixar Toy Story 2 - Buzz l'Eclair a la rescousse ! (France)": {
 		"languages": ["Fr"]
 	},
 	"Doguu Senki - Haou (Japan)": {
@@ -982,43 +1018,56 @@
 		"localName": "ドリキャッチ　ＬＡＮＤ　ＣＲＵＩＳＥＲ　ＰＲＡＤＯ"
 	},
 	"Dorimaga GD Vol. 1 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．１"
 	},
 	"Dorimaga GD Vol. 10 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．１０"
 	},
 	"Dorimaga GD Vol. 11 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．１１"
 	},
 	"Dorimaga GD Vol. 12 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．１２"
 	},
 	"Dorimaga GD Vol. 2 (Japan) (Disc 1)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．２"
 	},
 	"Dorimaga GD Vol. 2 (Japan) (Disc 2)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．２"
 	},
 	"Dorimaga GD Vol. 3 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．３"
 	},
 	"Dorimaga GD Vol. 4 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．４"
 	},
 	"Dorimaga GD Vol. 5 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．５"
 	},
 	"Dorimaga GD Vol. 6 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．６"
 	},
 	"Dorimaga GD Vol. 7 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．７"
 	},
 	"Dorimaga GD Vol. 8 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．８"
 	},
 	"Dorimaga GD Vol. 9 (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ドリマガＧＤ　Ｖｏｌ．９"
 	},
 	"Dousoukai 2 - Again & Refrain (Japan)": {
 		"languages": ["Ja"],
@@ -1151,33 +1200,45 @@
 	"Dreamcast Middleware Conference Demo Disc Part.2 (Japan)": {
 		"languages": ["Ja"]
 	},
-	"Dreamcast Promotion Disk (Japan)": {
+	"Dreamcast Promotion Disk (Japan) (610-7027)": {
 		"languages": ["Ja"]
 	},
+	"Dreamcast Promotion Disk (Japan) (610-7124)": {
+		"languages": ["Ja"],
+		"localName": "ドリームキャスト　プロモーションディスク"
+	},
 	"Dreamcast System-Disc 2 (Japan)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Dreamcast VM Data-shuu (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ドリームキャストＶＭデータ集"
 	},
+	"Dreamcast de Network!! Demonstration Disc (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ドリームキャストＤＥネットワーク！！　～デモンストレーション・ディスク～"
+	},
 	"Dreamkey (Australia)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Internet Browser Disc"
 	},
 	"Dreamkey (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Internet Browser Disc"
 	},
 	"Dreamkey (Europe) (Rev B)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Internet Browser Disc"
 	},
 	"Dreamkey (France)": {
 		"languages": ["Fr"]
 	},
 	"Dreamkey (France) (Rev A)": {
-		"languages": []
+		"languages": ["Fr"]
 	},
 	"Dreamkey (India)": {
-		"languages": []
+		"languages": [],
+		"localName": "Internet Browser Disc"
 	},
 	"Dreamkey 3.0 (Europe) (En,Fr,De,It)": {
 		"languages": ["De", "En", "Fr", "It"]
@@ -1193,19 +1254,23 @@
 		"localName": "Software para navegação na Internet"
 	},
 	"Dreamkey Version 1.5 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Internet Browser Disk"
 	},
 	"Dreamkey Version 1.5 (France)": {
-		"languages": ["Fr"]
+		"languages": ["Fr"],
+		"localName": "Internet Browser Disc"
 	},
 	"Dreamkey Version 1.5 (Spain)": {
 		"languages": []
 	},
 	"Dreamkey Version 2.0 (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Internet Browser Disc"
 	},
 	"Dreamkey Version 2.0 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Internet Browser Disc"
 	},
 	"Dreamon Collection 2 (Europe) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
@@ -1280,7 +1345,7 @@
 		"languages": ["De", "En", "Es", "Fr"]
 	},
 	"Dreamon Volume 7 & 8 (France)": {
-		"languages": []
+		"languages": ["Fr"]
 	},
 	"Dreamon Volume 7 (Europe) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
@@ -1305,7 +1370,8 @@
 		"languages": []
 	},
 	"Dux Version 1.5 (Europe) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "デュックス １．５"
 	},
 	"Dux Version 1.5 (USA, Japan) (Unl) (Rerelease)": {
 		"languages": ["En"]
@@ -1374,7 +1440,7 @@
 		"localName": "エルドラドゲート　第１巻"
 	},
 	"Eldorado Gate Dai-2-kan (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "エルドラドゲート　第２巻"
 	},
 	"Eldorado Gate Dai-3-kan (Japan)": {
@@ -1409,7 +1475,8 @@
 		"localName": "エリュシオン　～永遠のサンクチュアリ～"
 	},
 	"Equalizer Xtreme (France) (Unl)": {
-		"languages": ["Fr"]
+		"languages": ["Fr"],
+		"localName": "Equalizer Extreme"
 	},
 	"Erde - Nezu no Ki no Shita de (Japan)": {
 		"languages": ["Ja"],
@@ -1557,8 +1624,8 @@
 		"languages": ["Ja"],
 		"localName": "Ｆ３５５チャレンジ"
 	},
-	"F355 Challenge - Passione Rossa (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+	"F355 Challenge - Passione Rossa (Europe)": {
+		"languages": ["En"]
 	},
 	"F355 Challenge - Passione Rossa (USA)": {
 		"languages": ["En"]
@@ -1567,10 +1634,12 @@
 		"languages": ["En"]
 	},
 	"Fast Striker Ver. 1.5 (Europe) (Unl) (Rerelease)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "高速ストライカー　Ｖｅｒ．１．５"
 	},
 	"Fast Striker Ver. 1.5 (World) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "高速ストライカー　Ｖｅｒ．１．５"
 	},
 	"Fatal Fury - Mark of the Wolves (USA)": {
 		"languages": ["En"]
@@ -1579,6 +1648,9 @@
 		"languages": ["En"]
 	},
 	"Fighting Force 2 (Europe) (En,Fr)": {
+		"languages": ["En", "Fr"]
+	},
+	"Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20)": {
 		"languages": ["En", "Fr"]
 	},
 	"Fighting Force 2 (Germany)": {
@@ -1590,10 +1662,10 @@
 	"Fighting Force 2 (USA) (Rev A)": {
 		"languages": ["En"]
 	},
-	"Fighting Vipers 2 (Europe) (Beta) (2000-12-26)": {
-		"languages": []
-	},
 	"Fighting Vipers 2 (Europe) (En,Ja,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+	},
+	"Fighting Vipers 2 (Europe) (En,Ja,Fr,De,Es,It) (Beta) (2000-12-26)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Fighting Vipers 2 (Japan) (En,Ja)": {
@@ -1608,11 +1680,11 @@
 		"localName": "ファイヤープロレスリングＤ"
 	},
 	"First Kiss Story (Japan) (Disc 1)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "ファーストＫｉｓｓ☆物語"
 	},
 	"First Kiss Story (Japan) (Disc 2)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "ファーストＫｉｓｓ☆物語"
 	},
 	"First Kiss Story II - Anata ga Iru kara (Japan) (Disc 1)": {
@@ -1623,7 +1695,7 @@
 		"languages": ["Ja"],
 		"localName": "ファーストＫｉｓｓ☆物語Ⅱ　～あなたがいるから～"
 	},
-	"Fish Eyes + Wild (Japan)": {
+	"Fish Eyes Wild (Japan)": {
 		"languages": ["Ja"],
 		"localName": "フィッシュアイズ・ワイルド"
 	},
@@ -1644,7 +1716,7 @@
 	},
 	"For Symphony - With All One's Heart (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ｆｏｒ　Ｓｙｍｐｈｏｎｙ　～ｗｉｔｈ　ａｌｌ　ｏｎｅ’ｓ　ｈｅａｒｔ～"
+		"localName": "フォーシンフォニー"
 	},
 	"Fragrance Tale (Japan)": {
 		"languages": ["Ja"],
@@ -1708,7 +1780,8 @@
 		"localName": "がんばれ！ニッポン！オリンピック２０００"
 	},
 	"Ganryu (USA, Japan) (Unl)": {
-		"languages": []
+		"languages": [],
+		"localName": "むさしがんりゅうき"
 	},
 	"Garou - Mark of the Wolves (Japan)": {
 		"languages": ["Ja"],
@@ -1746,7 +1819,8 @@
 		"localName": "ＧＥＴ！！コロニーズ"
 	},
 	"Ghost Blade (Europe) (Unl) (Limited Edition)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "ゴーストブレイド"
 	},
 	"Ghost Blade (USA, Japan) (Unl) (Rerelease)": {
 		"languages": ["En"]
@@ -1755,7 +1829,7 @@
 		"languages": ["Ja"],
 		"localName": "ジャイアントグラム　全日本プロレス２　ＩＮ　日本武道館"
 	},
-	"Giant Gram 2000 - Zen Nihon Pro Wres 3 Eikou no Yuusha-tachi (Japan)": {
+	"Giant Gram 2000 - Zen Nihon Pro Wres 3 Eikou no Yuushatachi (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ジャイアントグラム２０００　全日本プロレス３栄光の勇者達"
 	},
@@ -1822,10 +1896,12 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Grand Theft Auto 2 (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "GTA2"
 	},
 	"Grand Theft Auto 2 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "GTA2"
 	},
 	"Grandia II (Europe)": {
 		"languages": ["En"]
@@ -1843,7 +1919,7 @@
 	},
 	"Grauen no Torikago - Kapitel 1 - Keiyaku (Japan)": {
 		"languages": ["Ja"],
-		"localName": "グラウエンの鳥籠　Ｋａｐｉｔｅｌ　１　「契約」"
+		"localName": "グラウエンの鳥籠　Ｋａｐｉｔｅｌ　１「契約」"
 	},
 	"Grauen no Torikago - Kapitel 2 - Torikago (Japan)": {
 		"languages": ["Ja"],
@@ -1913,7 +1989,8 @@
 		"localName": "機動戦士ガンダム外伝　コロニーの落ちた地で…　特別版"
 	},
 	"Gunlord (Europe) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "ガンロード"
 	},
 	"Gunspike (Japan)": {
 		"languages": ["Ja"],
@@ -2057,6 +2134,10 @@
 	"Hydro Thunder (USA) (Rev 1)": {
 		"languages": ["En"]
 	},
+	"ISAO Promotion Disc by Seaman (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＩＳＡＯ　プロモーションディスク　ｂｙ　ＳＥＡＭＡＮ"
+	},
 	"Idol Janshi o Tsukutchaou (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アイドル雀士をつくっちゃおう♡"
@@ -2077,7 +2158,8 @@
 		"languages": ["En"]
 	},
 	"Imakoso!! Dreamcast with Special GD!! (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "いまこそ！！　Ｄｒｅａｍｃａｓｔ　ｗｉｔｈ　Ｓｐｅｃｉａｌ　ＧＤ！！"
 	},
 	"Imperial no Taka - Fighter of Zero (Japan)": {
 		"languages": ["Ja"],
@@ -2201,23 +2283,23 @@
 		"languages": ["Ja"],
 		"localName": "実戦パチスロ必勝法！＠ＶＰＡＣＨＩ　～コングダム～"
 	},
+	"JoJo no Kimyou na Bouken - Mirai e no Isan (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ジョジョの奇妙な冒険　未来への遺産"
+	},
+	"JoJo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban)": {
+		"languages": ["Ja"],
+		"localName": "ジョジョの奇妙な冒険　未来への遺産"
+	},
+	"JoJo no Kimyou na Bouken - Mirai e no Isan for Matching Service (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ジョジョの奇妙な冒険　未来への遺産　ｆｏｒ　Ｍａｔｃｈｉｎｇ　Ｓｅｒｖｉｃｅ"
+	},
 	"JoJo's Bizarre Adventure (Europe)": {
 		"languages": []
 	},
 	"JoJo's Bizarre Adventure (USA)": {
 		"languages": ["En"]
-	},
-	"Jojo no Kimyou na Bouken - Mirai e no Isan (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ジョジョの奇妙な冒険　～未来への遺産～"
-	},
-	"Jojo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban)": {
-		"languages": ["Ja"],
-		"localName": "ジョジョの奇妙な冒険　～未来への遺産～"
-	},
-	"Jojo no Kimyou na Bouken - Mirai e no Isan for Matching Service (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ジョジョの奇妙な冒険　～未来への遺産～　ｆｏｒ　Ｍａｔｃｈｉｎｇ　Ｓｅｒｖｉｃｅ"
 	},
 	"July (Japan)": {
 		"languages": [],
@@ -2249,10 +2331,10 @@
 		"languages": ["Ja"],
 		"localName": "カノン"
 	},
-	"Kao the Kangaroo (Europe) (Demo)": {
-		"languages": []
-	},
 	"Kao the Kangaroo (Europe) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
+	"Kao the Kangaroo (Europe) (En,Fr,De,Es,It) (Demo)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Kao the Kangaroo (USA) (En,Es)": {
@@ -2319,8 +2401,11 @@
 		"localName": "禁断のペット　シーマン　～ガゼー博士の実験島～"
 	},
 	"King of Fighters '99, The - Evolution (Japan)": {
-		"languages": ["En"],
+		"languages": ["Ja"],
 		"localName": "ザ・キング・オブ・ファイターズ’９９　ＥＶＯＬＵＴＩＯＮ"
+	},
+	"King of Fighters '99, The - Evolution (Japan) (Tentou-you Taikenban)": {
+		"languages": ["Ja"]
 	},
 	"King of Fighters 2000, The (Japan)": {
 		"languages": ["Ja"],
@@ -2330,8 +2415,8 @@
 		"languages": ["Ja"],
 		"localName": "ザ・キング・オブ・ファイターズ　２００１"
 	},
-	"King of Fighters 2002, The (Japan) (En,Ja)": {
-		"languages": ["En", "Ja"],
+	"King of Fighters 2002, The (Japan)": {
+		"languages": ["Ja"],
 		"localName": "ザ・キング・オブ・ファイターズ　２００２"
 	},
 	"King of Fighters, The - Dream Match 1999 (Japan) (En,Ja,Es,Pt)": {
@@ -2399,13 +2484,14 @@
 		"languages": ["En"]
 	},
 	"Last Hope - Pink Bullets (Europe) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "ラストホープ:ピンクバレッツ"
 	},
 	"Le Mans 24 Hours (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Le Mans 24 Hours (Japan)": {
-		"languages": ["Ja"],
+		"languages": ["En"],
 		"localName": "ル・マン　２４　アワーズ"
 	},
 	"Legacy of Kain - Soul Reaver (Europe)": {
@@ -2568,9 +2654,9 @@
 		"languages": ["Ja"],
 		"localName": "マリオネットハンドラー２"
 	},
-	"Mars Matrix (Japan) (En,Ja)": {
-		"languages": ["En", "Ja"],
-		"localName": "マーズ・マトリックス"
+	"Mars Matrix (Japan)": {
+		"languages": ["Ja"],
+		"localName": "マーズマトリックス"
 	},
 	"Mars Matrix (USA)": {
 		"languages": ["En"]
@@ -2659,14 +2745,14 @@
 	},
 	"Milky Season (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ミルキィ・シーズン"
+		"localName": "ミルキィ･シーズン"
 	},
 	"Millennium Soldier - Expendable (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Miss Moonlight (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ミス・ムーンライト"
+		"localName": "ミス･ムーンライト"
 	},
 	"Missing Parts - The Tantei Stories (Japan)": {
 		"languages": ["Ja"],
@@ -2850,7 +2936,7 @@
 	"NHL 2K (Europe)": {
 		"languages": ["En"]
 	},
-	"NHL 2K (USA)": {
+	"NHL 2K (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"NHL 2K2 (Japan)": {
@@ -2879,7 +2965,12 @@
 		"localName": "ネオ　ゴールデンログレス"
 	},
 	"Neo XYX (Europe) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "ネオ ザイクス"
+	},
+	"Neppachi - 10-renchan de Las Vegas Ryokou (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ネッパチ　～１０連チャンでラスベガス旅行～"
 	},
 	"Neppachi - 10-renchan de Las Vegas Ryokou (Japan) (Rev A)": {
 		"languages": ["Ja"],
@@ -2949,7 +3040,7 @@
 		"languages": ["Ja"],
 		"localName": "ネバーセブン　～ジ・エンド・オブ・インフィニティ～"
 	},
-	"Newpowered Generation 1 (UK) (Unl)": {
+	"Newpowered Generation #1 (UK) (Unl)": {
 		"languages": []
 	},
 	"Next Tetris, The (Europe)": {
@@ -2990,7 +3081,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Non Casual Encounter - Prologue (USA, Europe) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Encuentro No Casual - Prólogo"
 	},
 	"O-to-i-re - Dreamcast Sequencer (Japan) (En,Ja)": {
 		"languages": ["En", "Ja"],
@@ -3133,7 +3225,8 @@
 		"localName": "ファンタシースターオンライン"
 	},
 	"Phantasy Star Online (USA) (En,Ja,Fr,De,Es)": {
-		"languages": ["De", "En", "Es", "Fr", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "Ja"],
+		"localName": "ファンタシースターオンライン"
 	},
 	"Phantasy Star Online Ver. 2 (Europe) (En,Ja,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr", "Ja"]
@@ -3143,7 +3236,8 @@
 		"localName": "ファンタシースターオンライン　Ｖｅｒ．　２"
 	},
 	"Phantasy Star Online Ver. 2 (USA) (En,Ja,Fr,De,Es)": {
-		"languages": ["De", "En", "Es", "Fr", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "Ja"],
+		"localName": "ファンタシースターオンラインＶｅｒ．２"
 	},
 	"Philia - The Sequel to Elansar (Europe) (En,Fr) (Unl)": {
 		"languages": ["En", "Fr"]
@@ -3167,13 +3261,10 @@
 		"languages": ["Ja"],
 		"localName": "ＰＩＺＺＩＣＡＴＯ　ＰＯＬＫＡ　－縁鎖現夜－"
 	},
-	"Planet DC Cheats Band 1 fuer Dreamcast (Germany) (Unl)": {
+	"Planet DC Cheats Band 1 fur Dreamcast (Germany) (Unl)": {
 		"languages": ["En"]
 	},
-	"Planet DC Cheats Band 2 fuer Dreamcast (Germany) (Unl)": {
-		"languages": ["En"]
-	},
-	"Planet DC Cheats Band 3 fuer Dreamcast (Germany) (Unl)": {
+	"Planet DC Cheats Band 2 fur Dreamcast (Germany) (Unl)": {
 		"languages": ["En"]
 	},
 	"Planet DC Cheats Volume 1 (UK) (Unl)": {
@@ -3181,6 +3272,10 @@
 	},
 	"Planet DC Cheats Volume 2 (UK) (Unl)": {
 		"languages": ["En"]
+	},
+	"Planet DC Cheats Volume 3 (Europe) (Unl)": {
+		"languages": ["En"],
+		"localName": "Planet DC Cheats Band 3 für Dreamcast"
 	},
 	"Planet Ring (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -3220,7 +3315,7 @@
 		"localName": "パワージェットレーシング２００１"
 	},
 	"Power Smash - Sega Professional Tennis (Japan)": {
-		"languages": ["En"],
+		"languages": ["Ja"],
 		"localName": "パワースマッシュ"
 	},
 	"Power Smash - Sega Professional Tennis (Japan) (Demo 1)": {
@@ -3392,7 +3487,7 @@
 	"Quake III - Arena (USA)": {
 		"languages": ["En"]
 	},
-	"Qui Veut Gagner des Millions (France)": {
+	"Qui veut gagner des millions (France)": {
 		"languages": ["Fr"]
 	},
 	"Quiz Aa Megami-sama - Tatakau Tsubasa to Tomoni (Japan)": {
@@ -3403,7 +3498,7 @@
 		"languages": ["Ja"],
 		"localName": "クイズ　ああっ女神さまっ　～闘う翼とともに～　特別おまけＧＤ‐ＲＯＭ"
 	},
-	"R7 - Regulation 7 (Japan)": {
+	"R7 - Regulation #7 (Japan)": {
 		"languages": ["Ja"]
 	},
 	"Racing Simulation - Monaco Grand Prix (Europe) (En,Fr,De,Es,It)": {
@@ -3534,9 +3629,10 @@
 		"localName": "レッドラインレーサー"
 	},
 	"Redux - Dark Matters (Europe) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "戻コてきた：のダークマター"
 	},
-	"Reel Fishing + Wild (USA)": {
+	"Reel Fishing Wild (USA)": {
 		"languages": ["En"]
 	},
 	"Remember 11 - The Age of Infinity - Promotion Disc (Japan)": {
@@ -3639,7 +3735,7 @@
 	"Roadsters (USA)": {
 		"languages": ["En"]
 	},
-	"Roommania 203 (Japan)": {
+	"Roommania #203 (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ルーマニア＃２０３"
 	},
@@ -3686,15 +3782,15 @@
 		"languages": ["Ja"],
 		"localName": "セガガガ"
 	},
-	"Sakatsuku Tokudai-gou - J.League Pro Soccer Club o Tsukurou! (Japan)": {
+	"Sakatsuku Tokudaigou - J.League Pro Soccer Club o Tsukurou! (Japan)": {
 		"languages": ["Ja"],
 		"localName": "サカつく特大号　Ｊ．ＬＥＡＧＵＥ　プロサッカークラブをつくろう！"
 	},
-	"Sakatsuku Tokudai-gou - J.League Pro Soccer Club o Tsukurou! (Japan) (Rev A)": {
+	"Sakatsuku Tokudaigou - J.League Pro Soccer Club o Tsukurou! (Japan) (Rev A)": {
 		"languages": ["Ja"],
 		"localName": "サカつく特大号　Ｊ．ＬＥＡＧＵＥ　プロサッカークラブをつくろう！"
 	},
-	"Sakatsuku Tokudai-gou 2 - J.League Pro Soccer Club o Tsukurou! (Japan)": {
+	"Sakatsuku Tokudaigou 2 - J.League Pro Soccer Club o Tsukurou! (Japan)": {
 		"languages": ["Ja"],
 		"localName": "サカつく特大号２　Ｊ．ＬＥＡＧＵＥ　プロサッカークラブをつくろう！"
 	},
@@ -3718,7 +3814,7 @@
 		"languages": ["Ja"],
 		"localName": "サクラ大戦"
 	},
-	"Sakura Taisen (Japan) (Omake Disc)": {
+	"Sakura Taisen (Japan) (Omake)": {
 		"languages": ["Ja"],
 		"localName": "サクラ大戦"
 	},
@@ -3807,7 +3903,7 @@
 		"localName": "サクラ大戦オンライン　～帝都の長い日々～"
 	},
 	"Samba de Amigo (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Samba de Amigo (Japan)": {
 		"languages": ["Ja"],
@@ -3840,7 +3936,8 @@
 		"localName": "三國志Ⅵ　ｗｉｔｈ　パワーアップキット"
 	},
 	"Satazius Next (USA, Japan) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "サタゼウスネクスト"
 	},
 	"Seaman (USA)": {
 		"languages": ["En"]
@@ -3887,10 +3984,12 @@
 		"languages": ["En"]
 	},
 	"Sega Rally 2 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Sega Rally 2 - Sega Rally Championship"
 	},
 	"Sega Rally 2 (Europe) (Rev 1)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Sega Rally 2 - Sega Rally Championship"
 	},
 	"Sega Rally 2 (Japan)": {
 		"languages": ["Ja"],
@@ -3901,7 +4000,8 @@
 		"localName": "セガ・ラリー２"
 	},
 	"Sega Rally 2 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Sega Rally 2 - Sega Rally Championship"
 	},
 	"Sega Smash Pack - Volume 1 (USA)": {
 		"languages": ["En"]
@@ -3917,7 +4017,8 @@
 		"languages": ["De", "En", "Es", "Fr"]
 	},
 	"Sega Worldwide Soccer 2000 - Euro Edition (Europe) (En,Fr,De,Es)": {
-		"languages": ["De", "En", "Es", "Fr"]
+		"languages": ["De", "En", "Es", "Fr"],
+		"localName": "SWWS 2000 - Euro Edition"
 	},
 	"SegaKara for Dreamcast (Japan)": {
 		"languages": ["Ja"],
@@ -4189,10 +4290,12 @@
 		"languages": ["En"]
 	},
 	"SnoCross Championship Racing (Europe) (En,Fr,De)": {
-		"languages": ["De", "En", "Fr"]
+		"languages": ["De", "En", "Fr"],
+		"localName": "Sno-Cross Championship Racing"
 	},
 	"SnoCross Championship Racing (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Sno-Cross Championship Racing"
 	},
 	"Snow (Japan)": {
 		"languages": ["Ja"],
@@ -4247,7 +4350,8 @@
 		"languages": ["En", "Ja"]
 	},
 	"Sonic Adventure 2 - The Trial (USA, Japan) (En,Ja)": {
-		"languages": ["En", "Ja"]
+		"languages": ["En", "Ja"],
+		"localName": "ソニックアドベンチャー２　体験版"
 	},
 	"Sonic Adventure International (Japan) (En,Ja,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr", "Ja"],
@@ -4326,14 +4430,14 @@
 	},
 	"Space Channel 5 Part 2 (Japan)": {
 		"languages": ["Ja"],
-		"localName": "スペース・チャンネル５　パート２"
+		"localName": "スペースチャンネル５　パート２"
 	},
 	"Space Channel 5 Theme Music - Mexican Flyer (Japan)": {
 		"languages": ["Ja"],
 		"localName": "スペース　チャンネル　５"
 	},
 	"Spawn - In the Demon's Hand (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Spawn - In the Demon's Hand (Japan)": {
 		"languages": ["Ja"],
@@ -4447,7 +4551,7 @@
 	},
 	"Street Fighter Zero 3 - Saikyo-ryu Dojo (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ストリート・ファイターＺＥＲＯ３　～サイキョー流道場～"
+		"localName": "ストリートファイターＺＥＲＯ３　サイキョー流道場"
 	},
 	"Street Fighter Zero 3 - Saikyo-ryu Dojo (Japan) (Tentou Taikenban)": {
 		"languages": ["Ja"],
@@ -4618,7 +4722,7 @@
 	},
 	"Taisen Net Gimmick - Capcom & Psikyo All Stars (Japan)": {
 		"languages": ["Ja"],
-		"localName": "対戦ネットギミック　カプコン＆彩京オールスターズ"
+		"localName": "対戦　ネットギミック　カプコン　＆　彩京　オールスターズ"
 	},
 	"Tako no Marine (Japan)": {
 		"languages": ["Ja"],
@@ -4643,6 +4747,9 @@
 	"Taxi 2 - Le Jeu (France)": {
 		"languages": ["Fr"]
 	},
+	"Teapot Tech Demo (Europe) (Proto) (2001-08-21)": {
+		"languages": ["En"]
+	},
 	"Tech Romancer (Europe)": {
 		"languages": ["En"]
 	},
@@ -4650,6 +4757,9 @@
 		"languages": ["En"]
 	},
 	"Tee Off (Europe)": {
+		"languages": ["En"]
+	},
+	"Tee Off (Europe) (Beta) (1999-12-19)": {
 		"languages": ["En"]
 	},
 	"Tee Off (USA)": {
@@ -4740,14 +4850,15 @@
 	"Tomb Raider - Die Chronik (Germany)": {
 		"languages": ["De"]
 	},
-	"Tomb Raider - La Revelation Finale (France)": {
+	"Tomb Raider - La Revelation finale (France)": {
 		"languages": ["Fr"]
 	},
-	"Tomb Raider - Sur les Traces de Lara Croft (France)": {
+	"Tomb Raider - Sur les traces de Lara Croft (France)": {
 		"languages": ["Fr"]
 	},
 	"Tomb Raider - The Last Revelation (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Tomb Raider - De Laatste Onthulling"
 	},
 	"Tomb Raider - The Last Revelation (Italy)": {
 		"languages": ["It"]
@@ -4780,6 +4891,9 @@
 	"Tony Hawk's Pro Skater (USA)": {
 		"languages": ["En"]
 	},
+	"Tony Hawk's Pro Skater (USA) (Beta) (2000-04-16)": {
+		"languages": ["En"]
+	},
 	"Tony Hawk's Pro Skater 2 (Europe)": {
 		"languages": ["En"]
 	},
@@ -4797,7 +4911,8 @@
 		"localName": "突撃！てけてけ！！　トイ・レンジャー"
 	},
 	"Tough Guy (USA, Japan) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "タフガイ"
 	},
 	"Toy Commander (Europe) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
@@ -4876,22 +4991,27 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"US Shenmue (Japan) (En,Ja) (Disc 1)": {
-		"languages": ["En", "Ja"]
+		"languages": ["En", "Ja"],
+		"localName": "ＵＳシェンムー"
 	},
 	"US Shenmue (Japan) (En,Ja) (Disc 2)": {
-		"languages": ["En", "Ja"]
+		"languages": ["En", "Ja"],
+		"localName": "ＵＳシェンムー"
 	},
 	"US Shenmue (Japan) (En,Ja) (Disc 3)": {
-		"languages": ["En", "Ja"]
+		"languages": ["En", "Ja"],
+		"localName": "ＵＳシェンムー"
 	},
 	"US Shenmue (Japan) (En,Ja) (Shenmue Passport)": {
-		"languages": ["En", "Ja"]
+		"languages": ["En", "Ja"],
+		"localName": "ＵＳシェンムー"
 	},
 	"Ultimate Cheats - Volume 2 (UK) (Unl)": {
 		"languages": ["En"]
 	},
 	"Ultimate Cheats Collection (UK) (Demo) (Unl)": {
-		"languages": []
+		"languages": [],
+		"localName": "Xploder DC - Ultimate Cheats Collection"
 	},
 	"Ultimate Fighting Championship (Europe)": {
 		"languages": ["En"]
@@ -4952,10 +5072,12 @@
 		"localName": "ヴィジランテ８　～セカンドバトル～"
 	},
 	"Vigilante 8 - 2nd Offense (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Vigilante 8 - Second Offense"
 	},
 	"Vigilante 8 - 2nd Offense (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Vigilante 8 - Second Offense"
 	},
 	"Virtua Athlete 2000 (USA) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
@@ -4997,17 +5119,17 @@
 		"languages": ["Ja"],
 		"localName": "バーチャ・ファイターＨＩＳＴＯＲＹ　／　ＶＦ４"
 	},
-	"Virtua Striker 2 (USA) (En,Ja,De,Es)": {
-		"languages": ["De", "En", "Es", "Ja"]
+	"Virtua Striker 2 (USA)": {
+		"languages": ["En"]
+	},
+	"Virtua Striker 2 Ver. 2000.1 (Europe)": {
+		"languages": ["En"]
 	},
 	"Virtua Striker 2 Ver. 2000.1 (Europe) (Beta) (1999-11-29)": {
 		"languages": []
 	},
-	"Virtua Striker 2 Ver. 2000.1 (Europe) (En,Ja,Fr,De,Es)": {
-		"languages": ["De", "En", "Es", "Fr", "Ja"]
-	},
-	"Virtua Striker 2 Ver. 2000.1 (Japan) (En,Ja,Fr,De,Es)": {
-		"languages": ["De", "En", "Es", "Fr", "Ja"],
+	"Virtua Striker 2 Ver. 2000.1 (Japan)": {
+		"languages": ["En"],
 		"localName": "バーチャストライカー２　バージョン２０００．１"
 	},
 	"Virtua Tennis (USA)": {
@@ -5136,7 +5258,8 @@
 		"localName": "ウイニングポスト４　プログラム２０００"
 	},
 	"Wolflame (USA, Japan) (Unl)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "ヴォルフレイム"
 	},
 	"World Neverland 2 Plus - The Waktic Republic of Pluto (Japan)": {
 		"languages": ["Ja"],
@@ -5172,7 +5295,8 @@
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Sv"]
 	},
 	"Xeno Crisis (USA, Japan) (En,Ja,Fr,De,Es,It,Nl,Pt) (Unl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pt"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pt"],
+		"localName": "ゼノ。クライシス"
 	},
 	"Xploder DC (USA) (Unl)": {
 		"languages": ["En"]

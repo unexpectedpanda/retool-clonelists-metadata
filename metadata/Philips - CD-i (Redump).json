@@ -17,17 +17,22 @@
 	"1996 ICDIA Summit - CD-i; A Bridge to the Future - Philips CD-i Strategy (Europe) (Proto)": {
 		"languages": []
 	},
+	"1998 Jeep & Eagle Product Preview (USA)": {
+		"languages": []
+	},
 	"2 Unlimited - Beyond Limits (Europe)": {
 		"languages": ["En"]
 	},
 	"25 Test Examen B (Spain) (Proto)": {
-		"languages": []
+		"languages": ["Es"]
 	},
 	"3rd Degree (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Third Degree"
 	},
 	"3rd Degree (USA) (Beta) (1992-05-08)": {
-		"languages": []
+		"languages": ["En"],
+		"localName": "Third Degree"
 	},
 	"7th Guest, The (Europe) (Disc 1) (The Game)": {
 		"languages": ["En"]
@@ -53,11 +58,11 @@
 	"7th Guest, The (USA) (Disc 1) (The Game)": {
 		"languages": ["En"]
 	},
-	"A la Decouverte des Contes (France)": {
-		"languages": []
+	"A la decouverte des contes (France)": {
+		"languages": ["Fr"]
 	},
 	"ACC'94 - Les Meilleurs Moments d'Atlanta (France)": {
-		"languages": []
+		"languages": ["Fr"]
 	},
 	"ACT College Search '92, The (USA)": {
 		"languages": ["En"]
@@ -102,29 +107,33 @@
 		"languages": ["En"]
 	},
 	"AIUEO (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "あいうえお"
 	},
-	"ASICS Interactive Catalogue on CD-I 1995 (Europe)": {
-		"languages": []
+	"ASICS Interactive Catalogue on CD-i 1995 (Germany)": {
+		"languages": ["De"]
+	},
+	"ASICS Interactive Catalogue on CD-i 1996 (Netherlands)": {
+		"languages": ["En"]
 	},
 	"ATMS Pilot Disc - Architecture for Modular Technical Systems (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "ATMS CD-I Pilot Disc"
 	},
 	"AVM - FMV-Demo-Disk (Netherlands)": {
 		"languages": []
 	},
 	"Aalborg Tekniske Skole (Denmark)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Aanvullende Examenvragen - December 1998 - Personenauto (Netherlands)": {
-		"languages": []
+		"languages": ["Nl"]
 	},
 	"Abrunhosa & Bandemonio (Portugal)": {
 		"languages": ["Pt"]
 	},
 	"Accelerator (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Accent Health - April 2003 50 + Silver CDi 0403 (USA)": {
 		"languages": []
@@ -214,7 +223,7 @@
 		"languages": []
 	},
 	"Adventure of the Space Ship Beagle, The (Japan)": {
-		"languages": []
+		"languages": ["Ja"]
 	},
 	"Affaire Morlov, L' (Europe) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -234,11 +243,11 @@
 	"Albero Azzurro, L' (Italy) (Beta) (1994-08-05)": {
 		"languages": ["It"]
 	},
-	"Aldosterone - Un Toxique Cardiovasculaire (France)": {
+	"Aldosterone - Un toxique cardiovasculaire (France)": {
 		"languages": []
 	},
 	"Alfapet (Sweden)": {
-		"languages": []
+		"languages": ["Sv"]
 	},
 	"Alice au Pays des Merveilles (France)": {
 		"languages": ["Fr"]
@@ -298,7 +307,8 @@
 		"languages": []
 	},
 	"Amsterdam Auto Rai (Netherlands)": {
-		"languages": ["Nl"]
+		"languages": ["Nl"],
+		"localName": "Amsterdam Auto Rai 1995"
 	},
 	"Amsterdamse Effectenbeurs, De (Netherlands)": {
 		"languages": []
@@ -310,7 +320,8 @@
 		"languages": []
 	},
 	"Animal Communities (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - Animal Communities"
 	},
 	"Animal Communities (USA) (Alt)": {
 		"languages": ["En"]
@@ -319,7 +330,7 @@
 		"languages": ["En"]
 	},
 	"Animali e i Loro Ambienti, Gli (Italy)": {
-		"languages": []
+		"languages": ["It"]
 	},
 	"Anne Willan Presents the Food of France (Europe)": {
 		"languages": ["En"]
@@ -385,11 +396,8 @@
 	"Arte degli Zar, L' - San Pietroburgo e i Tesori dell'Ermitage (Italy)": {
 		"languages": ["It"]
 	},
-	"Asics Interactive Catalogue on CD-i 1996 (Netherlands)": {
-		"languages": []
-	},
 	"Asterix - Caesar's Challenge (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Asterix - De Uitdaging van Caesar (Netherlands)": {
 		"languages": ["Nl"]
@@ -421,7 +429,7 @@
 	"Atlantis - The Last Resort (Europe) (Beta) (1996-09-18)": {
 		"languages": ["En"]
 	},
-	"Aventures de Sandy au Cirque, Les (France)": {
+	"Aventures de Sandy au cirque, Les (France)": {
 		"languages": ["Fr"]
 	},
 	"Avventure di Sandy al Circo, Le (Italy)": {
@@ -890,10 +898,12 @@
 		"languages": ["De"]
 	},
 	"BMW Motorrad- und Fahrerausstattung - 1996 (Germany) (Disc 3)": {
-		"languages": []
+		"languages": [],
+		"localName": "Equipment for BMW Motorcycles and Riders - 1996"
 	},
 	"BMW Motorrad- und Fahrerausstattung - 1996 (Germany) (Disc 4)": {
-		"languages": []
+		"languages": [],
+		"localName": "Equipment for BMW Motorcycles and Riders - 1996"
 	},
 	"Baby (France)": {
 		"languages": []
@@ -905,7 +915,8 @@
 		"languages": []
 	},
 	"Bang & Olufsen - Test (Denmark)": {
-		"languages": []
+		"languages": [],
+		"localName": "B & O TEST"
 	},
 	"Barrio mas Divertido de Richard Scarry, El (Spain)": {
 		"languages": ["Es"]
@@ -921,7 +932,7 @@
 		"languages": ["De"]
 	},
 	"Beauty & the Beast (USA, Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Beauty Guide (Netherlands)": {
 		"languages": ["Nl"]
@@ -961,7 +972,7 @@
 	},
 	"Beneteau - Gamme Voiliers 95-96 (France)": {
 		"languages": [],
-		"localName": "Bénéteau - 95-96 Sailing Yachts"
+		"localName": "Bénéteau - 95/96 Sailing Yachts"
 	},
 	"BeoCenter AV5 (Europe)": {
 		"languages": []
@@ -973,12 +984,14 @@
 		"languages": ["Nl"]
 	},
 	"Berenstain Bears, The - On Their Own (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Berenstain Bears, The - On Their Own and You on Your Own"
 	},
 	"Berenstain Bears, The - On Their Own (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Berenstain Bears, The - On Their Own and You on Your Own"
 	},
-	"Berenstain-Baeren, Die - Selbst ist der Baer (Germany)": {
+	"Berenstain-Baren, Die - Selbst ist der Bar (Germany)": {
 		"languages": ["De"]
 	},
 	"Bertelsmann Universal Lexikon (Germany) (Beta) (1994-11-14)": {
@@ -990,11 +1003,13 @@
 	"Bertelsmann Universal Lexikon (Germany) (En,De) (Demo) (Rev 1)": {
 		"languages": ["De", "En"]
 	},
-	"Bertelsmann Universallexikon (Germany) (Fuer CD-i Player mit Digital Video Cartridge)": {
-		"languages": ["De"]
+	"Bertelsmann Universallexikon (Germany) (Fur CD-i Player mit Digital Video Cartridge)": {
+		"languages": ["De"],
+		"localName": "Bertelsmann Universal Lexikon"
 	},
-	"Bertelsmann Universallexikon (Germany) (Fuer CD-i Player ohne Digital Video Cartridge)": {
-		"languages": ["De"]
+	"Bertelsmann Universallexikon (Germany) (Fur CD-i Player ohne Digital Video Cartridge)": {
+		"languages": ["De"],
+		"localName": "Bertelsmann Universal Lexikon"
 	},
 	"Besancon - Parcours d'une Ville (France)": {
 		"languages": []
@@ -1009,13 +1024,14 @@
 		"languages": ["En"]
 	},
 	"Best of Draw 50 with Lee Ames, The (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Best of Draw 50 with Lee Ames, The (USA)": {
-		"languages": []
+		"languages": ["En"],
+		"localName": "Draw Fifty"
 	},
 	"Best of Draw 50 with Lee Ames, The (USA) (Beta) (1992-12-16)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Best of Manfred Deix Vol. 1, The (Austria)": {
 		"languages": []
@@ -1036,8 +1052,7 @@
 		"languages": ["En", "Fr"]
 	},
 	"Bilincli Secim (Turkey)": {
-		"languages": [],
-		"localName": "Bilinçli Seçim"
+		"languages": []
 	},
 	"Bill Blatchford - Right-Sizing your Practice in a Non-Insurance Environment (USA)": {
 		"languages": []
@@ -1094,7 +1109,8 @@
 		"languages": []
 	},
 	"Bose Home Cinema Sound System Demonstration Disc (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "Bose Home Cinema Sound Systems"
 	},
 	"Bose Lifestyle 12 Audio Home Entertainment System Demonstration CD-i, The (Europe)": {
 		"languages": []
@@ -1165,7 +1181,7 @@
 	"C-ditabac - Faits et Mefaits du Tabac (France) (Rev 1)": {
 		"languages": ["Fr"]
 	},
-	"C.Hafner - Fuer Gute Zaehne - Galvanoforming Leicht Gemacht - Vol. 2-12.95 (Germany)": {
+	"C.Hafner - Fur Gute Zahne - Galvanoforming Leicht Gemacht - Vol. 2-12.95 (Germany)": {
 		"languages": [],
 		"localName": "C.Hafner - Galvanoforming mit dem Helioform HF 600 - Vol. 2"
 	},
@@ -1176,7 +1192,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pt"]
 	},
 	"CD Technique 1 - CD-I Autosurveillance des Stations d'Epuration (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "CD Techniques 1, Les - CD-I Autosurveillance des Stations d'Epuration"
 	},
 	"CD-AD - Executive Suites (Europe) (Disc 1)": {
 		"languages": []
@@ -1201,7 +1218,8 @@
 		"languages": []
 	},
 	"CD-I Poids Lourd (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "Cours Poids Lourd - C-E(C)-D"
 	},
 	"CD-I Prototype Disc (Europe) (Green & Black)": {
 		"languages": []
@@ -1239,7 +1257,8 @@
 		"languages": []
 	},
 	"CD-Interlink (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "CD-i Interlink"
 	},
 	"CD-Online - Disc 96-10 (Netherlands)": {
 		"languages": []
@@ -1251,7 +1270,8 @@
 		"languages": ["En"]
 	},
 	"CD-Online - Issue 01 - Internet on TV (UK) (Rev 1)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "The Net on Your Set"
 	},
 	"CD-Online - Issue 02 - The Internet Game Issue (UK)": {
 		"languages": ["En"]
@@ -1301,9 +1321,6 @@
 	"CD-i Demo Disc Version 1.2 (Netherlands)": {
 		"languages": []
 	},
-	"CD-i Demodisc Fall 1996 & Spring 1997 (Europe)": {
-		"languages": []
-	},
 	"CD-i Demonstration Disc (USA)": {
 		"languages": ["En"]
 	},
@@ -1325,26 +1342,27 @@
 	"CD-i Means Business (USA)": {
 		"languages": []
 	},
-	"CD-i Motorrad Fahren, Die - Thema 1 - Motorrad im Detail (Germany)": {
+	"CD-i Motorrad Fahren, Die - Thema 1 - Motorrad im Detail (Germany) (v4.2)": {
 		"languages": []
 	},
 	"CD-i Motorrad Fahren, Die - Thema 1 - Motorrad im Detail (Germany) (v4.7)": {
 		"languages": []
 	},
-	"CD-i Motorrad Fahren, Die - Thema 2 - Motorrad im Detail (Germany)": {
+	"CD-i Motorrad Fahren, Die - Thema 2 - Motorrad im Detail (Germany) (v4.2)": {
 		"languages": []
 	},
 	"CD-i Motorrad Fahren, Die - Thema 3 (Germany) (v4.7)": {
 		"languages": []
 	},
-	"CD-i Motorrad Fahren, Die - Thema 3-4 - Mofa Fahren (Germany)": {
+	"CD-i Motorrad Fahren, Die - Thema 3-4 - Mofa Fahren (Germany) (v4.2)": {
 		"languages": []
 	},
 	"CD-i Motorrad Fahren, Die - Thema 4 + Mofa Fahren (Germany) (v4.7)": {
 		"languages": []
 	},
 	"CD-i Music Book - Classical Guitar Volume 1 (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "Classical Musicbook"
 	},
 	"CD-i Music Book - Classical Guitar Volume 1 (USA) (Beta) (1993-04-29)": {
 		"languages": ["En"]
@@ -1352,10 +1370,10 @@
 	"CD-i Pkw Fahren, Die - Thema 1-2 (Germany) (v6.8)": {
 		"languages": []
 	},
-	"CD-i Pkw Fahren, Die - Thema 1-3 (Germany)": {
+	"CD-i Pkw Fahren, Die - Thema 1-3 (Germany) (v6.2)": {
 		"languages": []
 	},
-	"CD-i Pkw Fahren, Die - Thema 10-12 (Germany)": {
+	"CD-i Pkw Fahren, Die - Thema 10-12 (Germany) (v6.2)": {
 		"languages": []
 	},
 	"CD-i Pkw Fahren, Die - Thema 10-12 (Germany) (v6.8)": {
@@ -1370,19 +1388,19 @@
 	"CD-i Pkw Fahren, Die - Thema 3 (Germany) (v6.8)": {
 		"languages": []
 	},
-	"CD-i Pkw Fahren, Die - Thema 4-5 (Germany)": {
+	"CD-i Pkw Fahren, Die - Thema 4-5 (Germany) (v6.2)": {
 		"languages": []
 	},
 	"CD-i Pkw Fahren, Die - Thema 4-5 (Germany) (v6.8)": {
 		"languages": []
 	},
-	"CD-i Pkw Fahren, Die - Thema 6-7 (Germany)": {
+	"CD-i Pkw Fahren, Die - Thema 6-7 (Germany) (v6.2)": {
 		"languages": []
 	},
 	"CD-i Pkw Fahren, Die - Thema 6-7 (Germany) (v6.8)": {
 		"languages": []
 	},
-	"CD-i Pkw Fahren, Die - Thema 8-9 (Germany)": {
+	"CD-i Pkw Fahren, Die - Thema 8-9 (Germany) (v6.2)": {
 		"languages": []
 	},
 	"CD-i Pkw Fahren, Die - Thema 8-9 (Germany) (v6.8)": {
@@ -1946,7 +1964,7 @@
 	"CDI Production Test Disc 1.0 (Belgium)": {
 		"languages": ["En"]
 	},
-	"CDI Schoen Design (Germany)": {
+	"CDI Schon Design (Germany)": {
 		"languages": []
 	},
 	"CDI-Pro - Extended Play Digital Music Disc - 838 Atmospheres (USA)": {
@@ -1986,6 +2004,9 @@
 	"Callas Tosca (Europe)": {
 		"languages": []
 	},
+	"Caltex - An Introduction to Interactive Publishing (USA)": {
+		"languages": []
+	},
 	"Camino de Santiago, El - La Milenaria Ruta de las Estrellas (Spain)": {
 		"languages": []
 	},
@@ -1994,7 +2015,7 @@
 	},
 	"Canton HiFi-Lautsprecher 1994-95 (Germany)": {
 		"languages": ["De"],
-		"localName": "Das Canton HiFi-Lautsprecherprogramm 1994-95"
+		"localName": "Canton HiFi-Lautsprecherprogramm 1994/95, Das"
 	},
 	"Caraibes Offshore (France)": {
 		"languages": []
@@ -2002,14 +2023,14 @@
 	"Caricature (Europe)": {
 		"languages": ["En"]
 	},
-	"Caricature (Europe) (Beta) (1992-09-28)": {
-		"languages": ["En"]
-	},
 	"Caricature (UK)": {
 		"languages": []
 	},
 	"Caricature (UK) (Alt)": {
 		"languages": []
+	},
+	"Caricature (UK) (Beta) (1992-09-28)": {
+		"languages": ["En"]
 	},
 	"Cartoon Jukebox (Europe) (Alt)": {
 		"languages": ["En"]
@@ -2124,14 +2145,13 @@
 	"Cistercian Architecture (Europe) (En,Fr,De) (Rev 1)": {
 		"languages": ["De", "En", "Fr"]
 	},
-	"Citta piu Felice del Mondo! di Richard Scarry, La (Italy)": {
-		"languages": ["It"]
-	},
 	"Civil War, The - Four Years of War and Its Aftermath (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - The Civil War - Four Years of War and Its Aftermath"
 	},
 	"Civil War, The - The South Secedes and War Begins (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - The Civil War - The South Secedes and War Begins"
 	},
 	"Classical Jukebox (USA) (Beta) (1991-08-28)": {
 		"languages": ["En"]
@@ -2169,14 +2189,19 @@
 	"Comfortabel Wonen met Minder Energie (Netherlands)": {
 		"languages": []
 	},
+	"Comic Pinball (Europe) (Proto) (1994-05-26)": {
+		"languages": ["En"]
+	},
 	"Como Consiguio el Rinoceronte su Piel (Spain)": {
-		"languages": []
+		"languages": [],
+		"localName": "How the Rhinoceros Got His Skin"
 	},
 	"Complete Your Financial Jigsaw (UK)": {
 		"languages": []
 	},
 	"Comprendre le CD-i (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Understanding CD-i"
 	},
 	"Compton's Interactive Encyclopedia (Europe)": {
 		"languages": ["En"]
@@ -2215,7 +2240,8 @@
 		"languages": ["En"]
 	},
 	"Congress Innsbruck - Stadt Trifft Natur (Austria)": {
-		"languages": []
+		"languages": [],
+		"localName": "Congress Innsbruck - City Meets Nature"
 	},
 	"Connect Four (USA, Europe)": {
 		"languages": ["En"]
@@ -2230,7 +2256,8 @@
 		"languages": []
 	},
 	"Cours de Formation B No. 2 (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "Codoroute - Cours de Formation B II"
 	},
 	"Cours de Formation B No. 2 (France) (Rev 1)": {
 		"languages": ["Fr"]
@@ -2416,9 +2443,6 @@
 	"Digital Video Demonstration Disc (Europe)": {
 		"languages": []
 	},
-	"Digital Video Demonstration Disc (Europe) (1994)": {
-		"languages": []
-	},
 	"Digital Video Demonstration Disc (USA)": {
 		"languages": []
 	},
@@ -2469,7 +2493,8 @@
 		"languages": ["De"]
 	},
 	"Domino (Netherlands)": {
-		"languages": ["Nl"]
+		"languages": ["Nl"],
+		"localName": "Domino - Het Oudste Spel, het Nieuwste Medium"
 	},
 	"Downhome Blues, The (USA)": {
 		"languages": ["En"]
@@ -2523,7 +2548,7 @@
 		"localName": "E-Cat N° 3"
 	},
 	"E-Z Play Today Keyboard (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"ECCO Electronic Coaching - Ein Meeting Jagt das Andere (Germany)": {
 		"languages": []
@@ -2531,7 +2556,7 @@
 	"ECCO Electronic Coaching - Erst Stirbt das Image... (Germany)": {
 		"languages": []
 	},
-	"ECCO Electronic Coaching - Messegespraeche (Germany)": {
+	"ECCO Electronic Coaching - Messegesprache (Germany)": {
 		"languages": []
 	},
 	"ERM Produktcatalogus - Najaar 1994 (Netherlands)": {
@@ -2541,6 +2566,9 @@
 		"languages": []
 	},
 	"ERM Produktcatalogus - Voorjaar 1995 (Netherlands)": {
+		"languages": []
+	},
+	"ESP Electronic Sound & Pictures - 1992 ShowReel (Europe)": {
 		"languages": []
 	},
 	"Earth - A Multimedia Guide to Changing Environment (Canada)": {
@@ -2556,7 +2584,8 @@
 		"languages": ["Fr"]
 	},
 	"Earth Command (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "Earth Command - Die Zukunft unserer Welt liegt in Ihrer Hand"
 	},
 	"Earth Command (Netherlands)": {
 		"languages": ["Nl"]
@@ -2622,7 +2651,8 @@
 		"localName": "Ecolauto - N°5 - Tests Codoroute"
 	},
 	"Ecosystems - Nature in Balance (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - Ecosystems - Nature in Balance"
 	},
 	"Effacer (USA)": {
 		"languages": []
@@ -2772,10 +2802,14 @@
 		"languages": ["De", "En", "It"]
 	},
 	"Ernte der Sonne - Vincent van Gogh (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "Ernte der Sonne"
 	},
 	"Escape from CyberCity (Europe) (Beta) (1992-04-03)": {
 		"languages": []
+	},
+	"Escape from CyberCity (USA) (Rerelease)": {
+		"languages": ["En"]
 	},
 	"Escape from CyberCity (USA, Europe)": {
 		"languages": ["En"]
@@ -2808,7 +2842,8 @@
 		"languages": ["En"]
 	},
 	"Evoluon - Philips Competence Centre - An Interactive Journey Through the Evoluon (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Philips Competence Centre - The Evoluon"
 	},
 	"Evolution (Change through Natural Selection) (USA)": {
 		"languages": ["En"]
@@ -2862,7 +2897,7 @@
 	"Fahren Lernen A - Version Februar 2006 (Germany) (Disc 2) (Lektion 3, 4 + Mofa)": {
 		"languages": []
 	},
-	"Fahren Lernen A - Version Maerz 2009 (Germany) (Disc 2) (Lektion 2)": {
+	"Fahren Lernen A - Version Marz 2009 (Germany) (Disc 2) (Lektion 2)": {
 		"languages": []
 	},
 	"Fahren Lernen B - Version 1-99 (Germany) (Disc 1)": {
@@ -2892,13 +2927,13 @@
 	"Fahren Lernen B - Version Februar 2006 (Germany) (Disc 6) (Lektion 14 - 16)": {
 		"languages": []
 	},
-	"Fahren Lernen B - Version Maerz 2007 (Germany) (Disc 1) (Lektion 1-3)": {
+	"Fahren Lernen B - Version Marz 2007 (Germany) (Disc 1) (Lektion 1-3)": {
 		"languages": []
 	},
-	"Fahren Lernen B - Version Maerz 2009 (Germany) (Disc 3) (Lektion 6-8)": {
+	"Fahren Lernen B - Version Marz 2009 (Germany) (Disc 3) (Lektion 6-8)": {
 		"languages": ["De"]
 	},
-	"Fahren Lernen B - Version Maerz 2009 (Germany) (Disc 5) (Lektion 10+11)": {
+	"Fahren Lernen B - Version Marz 2009 (Germany) (Disc 5) (Lektion 10+11)": {
 		"languages": ["De"]
 	},
 	"Famille Papyrus, La (France)": {
@@ -2956,10 +2991,12 @@
 		"languages": []
 	},
 	"First Look at Birds, A (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - A First Look at Birds"
 	},
 	"First Look at Mammals, A (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - A First Look at Mammals"
 	},
 	"First Look at Trees, A (USA)": {
 		"languages": []
@@ -2967,14 +3004,14 @@
 	"Fischer Tennis - Collection 94-95 (Austria)": {
 		"languages": []
 	},
-	"Flashback (Europe)": {
-		"languages": ["En"]
+	"Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl"]
 	},
-	"Flashback (Europe) (Beta) (1994-12-21)": {
-		"languages": []
+	"Flashback (Europe) (En,Ja,Fr,De,Es,It,Nl) (Beta) (1994-12-21)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl"]
 	},
-	"Flashback (USA)": {
-		"languages": []
+	"Flashback (USA) (En,Ja,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl"]
 	},
 	"Flight - The Universal Dream (USA) (Proto) (1993-08-12)": {
 		"languages": []
@@ -3012,11 +3049,12 @@
 	"Franse Impressionisten, De (Netherlands)": {
 		"languages": ["Nl"]
 	},
-	"Franzoesischen Impressionisten, Die (Germany)": {
+	"Franzosischen Impressionisten, Die (Germany)": {
 		"languages": ["De"]
 	},
 	"Free Gold Club Disk (Netherlands)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Vision Factory Bundle Disc, The"
 	},
 	"Free Record Shop Holding - Jaarbericht 1992 & 1993 - Annual Report 1992 & 1993 (Netherlands) (En,Nl)": {
 		"languages": ["En", "Nl"]
@@ -3029,7 +3067,7 @@
 		"localName": "フランス印象派"
 	},
 	"Frog Feast (USA) (Unl)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Frogs and How They Live (USA)": {
 		"languages": []
@@ -3057,9 +3095,10 @@
 		"languages": ["En"]
 	},
 	"Geants du Jazz, Les (France)": {
-		"languages": ["Fr"]
+		"languages": ["Fr"],
+		"localName": "Jazz Giants"
 	},
-	"Geheimnisvollen Fabeln von Aesop, Die (Germany)": {
+	"Geheimnisvollen Fabeln von Asop, Die (Germany)": {
 		"languages": []
 	},
 	"General CD-i Presentation - Autumn 1993 (Europe)": {
@@ -3081,7 +3120,8 @@
 		"languages": ["En"]
 	},
 	"Getting Ahead - Managing Your Boss (Europe) (Rev 1)": {
-		"languages": []
+		"languages": [],
+		"localName": "How to Improve Your Work Relationships by Managing Your Boss"
 	},
 	"Getting Ahead - Money at Work (Europe)": {
 		"languages": ["En"]
@@ -3090,7 +3130,8 @@
 		"languages": ["En"]
 	},
 	"Gevaert 100 Jaar, een Terugblik... (Belgium)": {
-		"languages": []
+		"languages": [],
+		"localName": "Gevaert 100 Ans, une Rétrospective..."
 	},
 	"Gewetensvragen (Netherlands)": {
 		"languages": ["Nl"]
@@ -3113,11 +3154,12 @@
 	"Ghost - Nachricht von Sam (Germany) (Disc 2)": {
 		"languages": ["De"]
 	},
-	"Gifts to Behold (Europe)": {
-		"languages": []
+	"Gifts to Behold (Europe) (En,Ja,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl"]
 	},
 	"Gifts to Behold (USA, Japan) (En,Ja,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl"],
+		"localName": "アメリカン　フォーク　アートの世界"
 	},
 	"Girl's Club (USA, Europe)": {
 		"languages": ["En"]
@@ -3245,7 +3287,8 @@
 		"languages": ["En", "It"]
 	},
 	"Guide to Heavy Duty Pumps in the Construction Market (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "Gormann-Rupp Company, The - Guide to Heavy Duty Pumps in the Construction Market"
 	},
 	"Guignols de l'Info, Les ...le Jeu ! (France)": {
 		"languages": []
@@ -3286,8 +3329,9 @@
 	"Guignols de l'Info, Les ...le Jeu ! (France) (Beta) (Disque Demo) (1996-05-22)": {
 		"languages": ["Fr"]
 	},
-	"HAL90 - Demo Disc (Europe)": {
-		"languages": []
+	"HAL90 - Demo Disc (Europe) (En,It)": {
+		"languages": ["En", "It"],
+		"localName": "HAL90 - High Level Authoring Language - Demo Disc"
 	},
 	"Halm - Super Jet - JP-TWOD-6D (Netherlands) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
@@ -3300,7 +3344,8 @@
 		"localName": "花ずきんちゃんの　フラワーランド"
 	},
 	"Hanna-Barbera Cartoon Carnival (USA, Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Hanna-Barbera's Cartoon Carnival"
 	},
 	"Hans Christian Andersen's Thumbelina (Europe)": {
 		"languages": ["En"]
@@ -3309,10 +3354,12 @@
 		"languages": ["Fr"]
 	},
 	"Harvest of the Sun - Vincent Van Gogh Revisited (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Harvest of the Sun"
 	},
 	"Harvest of the Sun - Vincent Van Gogh Revisited (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "Harvest of the Sun"
 	},
 	"Head Crash - Cranium Error (Europe)": {
 		"languages": []
@@ -3454,10 +3501,12 @@
 		"languages": ["En"]
 	},
 	"How Animals Survive (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - How Animals Survive"
 	},
 	"How We Classify Animals (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - How We Classify Animals"
 	},
 	"How the Camel Got His Hump (Europe)": {
 		"languages": []
@@ -3466,7 +3515,8 @@
 		"languages": ["En"]
 	},
 	"How the Camel Got His Hump (USA, Europe) (En,Es)": {
-		"languages": ["En", "Es"]
+		"languages": ["En", "Es"],
+		"localName": "Como Consiguio el Camello su Joroba"
 	},
 	"How the Rhinoceros Got His Skin (USA) (Beta) (1991-08-21)": {
 		"languages": ["En"]
@@ -3485,7 +3535,11 @@
 	},
 	"Humanum Corpus (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
-		"localName": "The Human Body - Le Corps Humain - Der Menschliche Korper - El Cuerpo Humano - Il Corpo Umano"
+		"localName": "The Human Body / Le Corps Humain / Der Menschliche Korper / El Cuerpo Humano / Il Corpo Umano"
+	},
+	"Humanum Corpus (Europe) (En,Fr,De,Es,It) (Rev 1)": {
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "The Human Body / Le Corps Humain / Der Menschliche Korper / El Cuerpo Humano / Il Corpo Umano"
 	},
 	"Hunt for Red October, The (Europe) (Disc 1)": {
 		"languages": ["En"]
@@ -3535,13 +3589,13 @@
 	"In-Store Attractor Disc (Europe)": {
 		"languages": []
 	},
-	"Inca (Europe) (Beta) (1993-05-07)": {
-		"languages": []
-	},
 	"Inca (Europe) (En,Fr,De,Nl)": {
 		"languages": ["De", "En", "Fr", "Nl"]
 	},
 	"Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-04-21)": {
+		"languages": ["De", "En", "Fr", "Nl"]
+	},
+	"Inca (Europe) (En,Fr,De,Nl) (Beta) (1993-05-07)": {
 		"languages": ["De", "En", "Fr", "Nl"]
 	},
 	"Inca (Europe) (En,Fr,De,Nl) (Rev 1)": {
@@ -3581,7 +3635,8 @@
 		"languages": ["Nl"]
 	},
 	"Interactive Alpine-Katalog, Der - September '95 (Germany)": {
-		"languages": []
+		"languages": [],
+		"localName": "Alpine Car Audio and Communication Systems - September '95"
 	},
 	"Interactive Education - Adding & Subtracting Decimals (USA)": {
 		"languages": []
@@ -3671,11 +3726,11 @@
 	},
 	"Interactive Screen English Series No. 17 - What's Eating Gilbert Grape (Korea) (En,Ko) (Side 1)": {
 		"languages": ["En", "Ko"],
-		"localName": "ISE Series No. 17 - What's Eating Gilbert Grape-"
+		"localName": "ISE Series No. 17 - What's Eating Gilbert Grape?"
 	},
 	"Interactive Screen English Series No. 17 - What's Eating Gilbert Grape (Korea) (En,Ko) (Side 2)": {
 		"languages": ["En", "Ko"],
-		"localName": "ISE Series No. 17 - What's Eating Gilbert Grape-"
+		"localName": "ISE Series No. 17 - What's Eating Gilbert Grape?"
 	},
 	"Interactive Screen English Series No. 19 - Addams Family (Korea) (En,Ko) (Side 1)": {
 		"languages": ["En", "Ko"],
@@ -3964,13 +4019,15 @@
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - April 97 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "IVC - April 97"
 	},
 	"Interactive Video Charts - Aug. '95-7 (Germany)": {
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - August 97 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "IVC - August 97"
 	},
 	"Interactive Video Charts - Dez. '94-3 (Germany)": {
 		"languages": ["De"]
@@ -3988,28 +4045,22 @@
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - Januar 97 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "IVC - Januar 97"
 	},
 	"Interactive Video Charts - Juli 96 (Germany)": {
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - Juli 97 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "IVC - Juli 97"
 	},
 	"Interactive Video Charts - Juni 96 (Germany)": {
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - Juni 97 (Germany)": {
-		"languages": ["De"]
-	},
-	"Interactive Video Charts - Maerz '95-3 (Germany)": {
-		"languages": ["De"]
-	},
-	"Interactive Video Charts - Maerz 96 (Germany)": {
-		"languages": ["De"]
-	},
-	"Interactive Video Charts - Maerz 97 (Germany)": {
-		"languages": []
+		"languages": ["De"],
+		"localName": "IVC - Juni 97"
 	},
 	"Interactive Video Charts - Mai '95-5 (Germany)": {
 		"languages": ["De"]
@@ -4018,13 +4069,25 @@
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - Mai 97 (Germany)": {
+		"languages": ["De"],
+		"localName": "IVC - Mai 97"
+	},
+	"Interactive Video Charts - Marz '95-3 (Germany)": {
 		"languages": ["De"]
+	},
+	"Interactive Video Charts - Marz 96 (Germany)": {
+		"languages": ["De"]
+	},
+	"Interactive Video Charts - Marz 97 (Germany)": {
+		"languages": [],
+		"localName": "IVC - März 97"
 	},
 	"Interactive Video Charts - November 96 (Germany)": {
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - November 97 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "IVC - November 97"
 	},
 	"Interactive Video Charts - Oct. '94-1 (Germany)": {
 		"languages": ["De"]
@@ -4033,16 +4096,19 @@
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - Oktober 97 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "IVC - Oktober 97"
 	},
 	"Interactive Video Charts - September 96 (Germany)": {
 		"languages": ["De"]
 	},
 	"Interactive Video Charts - September 97 (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "IVC - September 97"
 	},
 	"Interactive Voyage of Discovery Through the Unique World of Unisource, An (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Unique World of Unisource, The"
 	},
 	"International Tennis Open (Europe) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -4086,9 +4152,6 @@
 	"Introducing Volvo S80 - 1999 (Europe)": {
 		"languages": []
 	},
-	"Introduction to Photo CD, An - Version 2.0 (USA)": {
-		"languages": ["En"]
-	},
 	"Irving Berlin's White Christmas (USA) (Disc 1)": {
 		"languages": []
 	},
@@ -4098,14 +4161,18 @@
 	"Itineraires en Ophtalmologie (France)": {
 		"languages": []
 	},
-	"J'Invente Mes Histoires - Histoires Magiques (France)": {
+	"J'invente mes histoires - Histoires magiques (France)": {
+		"languages": []
+	},
+	"J'invente mes histoires - Reves d'etoiles (France)": {
 		"languages": []
 	},
 	"Jack Sprite vs. the Crimson Ghost (USA) (Unl)": {
 		"languages": []
 	},
 	"James Brown - Non Stop Hit Machine (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "James Brown - Nonstop Hit Machine"
 	},
 	"James Brown - Non Stop Hit Machine (Japan)": {
 		"languages": ["En"],
@@ -4233,29 +4300,38 @@
 	"Karaoke Kids (Netherlands)": {
 		"languages": ["Nl"]
 	},
-	"Karaoke Klassicos 1 - Musica Popular Portuguesa - Volume 1 (Portugal)": {
-		"languages": ["Pt"]
+	"Karaoke Klassicos 1 - Musica Popular Portuguesa - Volume 1 (Portugal) (En,Fr,De,Es,It,Nl,Pt)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt"]
 	},
-	"Karaoke Klassics 1 - Family Favorites (Europe)": {
-		"languages": []
+	"Karaoke Klassics 1 - Family Favorites (Europe) (En,Fr,De,Es,It,Nl) (December '94)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Karaoke Klassics 1 - Family Favorites (Europe) (Rev 1)": {
-		"languages": ["En"]
+	"Karaoke Klassics 1 - Family Favorites (Europe) (En,Fr,De,Es,It,Nl) (June '95)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Karaoke Klassics 1 - Family Favorites (Europe) (Rev 2)": {
-		"languages": []
+	"Karaoke Klassics 1 - Family Favorites (Europe) (En,Fr,De,Es,It,Nl) (Nov '93)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Karaoke Klassics 2 - Greatest Love Duets - Volume 1 (Europe)": {
-		"languages": ["En"]
+	"Karaoke Klassics 2 - Greatest Love Duets - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Karaoke Klassics 3 - Male Standards - Volume 1 (Europe)": {
-		"languages": ["En"]
+	"Karaoke Klassics 2 - Greatest Love Duets - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Karaoke Klassics 4 - Contemporary Pop Female - Volume 1 (Europe)": {
-		"languages": ["En"]
+	"Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Karaoke Klassics 5 - Special Occasions - Volume 1 (Europe)": {
-		"languages": ["En"]
+	"Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (January '94)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Karaoke Klassics 3 - Male Standards - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (June '95)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Karaoke Klassics 4 - Contemporary Pop Female - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Karaoke Klassics 5 - Special Occasions - Volume 1 (Europe) (En,Fr,De,Es,It,Nl) (December '94)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Karaoke Party (Netherlands)": {
 		"languages": ["Nl"]
@@ -4267,7 +4343,8 @@
 		"languages": ["Nl"]
 	},
 	"Karaoke Vol. 1 (Netherlands)": {
-		"languages": ["Nl"]
+		"languages": ["Nl"],
+		"localName": "Karaoke"
 	},
 	"Karaoke Vol. 2 (Netherlands)": {
 		"languages": ["Nl"]
@@ -4375,11 +4452,11 @@
 	"Kulturbergnaturtal - Eine Tirolreise auf CD-i (Austria)": {
 		"languages": []
 	},
-	"Kunstschaetze der Russischen Zaren, Die (Germany)": {
-		"languages": ["De"]
-	},
 	"Kunstschatten van Rusland, De (Netherlands)": {
 		"languages": ["Nl"]
+	},
+	"Kunstschatze der Russischen Zaren, Die (Germany)": {
+		"languages": ["De"]
 	},
 	"Kursbuch Gesundheit (Germany)": {
 		"languages": []
@@ -4547,7 +4624,8 @@
 		"languages": ["En"]
 	},
 	"Laser Lords (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "Laser Lords - Une Aventure Interactive aux Confins de l'Espace"
 	},
 	"Laser Lords (Germany)": {
 		"languages": ["De"]
@@ -4607,7 +4685,8 @@
 		"localName": "Liberto - Il Soffitto in Piena Libera"
 	},
 	"Lightning Stroke (Netherlands) (En,Fr,De,Es,Nl,Pt,Zh,Hi)": {
-		"languages": ["De", "En", "Es", "Fr", "Hi", "Nl", "Pt", "Zh"]
+		"languages": ["De", "En", "Es", "Fr", "Hi", "Nl", "Pt", "Zh"],
+		"localName": "The Winning Spirit - Lightning Stroke"
 	},
 	"Lingo (Netherlands)": {
 		"languages": ["Nl"]
@@ -4621,7 +4700,7 @@
 	"Link - De Gezichten van het Kwaad (Netherlands)": {
 		"languages": ["Nl"]
 	},
-	"Link - Die Fratzen des Boesen (Germany)": {
+	"Link - Die Fratzen des Bosen (Germany)": {
 		"languages": ["De"]
 	},
 	"Link - The Faces of Evil (Europe)": {
@@ -4683,7 +4762,7 @@
 	},
 	"Louis Armstrong - An American Songbook (Japan)": {
 		"languages": ["En"],
-		"localName": "ルイ・アームストロング"
+		"localName": "ルイ･アームストロング"
 	},
 	"Louis Armstrong - An American Songbook (USA)": {
 		"languages": ["En"]
@@ -4709,8 +4788,14 @@
 	"Loving for a Lifetime (Netherlands) (Disc 2)": {
 		"languages": ["Nl"]
 	},
+	"Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 1)": {
+		"languages": ["De"]
+	},
+	"Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 2)": {
+		"languages": ["De"]
+	},
 	"Lucky Luke - The Video Game (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Lyceenne Graphics - Tokyo Shiritsukou Juken Guide (Japan)": {
 		"languages": [],
@@ -4804,7 +4889,7 @@
 		"languages": []
 	},
 	"Magic Eraser (Germany)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Mah-jong (Japan)": {
 		"languages": ["Ja"],
@@ -4832,15 +4917,21 @@
 		"languages": []
 	},
 	"Manna Space - B to D Business - Part 1 (Japan)": {
-		"languages": []
+		"languages": ["Ja"]
 	},
 	"Manna Space - Mother Network Business (Japan)": {
+		"languages": ["Ja"]
+	},
+	"Manna Space - Mother Network Business (Japan) (Rev 1)": {
 		"languages": ["Ja"]
 	},
 	"Manna Space - Network Shopping - Department Store of Japan (Japan)": {
 		"languages": ["Ja"]
 	},
 	"Manna Space - Travel Business (Japan)": {
+		"languages": ["Ja"]
+	},
+	"MannaSpace-1 (Japan)": {
 		"languages": ["Ja"]
 	},
 	"Maquina de Cuentos, La - Cuentos Magicos (Spain)": {
@@ -4966,7 +5057,7 @@
 	"Merlin's Apprentice (USA) (Rev 1)": {
 		"languages": ["En"]
 	},
-	"Merz + Co. GmbH & Co. - Tetesept Erkaeltungsmedizin (Germany)": {
+	"Merz + Co. GmbH & Co. - Tetesept Erkaltungsmedizin (Germany)": {
 		"languages": []
 	},
 	"Methode de Guitare Rock avec Paul Personne (France)": {
@@ -4978,17 +5069,17 @@
 	"Methode de Langues Multimedia, La - Je Parle l'Allemand - Senior (France)": {
 		"languages": []
 	},
-	"Methode de Langues Multimedia, La - Je Parle l'Anglais - Junior (France)": {
-		"languages": ["Fr"]
-	},
 	"Methode de Langues Multimedia, La - Je Parle l'Anglais - Senior (France)": {
 		"languages": ["En"]
 	},
 	"Methode de Langues Multimedia, La - Je Parle l'Espagnol - Junior (France)": {
 		"languages": []
 	},
-	"Methode de Langues Multimedia, La - Je Parle l'Espagnol - Senior (France)": {
-		"languages": []
+	"Methode de langues multimedia, La - Je parle l'Anglais - Junior (France)": {
+		"languages": ["Fr"]
+	},
+	"Methode de langues multimedia, La - Je parle l'Espagnol - Senior (France)": {
+		"languages": ["Fr"]
 	},
 	"Micro Machines (Europe)": {
 		"languages": ["En"]
@@ -5009,7 +5100,8 @@
 		"languages": []
 	},
 	"Money at Work (UK)": {
-		"languages": []
+		"languages": [],
+		"localName": "How to Improve Your Understanding of Money at Work"
 	},
 	"Monty Python's Invasion from the Planet Skyron (Europe)": {
 		"languages": ["En"]
@@ -5057,7 +5149,8 @@
 		"languages": []
 	},
 	"Mozart - A Musical Biography (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Mozart - Eine Musikalische Biographie"
 	},
 	"Mozart - A Musical Biography (USA)": {
 		"languages": []
@@ -5084,7 +5177,7 @@
 	"Multimedia Partner Program (Europe)": {
 		"languages": []
 	},
-	"Museo Amparo (Latin America)": {
+	"Museo Amparo (Mexico)": {
 		"languages": []
 	},
 	"Mutant Rampage - Bodyslam (Europe)": {
@@ -5100,7 +5193,8 @@
 		"languages": []
 	},
 	"Muzzy (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Learn French the Fun Way/Apprenez l'Anglais en vous Amusant"
 	},
 	"Muzzy (Europe) (Beta) (1994-07-14)": {
 		"languages": ["En"]
@@ -5200,16 +5294,14 @@
 		"languages": []
 	},
 	"Nasce un Bambino (Italy)": {
-		"languages": ["It"]
-	},
-	"National Parks Tour, A (USA)": {
-		"languages": []
+		"languages": ["It"],
+		"localName": "Nasce un Bambino - Dal libro \"A Child is Born\""
 	},
 	"Nationale Muziekkado 1995, Het (Netherlands)": {
 		"languages": ["Nl"]
 	},
 	"Nationale Muziekkado 1995, Het (Netherlands) (Alt)": {
-		"languages": []
+		"languages": ["Nl"]
 	},
 	"Nationale Spellingwedstrijd (Netherlands)": {
 		"languages": ["Nl"]
@@ -5227,11 +5319,12 @@
 		"languages": ["Nl"]
 	},
 	"Neue Bose Lifestyle 12 Audio Home Entertainment System, Das (Germany)": {
-		"languages": ["De"]
+		"languages": ["De"],
+		"localName": "Bose Lifestyle 12 Audio Home Entertainment System Vorführ-CD-i"
 	},
 	"New 106, The - Une Nouvelle Reference (Europe)": {
 		"languages": [],
-		"localName": "The New 106 - Une Nouvelle Réferénce"
+		"localName": "New 106, The / Une Nouvelle Réferénce"
 	},
 	"Newcomers, The (UK)": {
 		"languages": []
@@ -5239,20 +5332,22 @@
 	"Nicklaus Interactive (USA)": {
 		"languages": []
 	},
-	"Niederlaendischen Meister des 17. Jahrhunderts, Die (Germany)": {
+	"Niederlandischen Meister des 17. Jahrhunderts, Die (Germany)": {
 		"languages": ["De"]
 	},
 	"Nieuw Strafvordering (Netherlands) (Disc 1)": {
 		"languages": []
 	},
 	"Nieuwe 106, De - Showroomversie (Belgium) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "Peugeot 106 - Nieuwe Trends uit Frankrijk - Talenten '96"
 	},
 	"Nieuwe Reglement Rijbewijzen, Het - Demonstratie CD-i - April 1996 (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Demo-Disk - Theorie-Examen - Gratis Aangeboden door het CBR"
 	},
-	"Night in Nylon City, A (Europe)": {
-		"languages": []
+	"Night in Nylon City, A (Europe) (En,Fr)": {
+		"languages": ["En", "Fr"]
 	},
 	"Night in Nylon City, A (Europe) (En,Fr) (Beta) (1995-01-10)": {
 		"languages": ["En", "Fr"]
@@ -5300,7 +5395,8 @@
 		"localName": "ぬりえあそび Ⅱ"
 	},
 	"OSHA MHE Forklifts (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "OSHA MHE Forklifts - PFS Interactive Training"
 	},
 	"Objectif Transparence (France)": {
 		"languages": []
@@ -5321,7 +5417,8 @@
 		"languages": []
 	},
 	"Omgaan met Steriele Medische Hulpmiddelen (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Omgaan met Steriele Medische Hulp-Middelen"
 	},
 	"Omgaan met Steriele Medische Hulpmiddelen (Netherlands) (Demo)": {
 		"languages": []
@@ -5342,7 +5439,8 @@
 		"languages": ["Nl"]
 	},
 	"Open Universiteit - Practicum Toxicologische Histopathologie (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Open University - Practical Toxicological Histopathology"
 	},
 	"Open de Palm Springs, L' (France)": {
 		"languages": ["Fr"]
@@ -5365,7 +5463,7 @@
 	"Othello (Europe)": {
 		"languages": []
 	},
-	"Otto Bock - Orthopaedische Industrie - Neuheiten Vol. 2 - Stand Januar 1997 (Germany)": {
+	"Otto Bock - Orthopadische Industrie - Neuheiten Vol. 2 - Stand Januar 1997 (Germany)": {
 		"languages": []
 	},
 	"Ours Berenstain, Les - Comme des Grands (France)": {
@@ -5393,7 +5491,7 @@
 		"languages": ["Ko", "Zh"]
 	},
 	"Paint School I (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Paint School I (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
@@ -5411,7 +5509,7 @@
 		"languages": ["En", "Ja", "Ko", "Zh"]
 	},
 	"Paint School II (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Paint School II (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
@@ -5422,20 +5520,26 @@
 	"Paint School II (USA) (Rev 1)": {
 		"languages": ["En"]
 	},
-	"Palm Springs Open, The (Germany)": {
+	"Paldauer, Die - Unendlich Glucklich (Austria)": {
 		"languages": ["De"]
+	},
+	"Palm Springs Open, The (Germany)": {
+		"languages": ["De"],
+		"localName": "Die Palm Springs Open"
 	},
 	"Palm Springs Open, The (Italy)": {
 		"languages": ["It"]
 	},
 	"Palm Springs Open, The (USA)": {
-		"languages": []
-	},
-	"Palm Springs Open, The (World)": {
 		"languages": ["En"]
 	},
+	"Palm Springs Open, The (World)": {
+		"languages": ["En"],
+		"localName": "パーム・スプリングス　オープン"
+	},
 	"Paris Belle Epoque (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "Serie Beaux Arts - Paris Belle Epoque"
 	},
 	"Paris der Belle Epoque, Das (Germany)": {
 		"languages": []
@@ -5499,7 +5603,7 @@
 		"languages": ["En"]
 	},
 	"Pecos Bill (USA) (Beta) (1991-08-14)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Pegase (France)": {
 		"languages": []
@@ -5542,7 +5646,8 @@
 		"languages": []
 	},
 	"Peugeot Product Guide - June 1994 (UK)": {
-		"languages": []
+		"languages": [],
+		"localName": "Peugeot - Product Range Information for Showroom Use"
 	},
 	"Pharma-Laser Volume 2 (Belgium) (Fr,Nl)": {
 		"languages": ["Fr", "Nl"]
@@ -5583,10 +5688,16 @@
 	"Philips Demo CD-i (Europe) (De,Es,It)": {
 		"languages": ["De", "Es", "It"]
 	},
+	"Philips Demo CD-i (Germany)": {
+		"languages": ["De"]
+	},
 	"Philips Demo CD-i v.2 (Europe) (En,Fr,Nl)": {
 		"languages": ["En", "Fr", "Nl"]
 	},
-	"Philips Einladung CD-i Praesentation (Germany)": {
+	"Philips Dolby Surround Pro Logic CD-i (Europe) (De,Es,It)": {
+		"languages": ["De", "Es", "It"]
+	},
+	"Philips Einladung CD-i Prasentation (Germany)": {
 		"languages": []
 	},
 	"Philips Farbfernsehen - Demo CD-i (Germany)": {
@@ -5599,10 +5710,12 @@
 		"languages": []
 	},
 	"Philips Honderd - 1891-1991 (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Philips Honderd - A Century of Enterprise"
 	},
 	"Philips Honderd - 1891-1991 (Netherlands) (En,Nl) (Rev 1)": {
-		"languages": ["En", "Nl"]
+		"languages": ["En", "Nl"],
+		"localName": "Philips Honderd - A Century of Enterprise"
 	},
 	"Philips Media France - CD-i Professional Activity (Europe) (En,Fr,De) (Demo)": {
 		"languages": ["De", "En", "Fr"]
@@ -5632,7 +5745,8 @@
 		"languages": []
 	},
 	"Philips Sound & Vision - Replay - Winning Spirit Workshops CD-i - April 1995 (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Philips Sound & Vision - Replay - The Winning Spirit"
 	},
 	"Philips TASS Presentation - Development Sample (Europe)": {
 		"languages": []
@@ -5650,7 +5764,8 @@
 		"languages": ["En"]
 	},
 	"Pinball (World)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "ピンボール"
 	},
 	"Planes, Trains and Automobiles (USA) (Disc 1)": {
 		"languages": ["En"]
@@ -5746,7 +5861,8 @@
 		"languages": ["It"]
 	},
 	"Private Lesson Series - Classical Guitar (USA, Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Classical Guitar"
 	},
 	"Private Lesson Series - Jazz Guitar (USA) (Beta) (1992-07-31)": {
 		"languages": []
@@ -5758,19 +5874,22 @@
 		"languages": []
 	},
 	"Private Lesson Series - Rock Guitar - A Beginner's Guide (Europe)": {
-		"languages": []
+		"languages": ["En"],
+		"localName": "Rock Guitar - A Beginner's Guide"
 	},
 	"Private Lesson Series - Rock Guitar - A Beginner's Guide (USA)": {
 		"languages": []
 	},
 	"Product Information - Volvo 960 - 1995 (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Product Information - Volvo 960 - Model Year 95"
 	},
-	"Produkte Aktuell - Internationale Zuege (Germany)": {
+	"Produkte Aktuell - Internationale Zuge (Germany)": {
 		"languages": ["De"]
 	},
 	"Pyramid Adventures - Episode 1 - Treasures of the Lost Pyramid (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "Pyramid Adventures - Treasures of the Lost Pyramid"
 	},
 	"Quality the Only Way (UK)": {
 		"languages": []
@@ -5808,13 +5927,13 @@
 	"Rand McNally's America - United States Atlas (USA, Europe)": {
 		"languages": ["En"]
 	},
-	"Reform Theoretische Lenkerpruefung (Austria)": {
+	"Reform Theoretische Lenkerprufung (Austria)": {
 		"languages": []
 	},
 	"Reihe Privatunterricht - Die klassische Gitarre (Germany)": {
 		"languages": []
 	},
-	"Reihe Privatunterricht - Rockgitarre - Eine Anleitung fuer Anfaenger (Germany)": {
+	"Reihe Privatunterricht - Rockgitarre - Eine Anleitung fur Anfanger (Germany)": {
 		"languages": ["De"]
 	},
 	"Rembrandt - His Art and the Music of His Era (Europe)": {
@@ -5839,7 +5958,8 @@
 		"languages": ["Fr"]
 	},
 	"Renaissance by Aylesford Newsprint (UK)": {
-		"languages": []
+		"languages": [],
+		"localName": "Aylesford Newsprint"
 	},
 	"Renaissance in Florenz, Die (Germany)": {
 		"languages": ["De"],
@@ -5857,7 +5977,7 @@
 	"Report Writing (UK)": {
 		"languages": []
 	},
-	"Resa i Vaesternorrland, En (Sweden)": {
+	"Resa i Vasternorrland, En (Sweden)": {
 		"languages": []
 	},
 	"Reserviert Ist Garantiert! (Germany)": {
@@ -5890,6 +6010,9 @@
 	"Rhythm Maker (USA) (Beta) (1993-03-09) (Alt)": {
 		"languages": []
 	},
+	"Richard Scarry - La Citta piu Felice del Mondo! (Italy)": {
+		"languages": ["It"]
+	},
 	"Richard Scarry - La Citta piu Indaffarata del Mondo! (Italy)": {
 		"languages": ["It"]
 	},
@@ -5918,7 +6041,7 @@
 	"Richard Scarry's Best Neighborhood Disc Ever! (USA) (Rev 1)": {
 		"languages": []
 	},
-	"Richard Scarry's Best Neighbourhood Disc Ever - Richard Scarry no Saikou ni Tanoshii Nakama-tachi (Japan)": {
+	"Richard Scarry's Best Neighbourhood Disc Ever - Richard Scarry no Saikou ni Tanoshii Nakamatachi (Japan)": {
 		"languages": ["Ja"],
 		"localName": "リチャード・スカリーの最高に楽しい仲間たち 日本語吹替版"
 	},
@@ -5929,9 +6052,10 @@
 		"languages": []
 	},
 	"Richard Scarry's Busiest Neighborhood Disc Ever! (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "リチャード・スカリーの忙しい仲間たち"
 	},
-	"Richard Scarry's Busiest Neighbourhood Disc Ever - Richard Scarry no Isogashii Nakama-tachi (Japan)": {
+	"Richard Scarry's Busiest Neighbourhood Disc Ever - Richard Scarry no Isogashii Nakamatachi (Japan)": {
 		"languages": ["Ja"],
 		"localName": "リチャード・スカリーの忙しい仲間たち　日本語吹替版"
 	},
@@ -5960,12 +6084,16 @@
 		"languages": ["De", "En", "Fr", "It"]
 	},
 	"RoadWorthy (UK)": {
-		"languages": []
+		"languages": [],
+		"localName": "RoadWorthy - Advanced Driver Training"
 	},
 	"Rock Gitaar - Handleiding voor Beginners (Netherlands)": {
 		"languages": ["Nl"]
 	},
 	"Rollerbollen (Netherlands)": {
+		"languages": ["Nl"]
+	},
+	"Rollerbollen II (Netherlands) (Proto) (1999-01-27)": {
 		"languages": []
 	},
 	"Rosebud - The Director's Cut (Europe)": {
@@ -5981,19 +6109,21 @@
 		"languages": ["En"]
 	},
 	"SVO - Opleiding voor de Vleessector - Het Bewerken van Varkensvlees (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "SVO Opleiding voor de Vleessector te Utrecht"
 	},
 	"SVO - Opleiding voor de Vleessector - Hygiene en Verse Voeding (Netherlands)": {
-		"languages": []
-	},
-	"Saelis Cirkus Aeventyr (Sweden)": {
-		"languages": []
+		"languages": [],
+		"localName": "SVO Opleiding voor de Vleessector te Utrecht"
 	},
 	"Sail to Win! A Rules and Tactics Challenge (Europe)": {
 		"languages": []
 	},
 	"Sailing (USA)": {
 		"languages": ["En"]
+	},
+	"Salis Cirkus Aventyr (Sweden)": {
+		"languages": []
 	},
 	"Salvat Enciclopedia Interactiva (Spain)": {
 		"languages": ["Es"]
@@ -6003,6 +6133,10 @@
 	},
 	"Salzburger Land (Europe) (En,De)": {
 		"languages": ["De", "En"]
+	},
+	"San Petersburgo y los Tesoros del Ermitage - El Arte de los Zares (Spain)": {
+		"languages": ["Es"],
+		"localName": "The Art of the Czars - St. Petersburg and the Treasures of the Hermitage"
 	},
 	"Sandy's Circus Adventure (Europe)": {
 		"languages": []
@@ -6017,7 +6151,8 @@
 		"languages": ["De"]
 	},
 	"Santa Claus' Mice (Europe) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "Souris du Pere Noel, Les"
 	},
 	"Sargon Chess (Europe)": {
 		"languages": ["En"]
@@ -6041,7 +6176,7 @@
 	"Scan & Teach - Thema 7-12 - Klasse 3 (Germany)": {
 		"languages": []
 	},
-	"Schoene und das Tier, Die (Germany) (En,De)": {
+	"Schone und das Tier, Die (Germany) (En,De)": {
 		"languages": ["De", "En"]
 	},
 	"Schtroumpfs, Les - Le Teleportaschtroumpf (France)": {
@@ -6086,6 +6221,9 @@
 	"Secrets of Tatjana (Europe)": {
 		"languages": ["En"]
 	},
+	"Secrets of Tatjana (Europe) (En,Fr,De,Nl)": {
+		"languages": ["De", "En", "Fr", "Nl"]
+	},
 	"Self Selling Disc (USA)": {
 		"languages": []
 	},
@@ -6110,7 +6248,7 @@
 	"Serie Privelessen - Klassieke Gitaar - Handleiding voor Beginners (Netherlands)": {
 		"languages": []
 	},
-	"Serum-Werk Bernburg AG - Veterinaerpharmaka - Vol. 1 (Germany)": {
+	"Serum-Werk Bernburg AG - Veterinarpharmaka - Vol. 1 (Germany)": {
 		"languages": []
 	},
 	"Sesame Street Kazu Asobi - A Visit to Sesame Street - Numbers (Japan)": {
@@ -6122,7 +6260,11 @@
 		"localName": "セサミストリート　もじあそび"
 	},
 	"Shadoan (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Kingdom II - Shadoan"
+	},
+	"Shannon's Highlight City - Demo CD-i (Netherlands)": {
+		"languages": ["Nl"]
 	},
 	"Shaolin's Road (Europe) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -6286,7 +6428,8 @@
 		"languages": []
 	},
 	"Starring You - BZN (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Starring You - Zing Mee met Bekende Duetten van BZN"
 	},
 	"Stars on CD-I - Rob Peetoom (Netherlands)": {
 		"languages": []
@@ -6295,10 +6438,11 @@
 		"languages": []
 	},
 	"Steel Machine (Europe)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Stichting voor de Technische Wetenschappen - Jaarverslag 91 (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "Technology Foundation - Annual Report 91"
 	},
 	"Sticks 'n' Fire - Stop That Train (Europe)": {
 		"languages": []
@@ -6315,8 +6459,8 @@
 	"Stickybear Maths (Europe) (En,Es)": {
 		"languages": ["En", "Es"]
 	},
-	"Stickybear Preschool (Europe)": {
-		"languages": []
+	"Stickybear Preschool (Europe) (En,Es)": {
+		"languages": ["En", "Es"]
 	},
 	"Stickybear Preschool (Europe) (En,Es) (Beta) (1994-09-26)": {
 		"languages": ["En", "Es"]
@@ -6328,7 +6472,8 @@
 		"languages": ["En", "Es"]
 	},
 	"Stickybear Reading (USA, Europe) (En,Es)": {
-		"languages": ["En", "Es"]
+		"languages": ["En", "Es"],
+		"localName": "Stickybear Leyendo"
 	},
 	"Sting - Ten Summoner's Tales (Europe)": {
 		"languages": ["En"]
@@ -6351,7 +6496,7 @@
 	"Story Maschine - Galaxis (Germany)": {
 		"languages": []
 	},
-	"Story Maschine - Maerchenzauber (Germany)": {
+	"Story Maschine - Marchenzauber (Germany)": {
 		"languages": ["De"]
 	},
 	"Story of Jonah, The (USA)": {
@@ -6361,7 +6506,8 @@
 		"languages": []
 	},
 	"Stretch-Top System - Wasserbett-Information (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Stretch-Top System - Waterbed-Information"
 	},
 	"Striker Pro (Europe)": {
 		"languages": ["En"]
@@ -6456,7 +6602,7 @@
 	},
 	"Taiyou o Karitoru Hito - Harvest of the Sun - Vincent van Gogh (Japan)": {
 		"languages": ["Ja"],
-		"localName": "太陽を刈り取る人　～フィンセント・ファン・ゴッホ～"
+		"localName": "太陽を刈り取る人　～フィンセント･ファン･ゴッホ～"
 	},
 	"Tandem Production (France)": {
 		"languages": []
@@ -6492,7 +6638,8 @@
 		"languages": []
 	},
 	"TeleApotheke - Winterprogramm 1995 (B) (Germany)": {
-		"languages": []
+		"languages": [],
+		"localName": "TeleApotheke - Ausgabe Winter 95B"
 	},
 	"Tell Me Why - One (USA, Europe)": {
 		"languages": []
@@ -6501,7 +6648,8 @@
 		"languages": ["En"]
 	},
 	"Temperature, Pressure and Humidity (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "AIMS - Temperature, Pressure and Humidity"
 	},
 	"Tennis Our Way (USA) (Disc 1)": {
 		"languages": []
@@ -6571,16 +6719,16 @@
 	"TicTac (Europe) (Proto) (1997-12-15)": {
 		"languages": []
 	},
-	"Tim & Baer auf dem Flughafen (Germany)": {
+	"Tim & Bar auf dem Flughafen (Germany)": {
 		"languages": ["De"]
 	},
-	"Tim & Baer beim Film (Germany)": {
+	"Tim & Bar beim Film (Germany)": {
 		"languages": ["De"]
 	},
-	"Tim & Baer im Hafen (Germany)": {
+	"Tim & Bar im Hafen (Germany)": {
 		"languages": ["De"]
 	},
-	"Tim & Baer im Krankenhaus (Germany)": {
+	"Tim & Bar im Krankenhaus (Germany)": {
 		"languages": ["De"]
 	},
 	"Tim & Bear at the Airport (UK)": {
@@ -6620,7 +6768,8 @@
 		"languages": ["Fr"]
 	},
 	"Time Life Presenta - 35mm Fotografia (Spain)": {
-		"languages": []
+		"languages": [],
+		"localName": "Curso de Fotografia Time-Life"
 	},
 	"Time Life Presenta - La Fotografia in 35mm (Italy)": {
 		"languages": ["It"]
@@ -6643,7 +6792,7 @@
 	"Time-Life Astrology (USA, Europe)": {
 		"languages": ["En"]
 	},
-	"Time-Life Praesentiert - Kleinbild-Fotografie (Germany)": {
+	"Time-Life Prasentiert - Kleinbild-Fotografie (Germany)": {
 		"languages": ["De"]
 	},
 	"Time-Life Presenteert - Kleinbeeld Fotografie (Netherlands)": {
@@ -6658,8 +6807,11 @@
 	"Tissot - InfoKiosk CD-Interactive (Switzerland)": {
 		"languages": []
 	},
-	"Titan (USA)": {
+	"Titan (USA) (Proto) (1989-10-23)": {
 		"languages": []
+	},
+	"Titan (USA) (Proto) (1989-10-23) (Fixed Dump)": {
+		"languages": ["En"]
 	},
 	"Titanic - An Interactive Exploration (USA)": {
 		"languages": ["En"]
@@ -6670,11 +6822,11 @@
 	"Tom - Il Dizionario Magico (Italy) (En,Fr,It)": {
 		"languages": ["En", "Fr", "It"]
 	},
-	"Tom - Magic Picture Show (Europe)": {
-		"languages": []
+	"Tom - Magic Picture Show (Europe) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
 	},
-	"Tom's Magic Picture Show (Europe)": {
-		"languages": []
+	"Tom - Magic Picture Show (Europe) (En,Fr,Es) (v2.03)": {
+		"languages": ["En", "Es", "Fr"]
 	},
 	"Top Gun (France) (Disc 1)": {
 		"languages": []
@@ -6713,7 +6865,8 @@
 		"languages": ["En"]
 	},
 	"Touch Screen Calibration Disc (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Microtouch Touch Screen Calibration Disc"
 	},
 	"Toyota RAV4 (Canada)": {
 		"languages": []
@@ -6724,36 +6877,44 @@
 	"Treasures of the Smithsonian (USA, Europe)": {
 		"languages": ["En"]
 	},
-	"Tresor de l'Ile aux Jeux, Le (France)": {
+	"Tresor de l'Ile aux jeux, Le (France)": {
 		"languages": ["Fr"]
 	},
 	"Tresors du Smithsonian (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "Treasures of the Smithsonian"
 	},
 	"Triatec IDP (France)": {
 		"languages": []
 	},
 	"Triunfo do Barroco, O (Portugal) (En,Pt)": {
-		"languages": ["En", "Pt"]
+		"languages": ["En", "Pt"],
+		"localName": "Triumph of the Baroque, The"
+	},
+	"U2 - Zoo TV (USA) (Proto) (1992-10-13)": {
+		"languages": []
 	},
 	"UEFA Champions League (Europe) (Demo)": {
-		"languages": []
+		"languages": [],
+		"localName": "Philips Media presents the UEFA Champions League CD-i"
 	},
 	"UEFA Champions League 95-96 (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "UEFA Champions League - Official Preview CD-i of the 1995/96 Season"
 	},
 	"UEFA Champions League 95-96 (France)": {
 		"languages": []
 	},
 	"UEFA Champions League 95-96 (Germany)": {
 		"languages": [],
-		"localName": "UEFA Champions League - Offizielle Vorschau CD-i der Saison 1995-96"
+		"localName": "UEFA Champions League - Offizielle Vorschau CD-i der Saison 1995/96"
 	},
 	"UEFA Champions League 95-96 (Italy)": {
 		"languages": ["It"]
 	},
 	"UEFA Champions League 95-96 (Netherlands)": {
-		"languages": []
+		"languages": [],
+		"localName": "UEFA Champions League - Officiele Preview CD-i van het Seizoen 1995/96"
 	},
 	"UEFA Champions League 95-96 (Portugal)": {
 		"languages": ["Pt"]
@@ -6812,7 +6973,8 @@
 		"languages": ["It"]
 	},
 	"Update - Interactive Company Presentation - Philips Sound & Vision - Edition 1 - October 1994 (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Update - Interactive Company Presentation 1 - Sound & Vision"
 	},
 	"Uptown Blues, The (USA)": {
 		"languages": ["En"]
@@ -6821,7 +6983,8 @@
 		"languages": ["Fr"]
 	},
 	"Utility Company CD-i Applications (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "GTE Presentation Disc - Turn over a New Leaf."
 	},
 	"Validation Disc (Europe) (Disc 1)": {
 		"languages": []
@@ -6848,7 +7011,8 @@
 		"languages": ["Nl"]
 	},
 	"Vapro - Fysische Scheidingsmethoden 4 - Sorptieprocessen (Netherlands)": {
-		"languages": ["Nl"]
+		"languages": ["Nl"],
+		"localName": "Fysische Scheidingstechnieken - Sorptietechnieken"
 	},
 	"Vapro - Inleiding Procestechniek & Introduction to Process Technology (Netherlands) (En,Nl)": {
 		"languages": ["En", "Nl"]
@@ -6869,7 +7033,8 @@
 		"languages": ["Nl"]
 	},
 	"Vapro - Transport von Stoffen 1 & Transport de Materiaux 1 (Netherlands) (Fr,De)": {
-		"languages": ["De", "Fr"]
+		"languages": ["De", "Fr"],
+		"localName": "Vapro - Transport von Stoffen 1 / Transport de Produits 1"
 	},
 	"Vegas Girls (Europe)": {
 		"languages": []
@@ -6877,17 +7042,18 @@
 	"Vegas Girls (Europe) (Alt)": {
 		"languages": []
 	},
-	"Verhaengnisvolle Affaere, Eine (Germany) (Disc 1)": {
-		"languages": ["De"]
-	},
-	"Verhaengnisvolle Affaere, Eine (Germany) (Disc 2)": {
-		"languages": ["De"]
-	},
 	"Verhalen Toverdoos - Magische Vertellingen (Netherlands)": {
-		"languages": ["Nl"]
+		"languages": ["Nl"],
+		"localName": "Verhalentoverdoos - Magische Vertellingen"
 	},
 	"Verhalen Toverdoos - Sterrendromen (Netherlands)": {
 		"languages": ["Nl"]
+	},
+	"Verhangnisvolle Affare, Eine (Germany) (Disc 1)": {
+		"languages": ["De"]
+	},
+	"Verhangnisvolle Affare, Eine (Germany) (Disc 2)": {
+		"languages": ["De"]
 	},
 	"Verkaufen am Expressschalter (Germany)": {
 		"languages": []
@@ -6988,7 +7154,7 @@
 	"Volvo 850 - Colour & Upholstery - 1996 (Europe)": {
 		"languages": []
 	},
-	"Volvo 850 - Farben & Bezuege (Germany)": {
+	"Volvo 850 - Farben & Bezuge (Germany)": {
 		"languages": ["De"]
 	},
 	"Volvo 850 - Product Information - 1996 (Europe)": {
@@ -7033,7 +7199,8 @@
 		"languages": ["Nl"]
 	},
 	"Volvo C70 - Features - 2000 (Netherlands)": {
-		"languages": ["Nl"]
+		"languages": ["Nl"],
+		"localName": "Volvo C70 - Features - 2002"
 	},
 	"Volvo C70 Convertible - Colour, Upholstery, Option & Accessory - 2002 (Netherlands)": {
 		"languages": ["Nl"]
@@ -7224,13 +7391,13 @@
 	"Weer & Klimaat (Belgium, Netherlands)": {
 		"languages": []
 	},
-	"Weitere Geheimnisvolle Fabeln von Aesop (Germany)": {
+	"Weitere Geheimnisvolle Fabeln von Asop (Germany)": {
 		"languages": ["De"]
 	},
 	"Werndl Office Furniture Systems - CD-Interactive Catalogue & Presentation Disc (USA)": {
 		"languages": []
 	},
-	"Weru - Fenster + Tueren (Germany)": {
+	"Weru - Fenster + Turen (Germany)": {
 		"languages": []
 	},
 	"Wet Milieubeheer, De - Handleiding voor Ondernemers (Netherlands)": {
@@ -7256,7 +7423,7 @@
 	},
 	"What's That Bird Britain and Europe (Europe) (En,Fr,De,Es,It) (Rev 2)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
-		"localName": "Quel est donc cet oiseau- Europe"
+		"localName": "Quel est donc cet oiseau? Europe"
 	},
 	"Who Shot Johnny Rock (Europe)": {
 		"languages": ["En"]
@@ -7325,7 +7492,8 @@
 		"languages": []
 	},
 	"Worlds of..., The (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "An Interactive Music Trip into... The Worlds of..."
 	},
 	"Wuzzo Goes on Holiday (Europe) (Proto) (1994-02-23)": {
 		"languages": []
@@ -7336,14 +7504,15 @@
 	"Xplora 1 - Peter Gabriel's Secret World (USA, Europe)": {
 		"languages": ["En"]
 	},
-	"Y a-t-il un Flic Pour Sauver le President (France) (Disc 1)": {
+	"Y a-t-il un flic pour sauver le president (France) (Disc 1)": {
 		"languages": []
 	},
-	"Y a-t-il un Flic Pour Sauver le President (France) (Disc 2)": {
+	"Y a-t-il un flic pour sauver le president (France) (Disc 2)": {
 		"languages": []
 	},
 	"Yamaha - 1996 CD-i Programme - French Market (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "1996 Yamaha CD-i Programme"
 	},
 	"Yamaha 1997 CD-i Programme - Belgium Market (Belgium)": {
 		"languages": []
@@ -7387,6 +7556,10 @@
 	"Zelda's Adventure (USA) (Beta) (1994-07-27)": {
 		"languages": []
 	},
+	"Zeneca - Quaeritur Quest (Europe)": {
+		"languages": ["En"],
+		"localName": "Zeneca - Quæritur Quest"
+	},
 	"Zeneca Pharmaceuticals Group - Experts in Anti-Infectives - Pathogen Pursuit - An Interactive Medical Program (USA)": {
 		"languages": ["En"]
 	},
@@ -7408,7 +7581,7 @@
 	"Zingstrip - Zing Mee voor de Kerstman (Netherlands)": {
 		"languages": ["Nl"]
 	},
-	"Zombie Dinos de la Planete Zeltoide (France)": {
+	"Zombie Dinos de la planete Zeltoide (France)": {
 		"languages": ["Fr"]
 	},
 	"Zombie Dinos from Planet Zeltoid (Europe)": {
@@ -7435,7 +7608,8 @@
 	"eScape (Europe)": {
 		"languages": ["En"]
 	},
-	"n-tv Gut zu Wissen - Jahresrueckblick 1995 (Germany)": {
-		"languages": ["De"]
+	"n-tv Gut zu Wissen - Jahresruckblick 1995 (Germany)": {
+		"languages": ["De"],
+		"localName": "n-tv 1995 - Gut zu Wissen"
 	}
 }

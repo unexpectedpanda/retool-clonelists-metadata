@@ -14,7 +14,7 @@
 	"0103771 - DISC, CAT-I RTL MAR '16 USA-PT (USA)": {
 		"languages": []
 	},
-	"0103794 - DISC, CAT-I RTL MAR '16 1-2 LTN-FL (Latin America)": {
+	"0103794 - DISC, CAT-I RTL MAR '16 #1-2 LTN-FL (Latin America)": {
 		"languages": []
 	},
 	"100148 - DISC, CAT-I RTL AUG '14 USA-PT (USA)": {
@@ -26,17 +26,17 @@
 	"102079 - DISC, CAT-I RTL MAY '15 USA-PT (USA)": {
 		"languages": []
 	},
-	"102091 - DISC, CAT-I RTL MAY '15 1-2 LTN-FL (Latin America)": {
+	"102091 - DISC, CAT-I RTL MAY '15 #1-2 LTN-FL (Latin America)": {
 		"languages": []
 	},
-	"102405 - DISC, CAT-I RTL MAY '15 2-2 LTN-FL (Latin America)": {
+	"102405 - DISC, CAT-I RTL MAY '15 #2-2 LTN-FL (Latin America)": {
 		"languages": [],
-		"localName": "0103796 - DISC, CAT-I RTL MAR '16 #2-2 LTN-FL"
+		"localName": "0103796 - DISC, CAT-I RTL MAR '16 #2/2 LTN-FL"
 	},
 	"102812 - DISC, CAT-I RTL AUG '15 USA-PT (USA)": {
 		"languages": []
 	},
-	"102831 - DISC, CAT-I RTL AUG '15 1-2 LTN-FL (Latin America)": {
+	"102831 - DISC, CAT-I RTL AUG '15 #1-2 LTN-FL (Latin America)": {
 		"languages": []
 	},
 	"103292 - DISC, CAT-I RTL NOV '15 USA-PT (USA)": {
@@ -255,10 +255,10 @@
 	"Call of Duty - Ghosts (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Captain Toad - Treasure Tracker (Europe) (En,Fr,De,Es,It)": {
+	"Captain Toad - Treasure Tracker (Europe) (En,Fr,De,Es,It) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Captain Toad - Treasure Tracker (Europe) (En,Fr,De,Es,It) (Rev 1)": {
+	"Captain Toad - Treasure Tracker (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Captain Toad - Treasure Tracker (USA) (En,Fr,Es)": {
@@ -305,14 +305,15 @@
 		"languages": []
 	},
 	"Demo Update 08.12.15 - Mario Tennis - Ultra Smash - 34625865 (France)": {
-		"languages": []
+		"languages": [],
+		"localName": "08.12.15 - Mario Tennis - 34625865"
 	},
 	"Demo Update 09-2014 - Captain Toad - 21174F94 (Germany)": {
 		"languages": []
 	},
 	"Demo Update 09-2014 - Hyrule Warriors - 12BFD3F7 (Germany)": {
 		"languages": [],
-		"localName": "Demo Update 09-2014 - PEGI DE - Hyrule Warriors - 12BFD3F7"
+		"localName": "Demo Update 09/2014 - PEGI DE - Hyrule Warriors - 12BFD3F7"
 	},
 	"Demo Update 30.06.16 - Mario & Sonic at the Rio 2016 Olympic Games - 00A62FC8 (France)": {
 		"languages": []
@@ -377,6 +378,12 @@
 	},
 	"Disney Infinity 2.0 - Play Without Limits (Europe) (En,Fr,De,Es,It,Nl) (Rev 2)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Disney Infinity 2.0 - Play Without Limits (Europe) (En,Fr,De,Es,It,Nl) (Rev 5)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Disney Infinity 2.0 - Play Without Limits (Scandinavia) (En,Sv,No,Da,Fi)": {
+		"languages": ["Da", "En", "Fi", "No", "Sv"]
 	},
 	"Disney Infinity 2.0 - Play Without Limits (Scandinavia) (En,Sv,No,Da,Fi) (Rev 2)": {
 		"languages": ["Da", "En", "Fi", "No", "Sv"]
@@ -583,13 +590,13 @@
 	"Game & Wario (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Game Party Champions (Europe) (En,Fr,De,Es,It,Nl)": {
+	"Game Party Champions (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Game Party Champions (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Gen'ei Ibunroku FE (Japan)": {
+	"Gen'ei Ibunroku #FE (Japan)": {
 		"languages": ["Ja"],
 		"localName": "幻影異聞録♯ＦＥ"
 	},
@@ -645,7 +652,7 @@
 	},
 	"Injustice - Hero no Gekitotsu (Japan)": {
 		"languages": ["Ja"],
-		"localName": "インジャスティス　神々（ヒーロー）の激突"
+		"localName": "インジャスティス　神々の激突"
 	},
 	"Jeopardy! (USA)": {
 		"languages": ["En"]
@@ -699,6 +706,9 @@
 	"Just Dance 2019 (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
+	"Just Dance 2019 (USA) (En,Fr,Es,Pt) (Rev 2)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
 	"Just Dance 4 (Europe) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
@@ -733,113 +743,13 @@
 	"Kirby and the Rainbow Paintbrush (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"LEGO Batman 2 - DC Super Heroes (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Batman 3 - Beyond Gotham (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Batman 3 - Beyond Gotham (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Batman 3 - The Game - Gotham kara Uchuu e (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　バットマン３　ザ・ゲーム　ゴッサムから宇宙へ"
-	},
-	"LEGO City Undercover (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
-	},
-	"LEGO City Undercover (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Ru) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
-	},
-	"LEGO City Undercover (Japan)": {
-		"languages": ["Ja"],
-		"localName": "レゴ　シティ　アンダーカバー"
-	},
-	"LEGO City Undercover (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO City Undercover (USA) (En,Fr,Es) (Rev 1)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Dimensions (Europe) (En,Fr,De,Nl,Da) (Rev 1)": {
-		"languages": ["Da", "De", "En", "Fr", "Nl"]
-	},
-	"LEGO Dimensions (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Jurassic World (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Jurassic World (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　ジュラシック・ワールド"
-	},
-	"LEGO Jurassic World (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Marvel Avengers (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Marvel Avengers (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　マーベル　アベンジャーズ"
-	},
-	"LEGO Marvel Avengers (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Marvel Super Heroes (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Marvel Super Heroes (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Marvel Super Heroes - The Game (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　マーベル　スーパー・ヒーローズ　ザ・ゲーム"
-	},
-	"LEGO Movie - The Game (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　ムービー　ザ・ゲーム"
-	},
-	"LEGO Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Da)": {
-		"languages": ["Da", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Da) (Rev 1)": {
-		"languages": ["Da", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Movie, The - Videogame (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Movie, The - Videogame (USA) (En,Fr,Es,Pt) (Rev 1)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Star Wars - Force no Kakusei (Japan)": {
-		"languages": [],
-		"localName": "ＬＥＧＯ　スター・ウォーズ／フォースの覚醒"
-	},
-	"LEGO Star Wars - The Force Awakens (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO The Hobbit (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
 	"Legend of Kay - Anniversary (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Legend of Kay - Anniversary (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Legend of Zelda, The - Breath of the Wild (Europe) (En,Fr,De,Es,It,Nl,Ru)": {
+	"Legend of Zelda, The - Breath of the Wild (Europe, Australia) (En,Fr,De,Es,It,Nl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Ru"]
 	},
 	"Legend of Zelda, The - Breath of the Wild (USA) (En,Fr,Es)": {
@@ -856,6 +766,106 @@
 	},
 	"Legend of Zelda, The - Twilight Princess HD (USA) (En,Fr,Es) (Rev 2)": {
 		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Batman 2 - DC Super Heroes (Europe) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Batman 3 - Beyond Gotham (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Batman 3 - Beyond Gotham (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Batman 3 - The Game - Gotham kara Uchuu e (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　バットマン３　ザ・ゲーム　ゴッサムから宇宙へ"
+	},
+	"Lego City Undercover (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
+	},
+	"Lego City Undercover (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Ru) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
+	},
+	"Lego City Undercover (Japan)": {
+		"languages": ["Ja"],
+		"localName": "レゴ　シティ　アンダーカバー"
+	},
+	"Lego City Undercover (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego City Undercover (USA) (En,Fr,Es) (Rev 1)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Dimensions (Europe) (En,Fr,De,Nl,Da) (Rev 1)": {
+		"languages": ["Da", "De", "En", "Fr", "Nl"]
+	},
+	"Lego Dimensions (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Jurassic World (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Jurassic World (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　ジュラシック・ワールド"
+	},
+	"Lego Jurassic World (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Marvel Avengers (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Marvel Avengers (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　マーベル　アベンジャーズ"
+	},
+	"Lego Marvel Avengers (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Marvel Super Heroes (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Marvel Super Heroes (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Marvel Super Heroes - The Game (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　マーベル　スーパー・ヒーローズ　ザ・ゲーム"
+	},
+	"Lego Movie - The Game (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　ムービー　ザ・ゲーム"
+	},
+	"Lego Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Da)": {
+		"languages": ["Da", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Da) (Rev 1)": {
+		"languages": ["Da", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Movie, The - Videogame (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Movie, The - Videogame (USA) (En,Fr,Es,Pt) (Rev 1)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Star Wars - Force no Kakusei (Japan)": {
+		"languages": [],
+		"localName": "ＬＥＧＯ　スター・ウォーズ／フォースの覚醒"
+	},
+	"Lego Star Wars - The Force Awakens (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego The Hobbit (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Luv Me Buddies - Wonderland (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -883,9 +893,6 @@
 		"languages": ["Ja"],
 		"localName": "マリオ＆ソニック　ＡＴ　ソチオリンピック"
 	},
-	"Mario Kart 8 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
-	},
 	"Mario Kart 8 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 1)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
@@ -893,6 +900,9 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
 	"Mario Kart 8 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 4)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
+	},
+	"Mario Kart 8 (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
 	"Mario Kart 8 (Japan)": {
@@ -1056,7 +1066,8 @@
 		"localName": "ニード・フォー・スピード　モスト　ウォンテッド　Ｕ"
 	},
 	"Need for Speed - Most Wanted U - A Criterion Game (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Need for Speed - Most Wanted U"
 	},
 	"New Super Luigi U (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
@@ -1100,7 +1111,7 @@
 	"Ninja Gaiden 3 - Razor's Edge (USA) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Nintendo Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)": {
+	"Nintendo Land (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
 	"Nintendo Land (Japan)": {
@@ -1269,7 +1280,8 @@
 		"localName": "SiNG PARTY"
 	},
 	"Sing Party (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+		"languages": ["En", "Es", "Fr", "Pt"],
+		"localName": "SiNG PARTY"
 	},
 	"Skylanders - Giants (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
@@ -1363,7 +1375,7 @@
 		"languages": ["Ja"],
 		"localName": "ソニックトゥーン　太古の秘宝"
 	},
-	"Splatoon (Europe) (En,Fr,De,Es,It)": {
+	"Splatoon (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Splatoon (Japan)": {
@@ -1537,11 +1549,13 @@
 	"Teslagrad (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Tokyo Mirage Sessions FE (Europe)": {
-		"languages": ["En"]
+	"Tokyo Mirage Sessions #FE (Europe)": {
+		"languages": ["En"],
+		"localName": "Tokyo Mirage Sessions ♯FE"
 	},
-	"Tokyo Mirage Sessions FE (USA)": {
-		"languages": ["En"]
+	"Tokyo Mirage Sessions #FE (USA)": {
+		"languages": ["En"],
+		"localName": "Tokyo Mirage Sessions ♯FE"
 	},
 	"Tom Clancy's Splinter Cell - Blacklist (Europe) (En,Fr,De,Es,It,Nl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Ru"]
@@ -1573,28 +1587,36 @@
 		"languages": ["Cs", "Da", "De", "En", "Es", "Fi", "Fr", "Hu", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Th", "Tr", "Zh"]
 	},
 	"Update - 2.04.02 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/24 - Update - 2.04.02"
 	},
 	"Update - 2.05.00 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/24 - Update - 2.05.00"
 	},
 	"Update - 2.06.01 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/24 - Update - 2.06.01"
 	},
 	"Update - 2.06.02 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/24 - Update - 2.06.02"
 	},
 	"Update - 2.07.01 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/24 - Update - 2.07.01"
 	},
 	"Update - 2.07.03 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/25 - Update - 2.07.03"
 	},
 	"Update - 2.07.03 P1 (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/25 - Update - 2.07.03 P1"
 	},
 	"Update - 2.08.02 Alpha (World)": {
-		"languages": []
+		"languages": [],
+		"localName": "10/18 - Update - 2.08.02"
 	},
 	"Voice, The - I Want You (USA)": {
 		"languages": ["En"]

@@ -159,7 +159,8 @@
 		"languages": ["En"]
 	},
 	"Bloodshot (Europe) (En,Fr,De,Es)": {
-		"languages": ["De", "En", "Es", "Fr"]
+		"languages": ["De", "En", "Es", "Fr"],
+		"localName": "Battle Frenzy"
 	},
 	"Bouncers (USA)": {
 		"languages": ["En"]
@@ -242,7 +243,8 @@
 		"languages": ["En"]
 	},
 	"Compton's Interactive Encyclopedia (USA) (Version 2.01R)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Compton's Interactive Encyclopedia - Edition 1995"
 	},
 	"Compton's Interactive Encyclopedia (USA) (Version 2.01S)": {
 		"languages": ["En"]
@@ -539,11 +541,11 @@
 		"languages": ["Ja"],
 		"localName": "フレッシュ・クリーナー"
 	},
-	"Game no Kandume Vol. 1 (Japan)": {
+	"Game no Kanzume Vol. 1 (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ゲームのかんづめ　ＶＯＬ．１"
 	},
-	"Game no Kandume Vol. 2 (Japan)": {
+	"Game no Kanzume Vol. 2 (Japan)": {
 		"languages": ["Ja"],
 		"localName": "ゲームのかんづめ　ＶＯＬ．２"
 	},
@@ -866,13 +868,15 @@
 		"localName": "マイト・アンド・マジックⅢ"
 	},
 	"Mighty Mighty Missile (USA) (Unl)": {
-		"languages": []
+		"languages": ["En"]
 	},
 	"Mighty Morphin Power Rangers (Europe)": {
-		"languages": []
+		"languages": [],
+		"localName": "Saban's Mighty Morphin Power Rangers"
 	},
 	"Mighty Morphin Power Rangers (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Saban's Mighty Morphin Power Rangers"
 	},
 	"Mortal Kombat (Europe)": {
 		"languages": ["En"]
@@ -904,7 +908,8 @@
 		"languages": []
 	},
 	"NHL '94 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "EA Sports Presents NHL '94"
 	},
 	"NHL Hockey '94 (Europe)": {
 		"languages": ["En"]
@@ -948,10 +953,16 @@
 	"Night Trap (USA) (Disc 1) (Alt)": {
 		"languages": ["En"]
 	},
+	"Night Trap (USA) (Disc 1) (Limited Run Games)": {
+		"languages": ["En"]
+	},
 	"Night Trap (USA) (Disc 1) (Rerelease)": {
 		"languages": ["En"]
 	},
 	"Night Trap (USA) (Disc 1) (Rerelease) (Alt)": {
+		"languages": ["En"]
+	},
+	"Night Trap (USA) (Disc 1) (Sega CD 32X) (Limited Run Games)": {
 		"languages": ["En"]
 	},
 	"Night Trap (USA) (Disc 1) (Sega CD 32X) (RE-1)": {
@@ -960,10 +971,16 @@
 	"Night Trap (USA) (Disc 2)": {
 		"languages": ["En"]
 	},
+	"Night Trap (USA) (Disc 2) (Limited Run Games)": {
+		"languages": ["En"]
+	},
 	"Night Trap (USA) (Disc 2) (Rerelease)": {
 		"languages": ["En"]
 	},
 	"Night Trap (USA) (Disc 2) (Rerelease) (Alt)": {
+		"languages": ["En"]
+	},
+	"Night Trap (USA) (Disc 2) (Sega CD 32X) (Limited Run Games)": {
 		"languages": ["En"]
 	},
 	"Night Trap (USA) (Disc 2) (Sega CD 32X) (RE-1)": {
@@ -1304,10 +1321,6 @@
 		"localName": "シルフィード"
 	},
 	"Silpheed (Japan) (Demo)": {
-		"languages": ["Ja"],
-		"localName": "シルフィード"
-	},
-	"Silpheed (Japan) (Demo) (Fixed Dump)": {
 		"languages": ["Ja"],
 		"localName": "シルフィード"
 	},

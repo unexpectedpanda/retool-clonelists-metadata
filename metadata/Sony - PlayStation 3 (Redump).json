@@ -46,8 +46,8 @@
 	"007 Legends (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"2010 FIFA World Cup - Minami Africa Taikai (Japan)": {
-		"languages": [],
+	"2010 FIFA World Cup - Minami Africa Taikai (Japan) (En,Ja)": {
+		"languages": ["En", "Ja"],
 		"localName": "２０１０　ＦＩＦＡ　ワールドカップ　南アフリカ大会"
 	},
 	"2010 FIFA World Cup South Africa (Europe) (En,Fr,De,Es,It,Nl)": {
@@ -77,6 +77,9 @@
 	},
 	"3D Collection (Asia)": {
 		"languages": ["En"]
+	},
+	"3D Collection (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"]
 	},
 	"3D Dot Game Heroes (Europe)": {
 		"languages": ["En"]
@@ -141,8 +144,9 @@
 		"languages": ["Ja"],
 		"localName": "アクセル・ワールド　―加速の頂点―"
 	},
-	"Ace Combat - Assault Horizon (Asia) (En,Ja)": {
-		"languages": ["En", "Ja"]
+	"Ace Combat - Assault Horizon (Asia, Korea) (En,Ja)": {
+		"languages": ["En", "Ja"],
+		"localName": "에이스 컴뱃 - 어설트 호라이즌"
 	},
 	"Ace Combat - Assault Horizon (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -192,7 +196,8 @@
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Adventures of Tintin, The - The Game (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+		"languages": ["En", "Es", "Fr", "Pt"],
+		"localName": "Adventures of Tintin, The - The Secret of the Unicorn"
 	},
 	"Adventures of Tintin, The - The Secret of the Unicorn (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
@@ -234,6 +239,10 @@
 	"Agarest - Generations of War Zero (Europe)": {
 		"languages": ["En"]
 	},
+	"Agarest Senki (Japan)": {
+		"languages": ["Ja"],
+		"localName": "アガレスト戦記"
+	},
 	"Agarest Senki 2 (Japan)": {
 		"languages": [],
 		"localName": "アガレスト戦記２"
@@ -274,6 +283,10 @@
 	"Akiba's Trip - Undead & Undressed (USA) (En,Ja)": {
 		"languages": ["En", "Ja"]
 	},
+	"Akiba's Trip 2 (Asia) (Zh,Ko)": {
+		"languages": ["Ko", "Zh"],
+		"localName": "秋葉脫物語2"
+	},
 	"Akiba's Trip 2 (Japan)": {
 		"languages": ["Ja"],
 		"localName": "アキバズトリップ２"
@@ -282,7 +295,7 @@
 		"languages": ["En", "Ja"],
 		"localName": "悪魔城ドラキュラ　ロード　オブ　シャドウ　２"
 	},
-	"Alice - Madness Returns (Europe) (En,Fr,De,Es,It)": {
+	"Alice - Madness Returns (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Alice - Madness Returns (Japan)": {
@@ -351,7 +364,7 @@
 	"Amazing Spider-Man 2, The (Russia)": {
 		"languages": ["Ru"]
 	},
-	"Amazing Spider-Man 2, The (USA) (En,Fr,Es,Pt)": {
+	"Amazing Spider-Man 2, The (USA, Canada) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Amazing Spider-Man, The (Europe) (En,Fr,De,Es,It)": {
@@ -380,13 +393,13 @@
 	"Angry Birds Star Wars (Europe) (Ru,Ar)": {
 		"languages": ["Ar", "Ru"]
 	},
-	"Angry Birds Star Wars (USA) (En,Fr,Es,Pt)": {
+	"Angry Birds Star Wars (USA, Canada) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Angry Birds Trilogy (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Angry Birds Trilogy (USA) (En,Fr)": {
+	"Angry Birds Trilogy (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Another Century's Episode R (Japan)": {
@@ -445,10 +458,12 @@
 		"localName": "アル・トネリコ３　～世界終焉の引鉄は少女の詩が弾く～"
 	},
 	"Ar Tonelico Qoga - Knell of Ar Ciel (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Ar tonelico Qoga - Knell of Ar Ciel"
 	},
 	"Ar Tonelico Qoga - Knell of Ar Ciel (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Ar tonelico Qoga - Knell of Ar Ciel"
 	},
 	"Ar nosurge - Ode to an Unborn Star (Europe)": {
 		"languages": ["En"]
@@ -548,10 +563,10 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Army of Two (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "アーミー　オブ　ツー"
 	},
-	"Army of Two (USA)": {
+	"Army of Two (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"Army of Two - The 40th Day (Europe) (En,Fr,De,Es,It)": {
@@ -590,7 +605,7 @@
 	"Assassin's Creed (Asia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Assassin's Creed (Europe) (En,Fr,De,Es,It) (FW1.94)": {
+	"Assassin's Creed (Europe, Australia) (En,Fr,De,Es,It) (FW1.94)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Assassin's Creed (Europe, Australia) (En,Fr,De,Es,It) (FW2.00)": {
@@ -610,14 +625,11 @@
 	"Assassin's Creed (Russia)": {
 		"languages": ["Ru"]
 	},
-	"Assassin's Creed (USA) (En,Fr,De,Es,It)": {
+	"Assassin's Creed (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Assassin's Creed - Birth of a New World - The American Saga (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"]
-	},
-	"Assassin's Creed - Brotherhood (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da) (v01.01)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
 	},
 	"Assassin's Creed - Brotherhood (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da) (v02.00)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
@@ -626,12 +638,15 @@
 		"languages": ["It", "Pl", "Ru"],
 		"localName": "Assassin's Creed Братство Крови"
 	},
+	"Assassin's Creed - Brotherhood (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da) (v01.01)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
+	},
 	"Assassin's Creed - Brotherhood (Japan) (En,Ja,It)": {
 		"languages": ["En", "It", "Ja"],
 		"localName": "アサシン　クリード　ブラザーフッド"
 	},
-	"Assassin's Creed - Brotherhood (Korea)": {
-		"languages": [],
+	"Assassin's Creed - Brotherhood (Korea) (It,Ko)": {
+		"languages": ["It", "Ko"],
 		"localName": "어쌔신 크리드 브라더후드"
 	},
 	"Assassin's Creed - Brotherhood (UK) (En,It) (v01.00)": {
@@ -657,6 +672,9 @@
 	"Assassin's Creed - Ezio Trilogy (USA) (En,Fr,De,Es,It,Pt)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pt"]
 	},
+	"Assassin's Creed - Heritage Collection (Asia)": {
+		"languages": []
+	},
 	"Assassin's Creed - Heritage Collection (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Sv"]
 	},
@@ -669,7 +687,7 @@
 	"Assassin's Creed - Revelations (Europe) (En,Pl,Ru) (BLES-01385)": {
 		"languages": ["En", "Pl", "Ru"]
 	},
-	"Assassin's Creed - Revelations (Europe) (En,Pl,Ru) (BLES-01466)": {
+	"Assassin's Creed - Revelations (Europe, Australia) (En,Pl,Ru) (BLES-01466)": {
 		"languages": ["En", "Pl", "Ru"]
 	},
 	"Assassin's Creed - Revelations (Japan) (En,Ja)": {
@@ -680,10 +698,10 @@
 		"languages": [],
 		"localName": "어쌔신 크리드 레벨레이션"
 	},
-	"Assassin's Creed - Revelations (USA) (En,Fr,Es,Pt) (BLUS-30905)": {
+	"Assassin's Creed - Revelations (USA, Asia) (En,Fr,Es,Pt) (BLUS-30808)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Assassin's Creed - Revelations (USA, Asia) (En,Fr,Es,Pt) (BLUS-30808)": {
+	"Assassin's Creed - Revelations (USA, Canada) (En,Fr,Es,Pt) (BLUS-30905)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Assassin's Creed - Revelations - Special Edition (Japan) (En,Ja)": {
@@ -710,18 +728,18 @@
 		"languages": ["En", "It", "Ja"],
 		"localName": "アサシン　クリード　Ｉ＋ＩＩ　ウェルカムパック"
 	},
-	"Assassin's Creed II (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
-	},
 	"Assassin's Creed II (Europe) (It,Pl,Ru)": {
 		"languages": ["It", "Pl", "Ru"]
+	},
+	"Assassin's Creed II (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
 	},
 	"Assassin's Creed II (Japan) (En,Ja,It)": {
 		"languages": ["En", "It", "Ja"],
 		"localName": "アサシン　クリード　ＩＩ"
 	},
-	"Assassin's Creed II (Korea)": {
-		"languages": [],
+	"Assassin's Creed II (Korea) (It,Ko)": {
+		"languages": ["It", "Ko"],
 		"localName": "어쌔신 크리드 II"
 	},
 	"Assassin's Creed II (UK) (En,It)": {
@@ -730,11 +748,15 @@
 	"Assassin's Creed II (USA, Asia) (En,Fr,Es,It)": {
 		"languages": ["En", "Es", "Fr", "It"]
 	},
-	"Assassin's Creed II - Game of the Year Edition (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
-	},
 	"Assassin's Creed II - Game of the Year Edition (Europe) (It,Pl,Ru)": {
 		"languages": ["It", "Pl", "Ru"]
+	},
+	"Assassin's Creed II - Game of the Year Edition (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
+	},
+	"Assassin's Creed II - Game of the Year Edition (Korea) (It,Ko)": {
+		"languages": ["It", "Ko"],
+		"localName": "어쌔신 크리드 II"
 	},
 	"Assassin's Creed II - Game of the Year Edition (UK) (En,It)": {
 		"languages": ["En", "It"]
@@ -764,18 +786,18 @@
 	"Assassin's Creed III (Europe, Asia) (v01.00)": {
 		"languages": ["En"]
 	},
-	"Assassin's Creed III (Japan) (En,Ja,Zh,Ko) (v01.01)": {
-		"languages": ["En", "Ja", "Ko", "Zh"],
-		"localName": "アサシン　クリードⅢ"
-	},
 	"Assassin's Creed III (Japan) (En,Ja,Zh,Ko) (v02.00)": {
 		"languages": ["En", "Ja", "Ko", "Zh"],
 		"localName": "アサシン　クリードⅢ"
 	},
-	"Assassin's Creed III (USA) (En,Fr,Es,Pt) (v01.00)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+	"Assassin's Creed III (Japan, Asia) (En,Ja,Zh,Ko) (v01.01)": {
+		"languages": ["En", "Ja", "Ko", "Zh"],
+		"localName": "アサシン　クリードⅢ"
 	},
 	"Assassin's Creed III (USA) (En,Fr,Es,Pt) (v02.00)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Assassin's Creed III (USA, Canada) (En,Fr,Es,Pt) (v01.00)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Assassin's Creed IV - Black Flag (Europe) (En,Ar)": {
@@ -791,7 +813,7 @@
 		"languages": ["En", "Ja", "Ko", "Zh"],
 		"localName": "アサシン　クリード４　ブラック　フラッグ"
 	},
-	"Assassin's Creed IV - Black Flag (USA) (En,Fr,Es,Pt)": {
+	"Assassin's Creed IV - Black Flag (USA, Canada) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Assassin's Creed IV - Black Flag + Assassin's Creed - Rogue (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl)": {
@@ -809,7 +831,8 @@
 		"localName": "アスラズ・ラース"
 	},
 	"Asura's Wrath (USA, Korea) (En,Ja,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
+		"localName": "아수라의 분노"
 	},
 	"Atelier Ayesha (Asia)": {
 		"languages": ["Zh"],
@@ -820,6 +843,10 @@
 	},
 	"Atelier Ayesha - The Alchemist of Dusk (USA)": {
 		"languages": ["En"]
+	},
+	"Atelier Escha & Logy - Alchemists of the Dusk Sky (Asia)": {
+		"languages": ["Zh"],
+		"localName": "愛絲卡＆羅吉的鍊金工房　～黃昏天空之鍊金術士～"
 	},
 	"Atelier Escha & Logy - Alchemists of the Dusk Sky (Europe)": {
 		"languages": ["En"]
@@ -893,7 +920,7 @@
 	"Baja - Edge of Control (USA)": {
 		"languages": ["En"]
 	},
-	"Bakugan - Battle Brawlers (Europe) (En,Fr,De,Es,It,Nl,Sv)": {
+	"Bakugan - Battle Brawlers (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Sv"]
 	},
 	"Bakugan - Battle Brawlers (USA) (En,Fr)": {
@@ -999,16 +1026,20 @@
 		"languages": ["En", "Fr"],
 		"localName": "배틀필드 배드 컴퍼니"
 	},
-	"Battlefield - Bad Company (USA) (En,Fr)": {
+	"Battlefield - Bad Company (Korea) (En,Fr) (Gold Edition)": {
+		"languages": ["En", "Fr"],
+		"localName": "배틀필드 배드 컴퍼니"
+	},
+	"Battlefield - Bad Company (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Battlefield - Bad Company (USA) (Gold Edition)": {
+	"Battlefield - Bad Company (USA, Canada) (Gold Edition)": {
 		"languages": []
 	},
-	"Battlefield - Bad Company 2 (Europe) (En,Fr,De,Es,It,Ru)": {
+	"Battlefield - Bad Company 2 (Europe) (En,Fr,De,Es,It,Ru) (Limited Edition)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
 	},
-	"Battlefield - Bad Company 2 (Europe) (En,Fr,De,Es,It,Ru) (Limited Edition)": {
+	"Battlefield - Bad Company 2 (Europe, Australia) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
 	},
 	"Battlefield - Bad Company 2 (Japan) (En,Ja)": {
@@ -1018,11 +1049,13 @@
 	"Battlefield - Bad Company 2 (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Battlefield - Bad Company 2 (USA) (En,Fr) (Limited Edition)": {
-		"languages": ["En", "Fr"]
+	"Battlefield - Bad Company 2 (USA, Korea) (En,Fr) (Limited Edition)": {
+		"languages": ["En", "Fr"],
+		"localName": "배틀필드 배드 컴퍼니 2"
 	},
 	"Battlefield 3 (Asia) (En,Zh)": {
-		"languages": ["En", "Zh"]
+		"languages": ["En", "Zh"],
+		"localName": "戰地風雲3"
 	},
 	"Battlefield 3 (Europe, Australia) (En,Fr,De,Es,It,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Ru"]
@@ -1031,7 +1064,7 @@
 		"languages": ["Ja"],
 		"localName": "バトルフィールド３"
 	},
-	"Battlefield 3 (World) (En,Fr)": {
+	"Battlefield 3 (USA, Asia) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Battlefield 4 (Asia)": {
@@ -1144,6 +1177,9 @@
 	"Best of PlayStation Network Vol. 1 (USA)": {
 		"languages": ["En"]
 	},
+	"Beyond - Two Souls (Asia, Korea) (En,Zh,Ko)": {
+		"languages": ["En", "Ko", "Zh"]
+	},
 	"Beyond - Two Souls (Brazil) (En,Es,Pt)": {
 		"languages": ["En", "Es", "Pt"]
 	},
@@ -1162,10 +1198,7 @@
 	"Beyond - Two Souls (Japan)": {
 		"languages": []
 	},
-	"Beyond - Two Souls (Korea) (En,Zh,Ko)": {
-		"languages": ["En", "Ko", "Zh"]
-	},
-	"Beyond - Two Souls (USA) (En,Fr)": {
+	"Beyond - Two Souls (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Beyond the Future - Fix the Time Arrows (Japan)": {
@@ -1274,7 +1307,7 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"],
 		"localName": "バイオハザード　リべレーションズ２"
 	},
-	"Biohazard - Revival Selection (Japan)": {
+	"Biohazard - Revival Selection (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "バイオハザード　リバイバルセレクション"
 	},
@@ -1350,7 +1383,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Bladestorm - The Hundred Years' War (USA, Korea) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Bladestorm - 백년전쟁"
 	},
 	"BlazBlue - Calamity Trigger (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Zh"]
@@ -1426,7 +1460,7 @@
 		"languages": [],
 		"localName": "ブレイジング・エンジェル２　シークレット・ミッション・オブ・ＷＷⅡ"
 	},
-	"Blazing Angels 2 - Secret Missions of WWII (USA)": {
+	"Blazing Angels 2 - Secret Missions of WWII (USA, Canada)": {
 		"languages": []
 	},
 	"Bleach - Soul Ignition (Asia) (En,Zh,Ko)": {
@@ -1457,10 +1491,10 @@
 	"Bloodbath (Europe) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
 	},
-	"Blur (Europe) (En,Fr,De,Es,It)": {
+	"Blur (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Blur (USA) (En,Fr)": {
+	"Blur (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Blur Racerz (Japan)": {
@@ -1510,10 +1544,10 @@
 		"languages": [],
 		"localName": "ボーダーランズ　プリシークエル"
 	},
-	"Borderlands - The Pre-Sequel! (USA, Korea) (En,Fr,De,Es,It)": {
+	"Borderlands - The Pre-Sequel! (USA, Asia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Borderlands 2 (Europe) (En,Fr,De,Es,It)": {
+	"Borderlands 2 (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Borderlands 2 (Japan)": {
@@ -1525,6 +1559,9 @@
 	},
 	"Borderlands 2 - Add-On Content Pack (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
+	"Borderlands 2 - Add-On Content Pack (USA)": {
+		"languages": []
 	},
 	"Borderlands 2 - Game of the Year Edition (Europe) (En,Fr,De,Es,It) (Add-On Disc)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -1609,7 +1646,8 @@
 		"localName": "バレットストーム"
 	},
 	"Bulletstorm (USA, Korea) (En,Ja,Fr,De,Es,It,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pl", "Ru"],
+		"localName": "블렛스톰"
 	},
 	"Bureau, The - XCOM Declassified (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -1633,11 +1671,11 @@
 		"languages": ["Ja"],
 		"localName": "バーンアウト　パラダイス"
 	},
-	"Burnout Paradise (USA)": {
-		"languages": ["En"]
-	},
 	"Burnout Paradise (USA) (Beta) (2007-10-31)": {
 		"languages": []
+	},
+	"Burnout Paradise (USA, Canada)": {
+		"languages": ["En"]
 	},
 	"Burnout Paradise - The Ultimate Box (Asia) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
@@ -1662,7 +1700,8 @@
 		"languages": ["En"]
 	},
 	"Buzz! Brain of the World (Europe) (En,De,Pt)": {
-		"languages": ["De", "En", "Pt"]
+		"languages": ["De", "En", "Pt"],
+		"localName": "Buzz! Quem é o Génio Português?"
 	},
 	"Buzz! Brain of the World (Europe) (En,Fr,Nl)": {
 		"languages": ["En", "Fr", "Nl"]
@@ -1680,7 +1719,7 @@
 	"Buzz! Le Plus Malin des Francais (France)": {
 		"languages": ["Fr"]
 	},
-	"Buzz! Polskie Lamiglowki (Poland) (En,Pl,Ru,Hr)": {
+	"Buzz! Polskie Łamigłowki (Poland) (En,Pl,Ru,Hr)": {
 		"languages": ["En", "Hr", "Pl", "Ru"]
 	},
 	"Buzz! Que Sabes de tu Pais (Spain)": {
@@ -1702,7 +1741,8 @@
 		"languages": ["Da", "En", "Fi", "No", "Sv"]
 	},
 	"Buzz! Quiz TV (Scandinavia) (En,Sv,No,Da,Fi) (Special Edition)": {
-		"languages": ["Da", "En", "Fi", "No", "Sv"]
+		"languages": ["Da", "En", "Fi", "No", "Sv"],
+		"localName": "Buzz! TV Visa"
 	},
 	"Buzz! Quiz TV (USA)": {
 		"languages": ["En"]
@@ -1732,7 +1772,7 @@
 	},
 	"Buzz! The Ultimate Music Quiz (Europe) (En,Es,Pt)": {
 		"languages": ["En", "Es", "Pt"],
-		"localName": "Buzz! El Concurso Musical Definitivo - Buzz! O Grande Desafio Musical"
+		"localName": "Buzz! El Concurso Musical Definitivo / Buzz! O Grande Desafio Musical"
 	},
 	"Buzz! The Ultimate Music Quiz (Europe) (En,Fr,De,It,Nl)": {
 		"languages": ["De", "En", "Fr", "It", "Nl"]
@@ -1837,11 +1877,11 @@
 		"languages": [],
 		"localName": "コール　オブ　デューティ　アドバンスド・ウォーフェア"
 	},
-	"Call of Duty - Advanced Warfare (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"Call of Duty - Advanced Warfare (United Arab Emirates) (En,Ar)": {
+	"Call of Duty - Advanced Warfare (UAE) (En,Ar)": {
 		"languages": ["Ar", "En"]
+	},
+	"Call of Duty - Advanced Warfare (USA, Canada) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Call of Duty - Black Ops (Austria, Switzerland)": {
 		"languages": ["De"]
@@ -1857,7 +1897,7 @@
 	},
 	"Call of Duty - Black Ops (Japan) (Fukikaeban)": {
 		"languages": ["Ja"],
-		"localName": "コール　オブ　デューティ　ブラックオプス　吹き替え版"
+		"localName": "コール　オブ　デューティ　ブラックオプス"
 	},
 	"Call of Duty - Black Ops (Japan) (Jimakuban)": {
 		"languages": ["Ja"],
@@ -1869,20 +1909,20 @@
 	"Call of Duty - Black Ops (Russia)": {
 		"languages": ["Ru"]
 	},
-	"Call of Duty - Black Ops (USA) (En,Fr)": {
+	"Call of Duty - Black Ops (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Call of Duty - Black Ops II (Brazil) (En,Pt)": {
 		"languages": ["En", "Pt"]
-	},
-	"Call of Duty - Black Ops II (Europe) (En,Fr)": {
-		"languages": ["En", "Fr"]
 	},
 	"Call of Duty - Black Ops II (Europe) (Es,It)": {
 		"languages": ["Es", "It"]
 	},
 	"Call of Duty - Black Ops II (Europe) (Pl,Ru)": {
 		"languages": ["Pl", "Ru"]
+	},
+	"Call of Duty - Black Ops II (Europe, Australia) (En,Fr)": {
+		"languages": ["En", "Fr"]
 	},
 	"Call of Duty - Black Ops II (Germany)": {
 		"languages": ["De"]
@@ -1911,11 +1951,11 @@
 		"languages": [],
 		"localName": "コール オブ デューティ ブラックオプスⅢ"
 	},
+	"Call of Duty - Black Ops III (UAE)": {
+		"languages": ["En"]
+	},
 	"Call of Duty - Black Ops III (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"Call of Duty - Black Ops III (United Arab Emirates)": {
-		"languages": ["En"]
 	},
 	"Call of Duty - Ghosts (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -1937,7 +1977,7 @@
 	"Call of Duty - Modern Warfare 2 (Canada)": {
 		"languages": ["Fr"]
 	},
-	"Call of Duty - Modern Warfare 2 (Europe)": {
+	"Call of Duty - Modern Warfare 2 (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Call of Duty - Modern Warfare 2 (France)": {
@@ -1963,7 +2003,8 @@
 		"languages": ["Es"]
 	},
 	"Call of Duty - Modern Warfare 2 (USA, Korea)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "콜 오브 듀티 모던 워페어 2"
 	},
 	"Call of Duty - Modern Warfare 3 (Canada)": {
 		"languages": ["Fr"]
@@ -2038,7 +2079,7 @@
 	"Call of Duty 3 (USA)": {
 		"languages": ["En"]
 	},
-	"Call of Duty 4 - Modern Warfare (Europe)": {
+	"Call of Duty 4 - Modern Warfare (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Call of Duty 4 - Modern Warfare (France)": {
@@ -2071,6 +2112,9 @@
 		"languages": [],
 		"localName": "コール・オブ・ファレス　血の絆"
 	},
+	"Call of Juarez - Bound in Blood (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
 	"Call of Juarez - The Cartel (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
 	},
@@ -2080,9 +2124,6 @@
 	},
 	"Call of Juarez - The Cartel (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
-	},
-	"Captain America - Super Soldier (Asia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Captain America - Super Soldier (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -2284,10 +2325,12 @@
 		"localName": "Colin McRae - DiRT"
 	},
 	"Colin McRae - Dirt 2 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Colin McRae - DiRT 2"
 	},
 	"Colin McRae - Dirt 2 (Japan)": {
-		"languages": []
+		"languages": [],
+		"localName": "Ｃｏｌｉｎ　ＭｃＲａｅ　－　ＤｉＲＴ　２"
 	},
 	"College Hoops 2K7 (USA)": {
 		"languages": ["En"]
@@ -2299,14 +2342,14 @@
 		"languages": ["En", "Ja"],
 		"localName": "コンバットウイングス"
 	},
-	"Command & Conquer - Red Alert 3 - Ultimate Edition (Europe) (En,Ru)": {
-		"languages": ["En", "Ru"]
-	},
 	"Command & Conquer - Red Alert 3 - Ultimate Edition (Europe) (Es,It)": {
 		"languages": ["Es", "It"]
 	},
 	"Command & Conquer - Red Alert 3 - Ultimate Edition (Europe) (Fr,De)": {
 		"languages": ["De", "Fr"]
+	},
+	"Command & Conquer - Red Alert 3 - Ultimate Edition (Europe, Australia) (En,Ru)": {
+		"languages": ["En", "Ru"]
 	},
 	"Command & Conquer - Red Alert 3 - Ultimate Edition (USA, Asia) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -2366,6 +2409,14 @@
 	"Cross Edge (Europe)": {
 		"languages": ["En"]
 	},
+	"Cross Edge (Japan, Asia)": {
+		"languages": ["Ja"],
+		"localName": "クロス・エッジ"
+	},
+	"Cross Edge (Korea)": {
+		"languages": ["Ko"],
+		"localName": "크로스 엣지"
+	},
 	"Cross Edge (USA)": {
 		"languages": ["En"]
 	},
@@ -2402,6 +2453,10 @@
 	"Cursed Crusade, The (Japan)": {
 		"languages": [],
 		"localName": "カースド　クルセイド"
+	},
+	"Cursed Crusade, The (Korea) (En,Ko)": {
+		"languages": ["En", "Ko"],
+		"localName": "커즈드 크루세이드"
 	},
 	"Cursed Crusade, The (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
@@ -2523,8 +2578,9 @@
 	"DanceStar Party Hits (Spain) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
-	"Dante's Inferno (Asia) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+	"Dante's Inferno (Asia, Korea) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"],
+		"localName": "단테스 인페르노"
 	},
 	"Dante's Inferno (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -2576,7 +2632,7 @@
 	"Dark Souls (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Dark Souls - Prepare to Die Edition (Europe) (En,Fr,De,Es,It)": {
+	"Dark Souls - Prepare to Die Edition (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Dark Souls II (Asia) (En,Zh,Ko)": {
@@ -2607,7 +2663,7 @@
 		"languages": ["Ja"],
 		"localName": "ダークソウル"
 	},
-	"Dark Void (Europe, Asia) (En,Fr,De,Es,It)": {
+	"Dark Void (Europe, Korea) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Dark Void (USA) (En,Fr,De,Es,It)": {
@@ -2676,17 +2732,19 @@
 	"Days of Thunder - NASCAR Edition (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"De Blob 2 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+	"De Blob 2 (Europe, Australia) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "de Blob 2"
 	},
 	"De Blob 2 (USA) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "de Blob 2"
 	},
 	"Dead Island (Europe) (En,Fr,De,Es,It,Pl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl"]
 	},
-	"Dead Island (Japan)": {
-		"languages": [],
+	"Dead Island (Japan) (En,Ja)": {
+		"languages": ["En", "Ja"],
 		"localName": "デッドアイランド"
 	},
 	"Dead Island (USA, Asia) (En,Fr,De,Es,It,Pl)": {
@@ -2703,9 +2761,10 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl"]
 	},
 	"Dead Island - Game of the Year Edition (USA, Korea) (En,Fr,De,Es,It,Pl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Pl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Pl"],
+		"localName": "데드 아일랜드"
 	},
-	"Dead Island - Riptide (Europe, Asia) (En,Fr,De,Es,It,Pl)": {
+	"Dead Island - Riptide (Europe, Korea) (En,Fr,De,Es,It,Pl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl"],
 		"localName": "데드 아일랜드 립타이드"
 	},
@@ -2760,7 +2819,8 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Dead Space (USA, Asia) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "데드 스페이스"
 	},
 	"Dead Space 2 (Europe) (En,Es,It,Ru)": {
 		"languages": ["En", "Es", "It", "Ru"]
@@ -2781,7 +2841,8 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Dead Space 2 (USA, Korea) (En,Fr,Es) (Limited Edition)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "데드 스페이스 2 - 리미티드 에디션"
 	},
 	"Dead Space 3 (Europe) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
@@ -2790,7 +2851,8 @@
 		"languages": []
 	},
 	"Dead Space 3 (USA, Asia) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "데드 스페이스 3"
 	},
 	"Dead or Alive 5 (Europe) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
@@ -2969,13 +3031,11 @@
 		"localName": "デビル　メイ　クライ　４"
 	},
 	"Devil May Cry 4 (USA, Asia) (En,Ja,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
+		"localName": "데빌메이크라이 4"
 	},
 	"Diablo III (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
-	},
-	"Diablo III (Europe) (Pl,Ru)": {
-		"languages": ["Pl", "Ru"]
 	},
 	"Diablo III (Japan) (En,Ja)": {
 		"languages": ["En", "Ja"],
@@ -2983,6 +3043,9 @@
 	},
 	"Diablo III (Latin America) (Es,Pt)": {
 		"languages": ["Es", "Pt"]
+	},
+	"Diablo III (Poland, Russia) (Pl,Ru)": {
+		"languages": ["Pl", "Ru"]
 	},
 	"Diablo III (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
@@ -3009,11 +3072,13 @@
 	"Digimon All-Star Rumble (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Dirt (USA) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+	"Dirt (USA, Canada) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "DiRT"
 	},
 	"Dirt 2 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "DiRT 2"
 	},
 	"Dirt 3 (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
@@ -3023,19 +3088,23 @@
 		"languages": [],
 		"localName": "ＤｉＲＴ　３"
 	},
-	"Dirt 3 (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+	"Dirt 3 (USA, Canada) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"],
+		"localName": "DiRT 3"
 	},
 	"Dirt 3 - Complete Edition (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "DiRT 3 - Complete Edition"
 	},
 	"Dirt 3 - Complete Edition (Japan)": {
-		"languages": []
+		"languages": [],
+		"localName": "ＤｉＲＴ　３　－　Ｃｏｍｐｌｅｔｅ　Ｅｄｉｔｉｏｎ"
 	},
-	"Dirt 3 - Complete Edition (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+	"Dirt 3 - Complete Edition (USA, Canada) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"],
+		"localName": "DiRT 3 - Complete Edition"
 	},
-	"Dirt Showdown (Europe) (En,Fr,De,Es,It)": {
+	"Dirt Showdown (Europe, Asia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
 		"localName": "DiRT Showdown"
 	},
@@ -3043,8 +3112,9 @@
 		"languages": [],
 		"localName": "ＤｉＲＴ　Ｓｈｏｗｄｏｗｎ"
 	},
-	"Dirt Showdown (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+	"Dirt Showdown (USA, Canada) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"],
+		"localName": "DiRT Showdown"
 	},
 	"Disgaea 3 - Absence of Justice (Europe) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -3076,7 +3146,7 @@
 	"Disgaea D2 - A Brighter Darkness (USA)": {
 		"languages": ["En"]
 	},
-	"Disgaea Triple Play Collection, The (Europe) (En,Fr)": {
+	"Disgaea Triple Play Collection, The (Europe, Australia) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Disgaea Triple Play Collection, The (USA)": {
@@ -3165,7 +3235,10 @@
 	"Disney Infinity (Scandinavia) (En,Sv,No,Da,Fi)": {
 		"languages": ["Da", "En", "Fi", "No", "Sv"]
 	},
-	"Disney Infinity (USA) (En,Fr,Es,Pt)": {
+	"Disney Infinity (USA) (En,Fr,Es,Pt) (v01.01)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Disney Infinity (USA) (En,Fr,Es,Pt) (v02.00)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Disney Infinity 2.0 - Play Without Limits (Europe) (En,Fr,De,Es,It,Nl)": {
@@ -3260,14 +3333,16 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Disney Tron - Evolution (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Disney TRON - Evolution"
 	},
 	"Disney Tron - Evolution (Europe) (Pl,Ru)": {
 		"languages": ["Pl", "Ru"],
 		"localName": "Disney ТРОН - Эволюция"
 	},
 	"Disney Tron - Evolution (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "Disney TRON - Evolution"
 	},
 	"Disney Universe (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
@@ -3305,7 +3380,7 @@
 	"Disney-Pixar Cars - Race-O-Rama (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Disney-Pixar Cars - Race-O-Rama (USA) (En,Fr)": {
+	"Disney-Pixar Cars - Race-O-Rama (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Disney-Pixar Cars 2 (Europe) (En,Fr,De,Es,It,Nl)": {
@@ -3316,12 +3391,12 @@
 	},
 	"Disney-Pixar Cars 2 (Europe) (Pl,Ru)": {
 		"languages": ["Pl", "Ru"],
-		"localName": "Disney-Pixar Тачки 2"
+		"localName": "Disney/Pixar Тачки 2"
 	},
 	"Disney-Pixar Cars 2 (Germany)": {
 		"languages": ["De"]
 	},
-	"Disney-Pixar Cars 2 (USA) (En,Fr,Es)": {
+	"Disney-Pixar Cars 2 (USA, Asia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Disney-Pixar Cars 3 - Driven to Win (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)": {
@@ -3332,7 +3407,7 @@
 	},
 	"Disney-Pixar Istoriya igrushek - Bol'shoj pobeg (Russia)": {
 		"languages": ["Ru"],
-		"localName": "Disney-Pixar История игрушек - Большой побег"
+		"localName": "Disney/Pixar История игрушек - Большой побег"
 	},
 	"Disney-Pixar Oben (Germany)": {
 		"languages": ["De"]
@@ -3359,14 +3434,14 @@
 	"Disney-Pixar Toy Story 3 (Scandinavia) (Sv,No,Da,Fi)": {
 		"languages": ["Da", "Fi", "No", "Sv"]
 	},
+	"Disney-Pixar Toy Story 3 (UAE) (En,Ar)": {
+		"languages": ["Ar", "En"]
+	},
 	"Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Disney-Pixar Toy Story 3 (USA) (En,Fr,Es) (Toy Box Special Edition)": {
 		"languages": ["En", "Es", "Fr"]
-	},
-	"Disney-Pixar Toy Story 3 (United Arab Emirates) (En,Ar)": {
-		"languages": ["Ar", "En"]
 	},
 	"Disney-Pixar Toy Story Mania! (Europe) (En,Fr,Es,It,Nl,Sv,No,Da,Ru)": {
 		"languages": ["Da", "En", "Es", "Fr", "It", "Nl", "No", "Ru", "Sv"]
@@ -3385,7 +3460,7 @@
 	},
 	"Disney-Pixar Up (Poland)": {
 		"languages": ["Pl"],
-		"localName": "Disney-Pixar Odlot"
+		"localName": "Disney/Pixar Odlot"
 	},
 	"Disney-Pixar Up (Spain)": {
 		"languages": ["Es"]
@@ -3411,7 +3486,7 @@
 	},
 	"Disney-Pixar WALL-E (Russia)": {
 		"languages": ["Ru"],
-		"localName": "Disney-Pixar ВАЛЛ-И"
+		"localName": "Disney/Pixar ВАЛЛ-И"
 	},
 	"Disney-Pixar WALL-E (Scandinavia) (Sv,No,Da,Fi)": {
 		"languages": ["Da", "Fi", "No", "Sv"]
@@ -3435,7 +3510,8 @@
 		"languages": ["En", "Ja"]
 	},
 	"DmC - Devil May Cry (USA, Korea) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Pt", "Ru"],
+		"localName": "DmC 데빌메이크라이"
 	},
 	"Doctor Who - The Eternity Clock (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -3471,8 +3547,8 @@
 		"languages": ["Zh"],
 		"localName": "誓血龍騎士３"
 	},
-	"Drag-on Dragoon 3 (Japan)": {
-		"languages": [],
+	"Drag-on Dragoon 3 (Japan, Asia)": {
+		"languages": ["Ja"],
 		"localName": "ドラッグ　オン　ドラグーン３"
 	},
 	"Dragon Age - Inquisition (Brazil) (En,Pt)": {
@@ -3519,7 +3595,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Dragon Age - Poczatek (Poland)": {
-		"languages": ["Pl"]
+		"languages": ["Pl"],
+		"localName": "Dragon Age - Origins"
 	},
 	"Dragon Age II (Europe) (En,Fr,De,Es,It,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Ru"]
@@ -3557,7 +3634,7 @@
 	"Dragon Ball - Raging Blast 2 (USA) (En,Fr,Es) (v02.00)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Dragon Ball - Ultimate Blast (Japan)": {
+	"Dragon Ball - Ultimate Blast (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "ドラゴンボール　アルティメットブラスト"
 	},
@@ -3628,10 +3705,10 @@
 		"languages": ["En"]
 	},
 	"Dragon's Crown (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "ドラゴンズクラウン"
 	},
-	"Dragon's Crown (USA)": {
+	"Dragon's Crown (USA, Asia)": {
 		"languages": ["En"]
 	},
 	"Dragon's Dogma (Europe) (En,Fr,De,Es,It)": {
@@ -3652,7 +3729,8 @@
 		"localName": "ドラゴンズ・ドグマ：ダーク・アリズン"
 	},
 	"Dragon's Dogma - Dark Arisen (USA, Korea) (En,Ja,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
+		"localName": "드래곤즈 도그마 - 다크 어리즌"
 	},
 	"Drakengard 3 (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -3824,7 +3902,7 @@
 		"languages": ["Ja"],
 		"localName": "デュナミス１５"
 	},
-	"Dungeon Siege III (Europe, Asia) (En,Fr,De,Es,It)": {
+	"Dungeon Siege III (Europe, Korea) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
 		"localName": "던전시즈 3"
 	},
@@ -3933,7 +4011,7 @@
 	},
 	"Earth Defense Force - Insect Armageddon (Japan)": {
 		"languages": ["Ja"],
-		"localName": "アースディフェンスフォース－インセクトアルマゲドン"
+		"localName": "アースディフェンスフォース：インセクトアルマゲドン"
 	},
 	"Earth Defense Force - Insect Armageddon (USA)": {
 		"languages": ["En"]
@@ -3968,7 +4046,7 @@
 	},
 	"Eiyuu Densetsu - Sen no Kiseki II (Asia)": {
 		"languages": ["Zh"],
-		"localName": "英雄傳說　閃之軌跡　Ⅱ"
+		"localName": "英雄傳說　閃之軌跡Ⅱ"
 	},
 	"Eiyuu Densetsu - Sen no Kiseki II (Japan)": {
 		"languages": ["Ja"],
@@ -3983,7 +4061,7 @@
 		"localName": "英雄伝説　空の軌跡ＳＣ：改　ＨＤ　ＥＤＩＴＩＯＮ"
 	},
 	"Eiyuu Densetsu - Sora no Kiseki the 3rd - Kai - HD Edition (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "英雄伝説　空の軌跡　ｔｈｅ　３ｒｄ：改　ＨＤ　Ｅｄｉｔｉｏｎ"
 	},
 	"Eiyuu Senki (Japan)": {
@@ -4152,7 +4230,7 @@
 	"Eternal Sonata (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Eureka Seven AO - Jungfrau no Hanabana-tachi - Game & OVA Hybrid Disc (Japan)": {
+	"Eureka Seven AO - Jungfrau no Hanabanatachi - Game & OVA Hybrid Disc (Japan)": {
 		"languages": [],
 		"localName": "エウレカセブンＡＯ　－ユングフラウの花々たち－　ＧＡＭＥ＆ＯＶＡ　Ｈｙｂｒｉｄ　Ｄｉｓｃ"
 	},
@@ -4223,6 +4301,9 @@
 	"EyePet & Friends (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
+	"EyePet (Europe) (Beta) (2009-05-30)": {
+		"languages": []
+	},
 	"EyePet (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru) (v01.00)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
@@ -4235,6 +4316,9 @@
 	},
 	"EyePet (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"EyePet - Move Edition (Asia)": {
+		"languages": []
 	},
 	"EyePet - Move Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
@@ -4277,11 +4361,13 @@
 	"F.E.A.R. 3 (USA, Asia) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru"]
 	},
-	"F1 2010 (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
-	},
 	"F1 2010 (Europe) (Pl,Ru)": {
-		"languages": ["Pl", "Ru"]
+		"languages": ["Pl", "Ru"],
+		"localName": "Formula 1 2010"
+	},
+	"F1 2010 (Europe, Australia) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Formula 1 2010"
 	},
 	"F1 2010 (Japan)": {
 		"languages": []
@@ -4290,25 +4376,32 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"F1 2011 (Europe, Asia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Formula 1 2011"
 	},
 	"F1 2011 (Japan)": {
-		"languages": []
+		"languages": [],
+		"localName": "Ｆｏｒｍｕｌａ　１　２０１１"
 	},
 	"F1 2011 (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+		"languages": ["En", "Es", "Fr", "Pt"],
+		"localName": "Formula 1 2011"
 	},
 	"F1 2012 (Europe) (Pl,Ru)": {
-		"languages": ["Pl", "Ru"]
+		"languages": ["Pl", "Ru"],
+		"localName": "Formula 1 2012"
 	},
 	"F1 2012 (Europe, Asia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Formula 1 2012"
 	},
 	"F1 2012 (Japan)": {
-		"languages": []
+		"languages": [],
+		"localName": "Ｆｏｒｍｕｌａ　１　２０１２"
 	},
 	"F1 2012 (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+		"languages": ["En", "Es", "Fr", "Pt"],
+		"localName": "Formula 1 2012"
 	},
 	"F1 2013 (Brazil) (En,Pt)": {
 		"languages": ["En", "Pt"]
@@ -4371,20 +4464,21 @@
 		"languages": [],
 		"localName": "ＦＩＦＡ　０８　ワールドクラス　サッカー"
 	},
-	"FIFA 09 (Europe) (En,Nl,Sv,No,Da)": {
-		"languages": ["Da", "En", "Nl", "No", "Sv"]
-	},
 	"FIFA 09 (Europe) (Fr,De,Es,It,Pt,Pl,Ru,Cs,Hu)": {
 		"languages": ["Cs", "De", "Es", "Fr", "Hu", "It", "Pl", "Pt", "Ru"]
 	},
 	"FIFA 09 (Europe) (Fr,De,Es,It,Pt,Pl,Ru,Cs,Hu) (Demo)": {
 		"languages": ["Cs", "De", "Es", "Fr", "Hu", "It", "Pl", "Pt", "Ru"]
 	},
+	"FIFA 09 (Europe, Australia) (En,Nl,Sv,No,Da)": {
+		"languages": ["Da", "En", "Nl", "No", "Sv"]
+	},
 	"FIFA 09 (Korea) (En,Ko)": {
 		"languages": ["En", "Ko"]
 	},
 	"FIFA 09 (USA, Asia) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "FIFA Soccer 09"
 	},
 	"FIFA 09 - World Class Soccer (Japan)": {
 		"languages": [],
@@ -4410,7 +4504,8 @@
 		"languages": ["Cs", "Da", "De", "En", "Es", "Fr", "Hu", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"FIFA 11 - World Class Soccer (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ＦＩＦＡ　１１　ワールドクラス　サッカー"
 	},
 	"FIFA 12 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru,Cs,Hu) (Demo)": {
 		"languages": ["Cs", "Da", "De", "En", "Es", "Fr", "Hu", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
@@ -4418,8 +4513,12 @@
 	"FIFA 12 (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru,Cs,Hu)": {
 		"languages": ["Cs", "Da", "De", "En", "Es", "Fr", "Hu", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
+	"FIFA 12 (UAE)": {
+		"languages": []
+	},
 	"FIFA 12 - World Class Soccer (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ＦＩＦＡ　１２　ワールドクラス　サッカー"
 	},
 	"FIFA 13 (Brazil) (En,Pt)": {
 		"languages": ["En", "Pt"]
@@ -4434,7 +4533,7 @@
 		"languages": ["Cs", "Da", "De", "En", "Es", "Fr", "Hu", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"FIFA 13 - World Class Soccer (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "ＦＩＦＡ　１３　ワールドクラス　サッカー"
 	},
 	"FIFA 14 (Brazil) (En,Pt)": {
@@ -4502,7 +4601,8 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"FIFA 19 - Legacy Edition (Brazil) (En,Pt)": {
-		"languages": ["En", "Pt"]
+		"languages": ["En", "Pt"],
+		"localName": "FIFA 19 - Edição Legacy"
 	},
 	"FIFA 19 - Legacy Edition (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
@@ -4599,6 +4699,9 @@
 	"Falling Skies - The Game (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
+	"Fallout - New Vegas (Asia)": {
+		"languages": []
+	},
 	"Fallout - New Vegas (Austria, Switzerland)": {
 		"languages": ["De"]
 	},
@@ -4692,7 +4795,7 @@
 	"Fallout 3 - Game of the Year Edition (Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Fallout 3 - Game of the Year Edition (Europe)": {
+	"Fallout 3 - Game of the Year Edition (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Fallout 3 - Game of the Year Edition (France)": {
@@ -4717,7 +4820,7 @@
 		"languages": ["Ja"],
 		"localName": "Ｆａｌｌｏｕｔ　３　追加コンテンツパック"
 	},
-	"Family Game Night 4 - The Game Show (Europe)": {
+	"Family Game Night 4 - The Game Show (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Family Game Night 4 - The Game Show (USA)": {
@@ -4726,7 +4829,7 @@
 	"Family Guy - Back to the Multiverse (Europe) (En,De,Es,It)": {
 		"languages": ["De", "En", "Es", "It"]
 	},
-	"Family Guy - Back to the Multiverse (USA)": {
+	"Family Guy - Back to the Multiverse (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"Fantastic Four - Rise of the Silver Surfer (Europe) (En,Fr,De,Es,It)": {
@@ -4773,7 +4876,7 @@
 	"Far Cry 4 (Europe) (En,Ru)": {
 		"languages": ["En", "Ru"]
 	},
-	"Far Cry 4 (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Cs)": {
+	"Far Cry 4 (Europe, Korea) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Cs)": {
 		"languages": ["Cs", "Da", "De", "En", "Es", "Fi", "Fr", "It", "Ko", "Nl", "No", "Pl", "Pt", "Sv"],
 		"localName": "파 크라이 4"
 	},
@@ -4784,11 +4887,11 @@
 	"Far Cry 4 (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Far Cry Compilation (USA) (En,Fr,De,Es,It,Pt) (v02.00)": {
+	"Far Cry Compilation (USA) (En,Fr,De,Es,It,Pt) (v01.00)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pt"]
 	},
-	"Far Cry Compilation (USA) (v01.00)": {
-		"languages": []
+	"Far Cry Compilation (USA) (En,Fr,De,Es,It,Pt) (v02.00)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Pt"]
 	},
 	"Farming Simulator (Europe) (En,Fr,De,Es,It,Nl,Pl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl"]
@@ -4878,27 +4981,27 @@
 	"Fight, The - Lights Out (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Fighting Edition (Europe) (En,Ja,Fr,De,Es,It,Ko,Ru)": {
+	"Fighting Edition (Europe, Australia) (En,Ja,Fr,De,Es,It,Ko,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Ru"]
 	},
-	"Final Fantasy X + X-2 - HD Remaster (Asia) (Zh,Ko)": {
+	"Final Fantasy X X-2 - HD Remaster (Asia) (Zh,Ko)": {
 		"languages": ["Ko", "Zh"]
 	},
-	"Final Fantasy X + X-2 - HD Remaster (Europe) (En,Fr,De,Es,It)": {
+	"Final Fantasy X X-2 - HD Remaster (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Final Fantasy X + X-2 - HD Remaster (Japan)": {
+	"Final Fantasy X X-2 - HD Remaster (Japan)": {
 		"languages": ["Ja"],
-		"localName": "ファイナルファンタジーＸ－Ｘ－２　ＨＤ　Ｒｅｍａｓｔｅｒ"
+		"localName": "ファイナルファンタジーⅩ／Ⅹ－２　ＨＤ　Ｒｅｍａｓｔｅｒ"
 	},
-	"Final Fantasy X + X-2 - HD Remaster (USA, Canada) (En,Fr,De,Es,It)": {
+	"Final Fantasy X X-2 - HD Remaster (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Final Fantasy XIII (Asia) (En,Zh,Ko)": {
 		"languages": ["En", "Ko", "Zh"],
 		"localName": "最终幻想 ⅩⅢ"
 	},
-	"Final Fantasy XIII (Europe) (En,Fr,De,Es,It)": {
+	"Final Fantasy XIII (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Final Fantasy XIII (Japan) (Trial Version)": {
@@ -4915,7 +5018,7 @@
 	"Final Fantasy XIII-2 (Asia) (En,Zh,Ko)": {
 		"languages": ["En", "Ko", "Zh"]
 	},
-	"Final Fantasy XIII-2 (Europe) (En,Fr,De,Es,It)": {
+	"Final Fantasy XIII-2 (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Final Fantasy XIII-2 (Japan)": {
@@ -4940,7 +5043,7 @@
 		"languages": [],
 		"localName": "ファイナルファンタジーⅩⅣ　オンライン：新生エオルゼア"
 	},
-	"Final Fantasy XIV Online - A Realm Reborn (USA)": {
+	"Final Fantasy XIV Online - A Realm Reborn (USA, Canada)": {
 		"languages": []
 	},
 	"Final Fantasy XIV Online - Heavensward (Japan)": {
@@ -4990,7 +5093,7 @@
 	"Formula One - Championship Edition (Asia)": {
 		"languages": ["En"]
 	},
-	"Formula One - Championship Edition (Europe) (En,Fr,De,Es,It,Pt,Fi)": {
+	"Formula One - Championship Edition (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)": {
 		"languages": ["De", "En", "Es", "Fi", "Fr", "It", "Pt"]
 	},
 	"Formula One - Championship Edition (Japan)": {
@@ -5063,6 +5166,9 @@
 	"Fuse (USA) (En,Fr,De,Es)": {
 		"languages": ["De", "En", "Es", "Fr"]
 	},
+	"G.I. Joe - The Rise of Cobra (Asia)": {
+		"languages": []
+	},
 	"G.I. Joe - The Rise of Cobra (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
@@ -5122,7 +5228,7 @@
 		"languages": ["Ja"],
 		"localName": "劇場版マクロスＦ　３０ｔｈ　ｄシュディスタｂ　ＢＯＸ　プロジェクトＦ　アルティメット☆ハイブリッドディスク"
 	},
-	"Gekijouban Macross F - Itsuwari no Uta-hime - Hybrid Pack (Japan)": {
+	"Gekijouban Macross F - Itsuwari no Utahime - Hybrid Pack (Japan)": {
 		"languages": ["Ja"],
 		"localName": "劇場版マクロスＦ　～イツワリノウタヒメ～　ハイブリッドパック"
 	},
@@ -5184,7 +5290,7 @@
 		"languages": ["Ja"],
 		"localName": "グラディエーターバーサス"
 	},
-	"God of War - Ascension (Asia) (En,Zh,Ko)": {
+	"God of War - Ascension (Asia, Korea) (En,Zh,Ko)": {
 		"languages": ["En", "Ko", "Zh"],
 		"localName": "갓 오브 워 - 어센션"
 	},
@@ -5201,7 +5307,7 @@
 	"God of War - Ascension (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"God of War - Origins Collection (Asia) (En,Zh,Ko)": {
+	"God of War - Origins Collection (Asia, Korea) (En,Zh,Ko)": {
 		"languages": ["En", "Ko", "Zh"]
 	},
 	"God of War - Origins Collection (USA) (En,Fr,Es)": {
@@ -5221,10 +5327,10 @@
 	"God of War Collection (UK)": {
 		"languages": ["En"]
 	},
-	"God of War Collection (USA) (v02.00)": {
+	"God of War Collection (USA, Asia) (v01.00)": {
 		"languages": ["En"]
 	},
-	"God of War Collection (USA, Asia) (v01.00)": {
+	"God of War Collection (USA, Canada) (v02.00)": {
 		"languages": ["En"]
 	},
 	"God of War Collection - Volume II (Europe) (En,Fr,De,Es,It,Pl,Ru)": {
@@ -5249,10 +5355,10 @@
 	"God of War III (UK)": {
 		"languages": ["En"]
 	},
-	"God of War III (USA) (v02.00)": {
+	"God of War III (USA, Canada) (v01.03)": {
 		"languages": ["En"]
 	},
-	"God of War III (USA, Canada) (v01.03)": {
+	"God of War III (USA, Canada) (v02.00)": {
 		"languages": ["En"]
 	},
 	"Godfather II, The (Europe) (En,Es,Nl,Pl,Ru,Cs)": {
@@ -5260,13 +5366,13 @@
 	},
 	"Godfather II, The (Europe) (Fr,De,It)": {
 		"languages": ["De", "Fr", "It"],
-		"localName": "Der Pate II-Il Padrino II-Le Parrain II"
+		"localName": "Der Pate II/Il Padrino II/Le Parrain II"
 	},
 	"Godfather II, The (Japan)": {
 		"languages": [],
 		"localName": "ゴッドファーザーⅡ"
 	},
-	"Godfather II, The (USA) (En,Fr,Es)": {
+	"Godfather II, The (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Godfather, The - The Don's Edition (Europe)": {
@@ -5307,9 +5413,6 @@
 	"GoldenEye 007 - Reloaded (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Gran Turismo 5 (Asia) (En,Zh)": {
-		"languages": ["En", "Zh"]
-	},
 	"Gran Turismo 5 (Asia) (En,Zh,Ko)": {
 		"languages": ["En", "Ko", "Zh"]
 	},
@@ -5322,7 +5425,7 @@
 	"Gran Turismo 5 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Tr) (v03.00)": {
 		"languages": ["De", "El", "En", "Es", "Fr", "It", "Ja", "Nl", "Pl", "Pt", "Ru", "Tr"]
 	},
-	"Gran Turismo 5 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Tr) (v04.00)": {
+	"Gran Turismo 5 (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Tr) (v04.00)": {
 		"languages": ["De", "El", "En", "Es", "Fr", "It", "Ja", "Nl", "Pl", "Pt", "Ru", "Tr"]
 	},
 	"Gran Turismo 5 (Japan) (En,Ja) (v01.04)": {
@@ -5342,10 +5445,10 @@
 	"Gran Turismo 5 - Prologue (Asia)": {
 		"languages": ["Zh"]
 	},
-	"Gran Turismo 5 - Prologue (Europe) (En,Fr,De,Es,It,Nl,Pt) (v01.00)": {
+	"Gran Turismo 5 - Prologue (Europe) (En,Fr,De,Es,It,Nl,Pt) (v03.00)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt"]
 	},
-	"Gran Turismo 5 - Prologue (Europe) (En,Fr,De,Es,It,Nl,Pt) (v03.00)": {
+	"Gran Turismo 5 - Prologue (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt) (v01.00)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt"]
 	},
 	"Gran Turismo 5 - Prologue (Japan)": {
@@ -5358,7 +5461,7 @@
 	"Gran Turismo 5 - Prologue (USA) (En,Fr) (v01.00)": {
 		"languages": ["En", "Fr"]
 	},
-	"Gran Turismo 5 - Prologue (USA) (En,Fr) (v03.00)": {
+	"Gran Turismo 5 - Prologue (USA, Canada) (En,Fr) (v03.00)": {
 		"languages": ["En", "Fr"]
 	},
 	"Gran Turismo 5 - Prologue - Special Event Version - GT by Citroen (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt) (Demo)": {
@@ -5371,7 +5474,7 @@
 		"languages": ["En", "Zh"]
 	},
 	"Gran Turismo 5 - Spec II (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "グランツーリスモ５　Ｓｐｅｃ　Ⅱ"
 	},
 	"Gran Turismo 5 - XL Edition (USA) (En,Ja,Fr,Es,Pt)": {
@@ -5379,6 +5482,9 @@
 	},
 	"Gran Turismo 6 (Asia) (En,Zh,Ko)": {
 		"languages": ["En", "Ko", "Zh"]
+	},
+	"Gran Turismo 6 (Europe)": {
+		"languages": ["En"]
 	},
 	"Gran Turismo 6 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Cs,Hu,Tr)": {
 		"languages": ["Cs", "De", "El", "En", "Es", "Fr", "Hu", "It", "Ja", "Nl", "Pl", "Pt", "Ru", "Tr"]
@@ -5390,10 +5496,7 @@
 	"Gran Turismo 6 (Latin America) (En,Es,Pt)": {
 		"languages": ["En", "Es", "Pt"]
 	},
-	"Gran Turismo 6 (UK)": {
-		"languages": ["En"]
-	},
-	"Gran Turismo 6 (USA) (En,Ja,Fr)": {
+	"Gran Turismo 6 (USA, Canada) (En,Ja,Fr)": {
 		"languages": ["En", "Fr", "Ja"]
 	},
 	"Gran Turismo HD - Install Disc (Japan)": {
@@ -5420,7 +5523,7 @@
 		"languages": ["Ja"],
 		"localName": "グランド・セフト・オート：　エピソード・フロム・リバティーシティ"
 	},
-	"Grand Theft Auto - Episodes from Liberty City (USA) (En,Fr,De,Es,It)": {
+	"Grand Theft Auto - Episodes from Liberty City (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Grand Theft Auto - San Andreas (Europe) (En,Fr,De,Es,It,Ru)": {
@@ -5430,14 +5533,14 @@
 		"languages": [],
 		"localName": "グランド・セフト・オート　サンアンドレアス"
 	},
-	"Grand Theft Auto - San Andreas (USA) (En,Fr,De,Es,It,Ru)": {
+	"Grand Theft Auto - San Andreas (USA, Canada) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
 	},
 	"Grand Theft Auto IV & Episodes from Liberty City (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Grand Theft Auto IV & Episodes from Liberty City (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "グランド・セフト・オートⅣ　コンプリート・エディション"
 	},
 	"Grand Theft Auto IV & Episodes from Liberty City (USA, Asia) (En,Fr,De,Es,It)": {
@@ -5456,7 +5559,7 @@
 	"Grand Theft Auto IV (Korea) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Grand Theft Auto IV (USA) (En,Fr,De,Es,It)": {
+	"Grand Theft Auto IV (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Grand Theft Auto V (Europe, Australia) (En,Fr,De,Es,It,Pt,Pl,Ru)": {
@@ -5495,11 +5598,12 @@
 		"languages": [],
 		"localName": "레이스드라이버 그리드"
 	},
-	"Grid (USA) (En,Fr,De,Es,It)": {
+	"Grid (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Grid 2 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "GRID 2"
 	},
 	"Grid 2 (Europe) (Fr,De,Es,It,Pl)": {
 		"languages": ["De", "Es", "Fr", "It", "Pl"]
@@ -5507,13 +5611,13 @@
 	"Grid 2 (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Grid Autosport (Europe) (En,Fr,De,Es,It,Pl,Ru)": {
+	"Grid Autosport (Europe, Asia) (En,Fr,De,Es,It,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Ru"]
 	},
 	"Grid Autosport (Japan)": {
 		"languages": []
 	},
-	"Grid Autosport (USA) (En,Fr,Es,Pt)": {
+	"Grid Autosport (USA, Canada) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Guided Fate Paradox, The (Europe)": {
@@ -5610,7 +5714,7 @@
 	"Guitar Hero Live (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Guitar Hero World Tour (Europe) (En,Fr,De,Es,It)": {
+	"Guitar Hero World Tour (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Guitar Hero World Tour (USA) (En,Fr)": {
@@ -5634,7 +5738,7 @@
 		"languages": ["Ja"],
 		"localName": "ガンダム無双"
 	},
-	"Gundam Musou 2 (Japan)": {
+	"Gundam Musou 2 (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "ガンダム無双２"
 	},
@@ -5745,7 +5849,7 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Hatsune Miku - Project Diva F (Japan, Asia)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "初音ミク　‐Ｐｒｏｊｅｃｔ　ＤＩＶＡ‐　Ｆ"
 	},
 	"Hatsune Miku - Project Diva F (USA)": {
@@ -5755,7 +5859,7 @@
 		"languages": ["Zh"],
 		"localName": "初音未來 －Project DIVA－ F 2nd"
 	},
-	"Hatsune Miku - Project Diva F 2nd (Europe)": {
+	"Hatsune Miku - Project Diva F 2nd (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Hatsune Miku - Project Diva F 2nd (Japan)": {
@@ -5833,6 +5937,9 @@
 		"languages": ["En", "Ko", "Zh"],
 		"localName": "헤비 레인"
 	},
+	"Heavy Rain (Europe) (Beta) (2008-11-13)": {
+		"languages": []
+	},
 	"Heavy Rain (Europe) (En,Fr,De,Es,It,Nl,Pt)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt"]
 	},
@@ -5842,10 +5949,10 @@
 	"Heavy Rain (UK)": {
 		"languages": ["En"]
 	},
-	"Heavy Rain (USA) (En,Fr,Es,Pt)": {
+	"Heavy Rain (USA, Canada) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Heavy Rain - Director's Cut (USA) (En,Fr,Es,Pt)": {
+	"Heavy Rain - Director's Cut (USA, Canada) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Heavy Rain - Edition Modifiee (France) (En,Fr,De,Es,It,Nl,Pt)": {
@@ -5885,7 +5992,7 @@
 	"Heroes over Europe (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Heroes over Europe (USA) (En,Fr,De,Es,It)": {
+	"Heroes over Europe (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"High Velocity Bowling (USA) (En,Fr,Es) (FW3.41)": {
@@ -5912,7 +6019,7 @@
 	"History - Legends of War (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"History Channel, The - Battle for the Pacific (Europe)": {
+	"History Channel, The - Battle for the Pacific (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"History Channel, The - Battle for the Pacific (USA)": {
@@ -5926,6 +6033,9 @@
 	},
 	"Hitman - Absolution (Europe) (En,De,It)": {
 		"languages": ["De", "En", "It"]
+	},
+	"Hitman - Absolution (Europe, Asia) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
 	},
 	"Hitman - Absolution (Japan)": {
 		"languages": ["Ja"],
@@ -5941,10 +6051,10 @@
 	"Hitman - Absolution (Turkey) (En,Tr)": {
 		"languages": ["En", "Tr"]
 	},
-	"Hitman - Absolution (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+	"Hitman - Absolution (USA) (Greatest Hits)": {
+		"languages": []
 	},
-	"Hitman - Absolution (World) (En,Fr,Es)": {
+	"Hitman - Absolution (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Hitman HD Trilogy (Europe) (En,Fr,De,Es,It)": {
@@ -6034,7 +6144,7 @@
 	"IL-2 Sturmovik - Birds of Prey (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"IL-2 Sturmovik - Birds of Prey (USA) (En,Fr,De,Es,It)": {
+	"IL-2 Sturmovik - Birds of Prey (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"IS - Infinite Stratos 2 - Ignition Hearts (Japan)": {
@@ -6159,7 +6269,8 @@
 		"localName": "忌火起草"
 	},
 	"Incredible Hulk, The (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Incredible Hulk, The - The Official Videogame"
 	},
 	"Incredible Hulk, The (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -6169,7 +6280,8 @@
 		"localName": "인퍼머스"
 	},
 	"Infamous (Europe) (Demo)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "inFamous"
 	},
 	"Infamous (Europe) (Fr,De,Es,It,Nl)": {
 		"languages": ["De", "Es", "Fr", "It", "Nl"],
@@ -6184,10 +6296,12 @@
 		"localName": "inFamous"
 	},
 	"Infamous (USA) (En,Fr,Es) (v01.00)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "inFamous"
 	},
-	"Infamous (USA) (En,Fr,Es) (v02.00)": {
-		"languages": ["En", "Es", "Fr"]
+	"Infamous (USA, Canada) (En,Fr,Es) (v02.00)": {
+		"languages": ["En", "Es", "Fr"],
+		"localName": "inFamous"
 	},
 	"Infamous - Akumyou Takaki Otoko (Japan)": {
 		"languages": [],
@@ -6210,16 +6324,20 @@
 		"localName": "inFamous 2"
 	},
 	"Infamous 2 (UK)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "inFamous 2"
 	},
 	"Infamous 2 (USA) (En,Fr,Es,Pt) (v01.00)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+		"languages": ["En", "Es", "Fr", "Pt"],
+		"localName": "inFamous 2"
 	},
-	"Infamous 2 (USA) (En,Fr,Es,Pt) (v02.00)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
+	"Infamous 2 (USA, Canada) (En,Fr,Es,Pt) (v02.00)": {
+		"languages": ["En", "Es", "Fr", "Pt"],
+		"localName": "inFamous 2"
 	},
 	"Infamous 2 + MotorStorm Apocalypse - Spring Refresh 2011 3.60 IDU FW Update (USA)": {
-		"languages": []
+		"languages": [],
+		"localName": "inFamous 2 + MotorStorm Apocalypse - Spring Refresh 2011 3.60 IDU FW Update"
 	},
 	"Initial D - Extreme Stage (Asia)": {
 		"languages": ["Ja"],
@@ -6269,13 +6387,16 @@
 	"Invizimals - The Lost Kingdom (Europe) (Es,It,Pt,El)": {
 		"languages": ["El", "Es", "It", "Pt"]
 	},
+	"Iron Man (Asia) (En,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
 	"Iron Man (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Iron Man (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Iron Man 2 (USA) (En,Fr,De,Es,It)": {
+	"Iron Man 2 (USA, Asia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Iron Man 2 - The Video Game (Europe) (En,Fr,De,Es,It)": {
@@ -6316,7 +6437,7 @@
 	"Jak and Daxter Collection (USA, Asia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Jak and Daxter Trilogy, The (Europe) (En,Fr,De,Es,It,Pt,Ru)": {
+	"Jak and Daxter Trilogy, The (Europe, Australia) (En,Fr,De,Es,It,Pt,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pt", "Ru"]
 	},
 	"James Cameron's Avatar - The Game (Europe) (En,Fr,Es)": {
@@ -6329,7 +6450,7 @@
 		"languages": [],
 		"localName": "アバター　ＴＨＥ　ＧＡＭＥ"
 	},
-	"James Cameron's Avatar - The Game (USA) (En,Fr,Es)": {
+	"James Cameron's Avatar - The Game (USA, Asia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Janline R (Japan)": {
@@ -6430,33 +6551,34 @@
 	"John Woo Presents Stranglehold (USA) (En,Fr,De,Es,It) (Collector's Edition)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Journey Collector's Edition (Asia) (En,Zh)": {
+	"Journey - Collector's Edition (Asia) (En,Zh)": {
 		"languages": ["En", "Zh"],
 		"localName": "風之旅人收藏版"
 	},
-	"Journey Collector's Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
+	"Journey - Collector's Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"],
+		"localName": "Путешествие Коллекционное Издание"
 	},
-	"Journey Collector's Edition (USA)": {
+	"Journey - Collector's Edition (USA)": {
 		"languages": ["En"]
 	},
 	"Juiced 2 - Hot Import Nights (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Juiced 2 - Hot Import Nights (USA)": {
+	"Juiced 2 - Hot Import Nights (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"Jurassic - The Hunted (USA)": {
 		"languages": ["En"]
 	},
-	"Just Cause 2 (Europe) (En,Fr,De,Es,It)": {
+	"Just Cause 2 (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Just Cause 2 (Japan) (En,Ja)": {
 		"languages": ["En", "Ja"],
 		"localName": "ジャストコーズ２"
 	},
-	"Just Cause 2 (USA) (En,Fr,De,Es,It)": {
+	"Just Cause 2 (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Just Dance 2014 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
@@ -6477,7 +6599,7 @@
 	"Just Dance 2016 (USA) (En,Fr,De,Es,It,Pt)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pt"]
 	},
-	"Just Dance 2017 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
+	"Just Dance 2017 (Europe, Asia) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
 	},
 	"Just Dance 2017 (USA) (En,Fr,De,Es,It,Pt)": {
@@ -6670,7 +6792,7 @@
 	"Killer Is Dead (USA) (En,Ja)": {
 		"languages": ["En", "Ja"]
 	},
-	"Killzone (Europe, Asia) (En,Fr,De,Es,It,Nl)": {
+	"Killzone (Europe, Korea) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
 		"localName": "킬존"
 	},
@@ -6690,6 +6812,9 @@
 	"Killzone 2 (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Zh"],
 		"localName": "キルゾーン２"
+	},
+	"Killzone 2 (USA) (Beta) (2008-12-05)": {
+		"languages": []
 	},
 	"Killzone 2 (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
@@ -6711,7 +6836,7 @@
 	"Killzone 3 (USA, Brazil) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr", "Zh"]
 	},
-	"Killzone Trilogy (USA) (Killzone + Killzone 2)": {
+	"Killzone Trilogy (USA) (Killzone Killzone 2)": {
 		"languages": []
 	},
 	"King of Fighters XII, The (Europe) (En,Ja,Fr,De,Es,It)": {
@@ -6737,7 +6862,7 @@
 	"King of Fighters XIII, The (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Zh"]
 	},
-	"Kingdom Hearts - HD 1.5 Remix (Europe) (En,Fr,De,Es,It)": {
+	"Kingdom Hearts - HD 1.5 Remix (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Kingdom Hearts - HD 1.5 Remix (Japan)": {
@@ -6747,7 +6872,7 @@
 	"Kingdom Hearts - HD 1.5 Remix (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Kingdom Hearts - HD 2.5 Remix (Europe) (En,Fr,De,Es,It)": {
+	"Kingdom Hearts - HD 2.5 Remix (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Kingdom Hearts - HD 2.5 Remix (Japan)": {
@@ -6775,9 +6900,10 @@
 		"localName": "ナイツコントラクト"
 	},
 	"Knights Contract (USA, Korea) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "나이츠 컨트랙트"
 	},
-	"Koi-hime Enbu (Japan)": {
+	"Koihime Enbu (Japan)": {
 		"languages": [],
 		"localName": "恋姫†演武"
 	},
@@ -6814,190 +6940,11 @@
 	"L.A. Noire - The Complete Edition (USA)": {
 		"languages": []
 	},
-	"LEGO Batman - The Videogame (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Batman - The Videogame (Japan)": {
-		"languages": ["Ja"],
-		"localName": "レゴ　バットマン"
-	},
-	"LEGO Batman - The Videogame (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Batman 2 - DC Super Heroes (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt,Ru)": {
-		"languages": ["En", "Es", "Fr", "Pt", "Ru"]
-	},
-	"LEGO Batman 3 - Beyond Gotham (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Batman 3 - Beyond Gotham (USA, Asia) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Batman 3 - The Game - Gotham kara Uchuu e (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　バットマン３　ザ・ゲーム　ゴッサムから宇宙へ"
-	},
-	"LEGO Dimensions (Europe) (En,Fr,De,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Fr", "Nl"]
-	},
-	"LEGO Dimensions (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Harry Potter - Dai-1-shou - Dai-4-shou (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　ハリー・ポッター　第１章－第４章"
-	},
-	"LEGO Harry Potter - Years 1-4 (Asia) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (v01.02)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (v03.01)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da) (v01.01)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da) (v03.00)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
-	},
-	"LEGO Harry Potter - Years 5-7 (Europe) (En,Pl,Ru)": {
-		"languages": ["En", "Pl", "Ru"]
-	},
-	"LEGO Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Indiana Jones - The Original Adventures (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Indiana Jones - The Original Adventures (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Jurassic World (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Jurassic World (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　ジュラシック・ワールド"
-	},
-	"LEGO Jurassic World (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Marvel Avengers (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Marvel Avengers (Japan) (En,Ja)": {
-		"languages": ["En", "Ja"],
-		"localName": "ＬＥＧＯ　マーベル　アベンジャーズ"
-	},
-	"LEGO Marvel Avengers (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Marvel Super Heroes (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Marvel Super Heroes (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Marvel Super Heroes - The Game (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　マーベル　スーパー・ヒーローズ　ザ・ゲーム"
-	},
-	"LEGO Movie - The Game (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　ムービー　ザ・ゲーム"
-	},
-	"LEGO Movie, The - Videogame (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru) (v02.01)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Da,Pl,Ru) (v01.00)": {
-		"languages": ["Da", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Movie, The - Videogame (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"]
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (Europe) (Pl,Ru)": {
-		"languages": ["Pl", "Ru"],
-		"localName": "LEGO Пираты Карибского Моря - Видеоигра"
-	},
-	"LEGO Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Rock Band (Europe) (En,Fr,De,Es,It,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Rock Band (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars - Force no Kakusei (Japan)": {
-		"languages": ["Ja"],
-		"localName": "ＬＥＧＯ　スター・ウォーズ／フォースの覚醒"
-	},
-	"LEGO Star Wars - The Complete Saga (Europe) (En,Fr,De,Es,It,Da) (v02.00)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars - The Complete Saga (Europe) (En,Fr,Es) (v01.01)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars - The Complete Saga (Japan)": {
-		"languages": ["Ja"],
-		"localName": "レゴ　スター・ウォーズ　コンプリート　サーガ"
-	},
-	"LEGO Star Wars - The Complete Saga (Korea)": {
-		"languages": [],
-		"localName": "레고 스타워즈-컴플리트 사가"
-	},
-	"LEGO Star Wars - The Complete Saga (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars - The Force Awakens (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da) (v01.00)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da) (v02.00)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
-	},
-	"LEGO Star Wars III - The Clone Wars (USA) (En,Fr,Es) (v01.00)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO Star Wars III - The Clone Wars (USA) (En,Fr,Es) (v02.00)": {
-		"languages": ["En", "Es", "Fr"]
-	},
-	"LEGO The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO The Hobbit (USA) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"LEGO The Lord of the Rings (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
-	},
-	"LEGO The Lord of the Rings (USA, Asia) (En,Fr,Es,Pt)": {
-		"languages": ["En", "Es", "Fr", "Pt"]
-	},
 	"Lair (Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pt", "Sv", "Zh"]
+	},
+	"Lair (Europe) (Beta) (2006-08-03)": {
+		"languages": []
 	},
 	"Lair (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pt", "Sv", "Zh"]
@@ -7007,6 +6954,9 @@
 	},
 	"Last Guy, The (Asia) (En,Zh)": {
 		"languages": ["En", "Zh"]
+	},
+	"Last Guy, The (Europe) (Beta) (2008-08-13)": {
+		"languages": []
 	},
 	"Last Guy, The (Japan)": {
 		"languages": [],
@@ -7046,6 +6996,14 @@
 		"languages": ["Ru"],
 		"localName": "Ледниковый период 4 - Континентальный дрейф - Арктические игры"
 	},
+	"Legend of Heroes, The - Seom-ui Gwejeok (Korea)": {
+		"languages": [],
+		"localName": "영웅전설 섬의 궤적"
+	},
+	"Legend of Heroes, The - Seom-ui Gwejeok II (Korea)": {
+		"languages": [],
+		"localName": "영웅전설 섬의 궤적 Ⅱ"
+	},
 	"Legend of Heroes, The - Trails of Cold Steel (Europe)": {
 		"languages": ["En"]
 	},
@@ -7079,6 +7037,192 @@
 	},
 	"Legendary (USA)": {
 		"languages": ["En"]
+	},
+	"Lego Batman - The Videogame (Europe, Australia) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Batman - The Videogame (Japan)": {
+		"languages": ["Ja"],
+		"localName": "レゴ　バットマン"
+	},
+	"Lego Batman - The Videogame (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Batman 2 - DC Super Heroes (Europe, Australia) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt,Ru)": {
+		"languages": ["En", "Es", "Fr", "Pt", "Ru"]
+	},
+	"Lego Batman 3 - Beyond Gotham (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Batman 3 - Beyond Gotham (USA, Asia) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Batman 3 - The Game - Gotham kara Uchuu e (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　バットマン３　ザ・ゲーム　ゴッサムから宇宙へ"
+	},
+	"Lego Dimensions (Europe) (En,Fr,De,Nl,Da)": {
+		"languages": ["Da", "De", "En", "Fr", "Nl"]
+	},
+	"Lego Dimensions (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Harry Potter - Dai-1-shou - Dai-4-shou (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　ハリー・ポッター　第１章－第４章"
+	},
+	"Lego Harry Potter - Years 1-4 (Asia) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (Europe) (En,Fr,De,Es,It,Da) (v03.01)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (Europe, Australia) (En,Fr,De,Es,It,Da) (v01.02)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da) (v01.01)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da) (v03.00)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Harry Potter - Years 5-7 (Australia) (En,Fr,De,Es,It,Nl,Da) (v01.00)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Harry Potter - Years 5-7 (Europe) (En,Fr,De,Es,It,Nl,Da) (v01.01)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+	},
+	"Lego Harry Potter - Years 5-7 (Europe) (En,Pl,Ru)": {
+		"languages": ["En", "Pl", "Ru"]
+	},
+	"Lego Harry Potter - Years 5-7 (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Indiana Jones - The Original Adventures (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Indiana Jones - The Original Adventures (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Jurassic World (Europe, Australia) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Jurassic World (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　ジュラシック・ワールド"
+	},
+	"Lego Jurassic World (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Marvel Avengers (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Marvel Avengers (Japan) (En,Ja)": {
+		"languages": ["En", "Ja"],
+		"localName": "ＬＥＧＯ　マーベル　アベンジャーズ"
+	},
+	"Lego Marvel Avengers (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Marvel Super Heroes (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Marvel Super Heroes (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Marvel Super Heroes - The Game (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　マーベル　スーパー・ヒーローズ　ザ・ゲーム"
+	},
+	"Lego Movie - The Game (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　ムービー　ザ・ゲーム"
+	},
+	"Lego Movie, The - Videogame (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru) (v02.01)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Da,Pl,Ru) (v01.00)": {
+		"languages": ["Da", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Movie, The - Videogame (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Sv"],
+		"localName": "LEGO Disney Pirates of the Caribbean - The Video Game"
+	},
+	"Lego Pirates of the Caribbean - The Video Game (Europe) (Pl,Ru)": {
+		"languages": ["Pl", "Ru"],
+		"localName": "LEGO Пираты Карибского Моря - Видеоигра"
+	},
+	"Lego Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Rock Band (Europe) (En,Fr,De,Es,It,Da)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Rock Band (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars - Force no Kakusei (Japan)": {
+		"languages": ["Ja"],
+		"localName": "ＬＥＧＯ　スター・ウォーズ／フォースの覚醒"
+	},
+	"Lego Star Wars - The Complete Saga (Europe) (En,Fr,De,Es,It,Da) (v02.00)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars - The Complete Saga (Europe) (En,Fr,Es) (v01.01)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars - The Complete Saga (Japan)": {
+		"languages": ["Ja"],
+		"localName": "レゴ　スター・ウォーズ　コンプリート　サーガ"
+	},
+	"Lego Star Wars - The Complete Saga (Korea)": {
+		"languages": [],
+		"localName": "레고 스타워즈-컴플리트 사가"
+	},
+	"Lego Star Wars - The Complete Saga (USA) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars - The Force Awakens (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da) (v01.00)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da) (v02.00)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It"]
+	},
+	"Lego Star Wars III - The Clone Wars (USA) (En,Fr,Es) (v01.00)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego Star Wars III - The Clone Wars (USA) (En,Fr,Es) (v02.00)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Lego The Hobbit (Europe, Australia) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego The Hobbit (USA) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
+	"Lego The Lord of the Rings (Europe, Australia) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)": {
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+	},
+	"Lego The Lord of the Rings (USA, Asia) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Leisure Suit Larry - Box Office Bust (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -7167,6 +7311,10 @@
 	"LittleBigPlanet 2 - Special Edition (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
+	"LittleBigPlanet 3 (Asia) (En,Zh,Ko)": {
+		"languages": ["En", "Ko", "Zh"],
+		"localName": "小小大星球3"
+	},
 	"LittleBigPlanet 3 (Brazil) (En,Es,Pt)": {
 		"languages": ["En", "Es", "Pt"]
 	},
@@ -7212,7 +7360,7 @@
 	"Lollipop Chainsaw (USA) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
 	},
-	"Lollipop Chainsaw - Premium Edition (Japan) (En,Ja)": {
+	"Lollipop Chainsaw - Premium Edition (Japan, Korea) (En,Ja)": {
 		"languages": ["En", "Ja"],
 		"localName": "ロリポップチェーンソー　ＰＲＥＭＩＵＭ　ＥＤＩＴＩＯＮ"
 	},
@@ -7241,7 +7389,7 @@
 	"Lord of the Rings, The - Conquest (Europe) (En,Fr,De,Es,It,Sv,No)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "No", "Sv"]
 	},
-	"Lord of the Rings, The - Conquest (USA) (En,Fr,Es)": {
+	"Lord of the Rings, The - Conquest (USA, Asia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Lord of the Rings, The - War in the North (Asia) (En,Fr,Pt)": {
@@ -7322,7 +7470,7 @@
 		"languages": ["En", "Es"]
 	},
 	"Lyra no Bouken - Ougon no Rashinban (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "ライラの冒険　黄金の羅針盤"
 	},
 	"MAG (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Ru)": {
@@ -7384,7 +7532,8 @@
 		"languages": ["En"]
 	},
 	"MLB 2K13 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Major League Baseball 2K13"
 	},
 	"MLB Bobblehead! (Japan)": {
 		"languages": ["Ja"],
@@ -7414,7 +7563,7 @@
 	"MX vs. ATV Reflex (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"MX vs. ATV Reflex (USA) (En,Fr)": {
+	"MX vs. ATV Reflex (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"MX vs. ATV Supercross (Europe) (En,Fr,De,Es,It)": {
@@ -7482,7 +7631,7 @@
 	"Madden NFL 10 (USA, Asia)": {
 		"languages": ["En"]
 	},
-	"Madden NFL 11 (Europe)": {
+	"Madden NFL 11 (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Madden NFL 11 (Japan)": {
@@ -7498,7 +7647,7 @@
 	"Madden NFL 12 (USA)": {
 		"languages": ["En"]
 	},
-	"Madden NFL 13 (Europe)": {
+	"Madden NFL 13 (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Madden NFL 13 (USA)": {
@@ -7564,7 +7713,7 @@
 		"localName": "마계전기 디스가이아 4"
 	},
 	"Mahjong Dream C Club (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "マージャン★ドリームクラブ"
 	},
 	"Mahjong Fight Club - Zenkoku Taisenban (Japan)": {
@@ -7587,7 +7736,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru"]
 	},
 	"Majin and the Forsaken Kingdom (USA, Asia) (En,Fr,Es,Ko)": {
-		"languages": ["En", "Es", "Fr", "Ko"]
+		"languages": ["En", "Es", "Fr", "Ko"],
+		"localName": "마인과 잃어버린 왕국"
 	},
 	"Majin to Ushinawareta Oukoku (Japan)": {
 		"languages": ["Ja"],
@@ -7637,19 +7787,20 @@
 		"languages": []
 	},
 	"Major League Baseball 2K9 (USA, Korea)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "메이저리그 베이스볼 2K9"
 	},
 	"Makai Senki Disgaea 3 (Japan) (PlayStation 3 the Best)": {
 		"languages": ["Ja"],
 		"localName": "魔界戦記ディスガイア３"
 	},
 	"Makai Senki Disgaea 3 (Japan, Korea)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "魔界戦記ディスガイア３"
 	},
 	"Makai Senki Disgaea 3 - Raspberyl-hen Hajimemashita. (Japan)": {
-		"languages": [],
-		"localName": "魔界戦記ディスガイア３　ラズベリル編はじめました。"
+		"languages": ["Ja"],
+		"localName": "魔界戦記ディスガイア３　ラズベリル編はじめました｡"
 	},
 	"Makai Senki Disgaea 4 (Japan)": {
 		"languages": ["Ja"],
@@ -7660,7 +7811,7 @@
 		"localName": "魔界戦記ディスガイア４　フーカ＆デスコ編はじめました。"
 	},
 	"Makai Senki Disgaea 4 - Fuuka & Desco-hen Hajimemashita. (Japan) (Append-ban)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "魔界戦記ディスガイア４　フーカ＆デスコ編はじめました。"
 	},
 	"Mamoru-kun wa Norowarete Shimatta! Meikai Katsugeki Wide-ban (Japan)": {
@@ -7775,7 +7926,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Mayhem (USA) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "Mayhem 3D"
 	},
 	"Me & My Pet (Japan)": {
 		"languages": [],
@@ -7809,7 +7961,8 @@
 		"languages": ["En"]
 	},
 	"Medal of Honor (USA, Korea) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "메달오브아너"
 	},
 	"Medal of Honor - Airborne (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -7838,7 +7991,8 @@
 		"languages": []
 	},
 	"Medieval Moves (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
+		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"],
+		"localName": "Medieval Moves - Боевые кости"
 	},
 	"Medieval Moves (UK)": {
 		"languages": ["En"]
@@ -7872,8 +8026,9 @@
 		"languages": ["Ja"],
 		"localName": "マーセナリーズ２　ワールドイン　フレームス"
 	},
-	"Mercenaries 2 - World in Flames (USA) (En,Fr,De,Es,It,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
+	"Mercenaries 2 - World in Flames (USA, Canada) (En,Fr,De,Es,It,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ru"],
+		"localName": "Mercenaries 2 - L'Enfer Des Favelas"
 	},
 	"Meruru no Atelier - Arland no Renkinjutsushi 3 (Japan) (v01.01)": {
 		"languages": ["Ja"],
@@ -7886,7 +8041,7 @@
 	"Metal Gear Online (Japan) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Metal Gear Rising - Revengeance (Europe) (En,Ja,Fr,De,Es,It,Pt)": {
+	"Metal Gear Rising - Revengeance (Europe, Australia) (En,Ja,Fr,De,Es,It,Pt)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Pt"]
 	},
 	"Metal Gear Rising - Revengeance (Japan)": {
@@ -7914,7 +8069,7 @@
 		"languages": ["Ja"],
 		"localName": "メタルギア　ソリッド　ピースウォーカー　ＨＤエディション"
 	},
-	"Metal Gear Solid - The Legacy Collection 1987-2012 (Europe) (En,Fr,De,Es,It) (Disc 2)": {
+	"Metal Gear Solid - The Legacy Collection 1987-2012 (Europe, Australia) (En,Fr,De,Es,It) (Disc 2)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Metal Gear Solid - The Legacy Collection 1987-2012 (Japan) (Disc 1)": {
@@ -7926,10 +8081,10 @@
 	"Metal Gear Solid 4 - Guns of the Patriots (Asia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Metal Gear Solid 4 - Guns of the Patriots (Europe) (En,Fr,De,Es,It) (v01.01)": {
+	"Metal Gear Solid 4 - Guns of the Patriots (Europe, Australia) (En,Fr,De,Es,It) (v01.01)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Metal Gear Solid 4 - Guns of the Patriots (Europe) (En,Fr,De,Es,It) (v02.00)": {
+	"Metal Gear Solid 4 - Guns of the Patriots (Europe, Australia) (En,Fr,De,Es,It) (v02.00)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Metal Gear Solid 4 - Guns of the Patriots (Japan) (v01.03)": {
@@ -8006,7 +8161,7 @@
 	"Middle-Earth - Shadow of Mordor (USA) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Midnight Club - Los Angeles (Europe) (En,Fr,De,Es,It)": {
+	"Midnight Club - Los Angeles (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Midnight Club - Los Angeles (Japan)": {
@@ -8017,13 +8172,13 @@
 		"languages": [],
 		"localName": "ミッドナイトクラブ・ロサンゼルス"
 	},
-	"Midnight Club - Los Angeles (USA) (En,Fr,De,Es,It)": {
+	"Midnight Club - Los Angeles (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Midnight Club - Los Angeles - Complete Edition (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Midnight Club - Los Angeles - Complete Edition (USA) (En,Fr,De,Es,It)": {
+	"Midnight Club - Los Angeles - Complete Edition (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Midway Arcade Origins (Europe) (En,Fr,De,Es,It)": {
@@ -8038,7 +8193,7 @@
 	"Mindjack (World) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Minecraft - PlayStation 3 Edition (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)": {
+	"Minecraft - PlayStation 3 Edition (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr", "Zh"]
 	},
 	"Minecraft - PlayStation 3 Edition (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)": {
@@ -8096,6 +8251,10 @@
 		"languages": ["Ja"],
 		"localName": "ミスト　オブ　カオス"
 	},
+	"Mist of Chaos (Korea)": {
+		"languages": ["Ko"],
+		"localName": "미스트 오브 카오스"
+	},
 	"Miyazato San Kyoudai Naizou - Sega Golf Club (Japan)": {
 		"languages": ["Ja"],
 		"localName": "宮里三兄弟内蔵　ＳＥＧＡ　ＧＯＬＦＣＬＵＢ"
@@ -8132,10 +8291,13 @@
 	"ModNation Racers (Europe)": {
 		"languages": ["En"]
 	},
+	"ModNation Racers (Europe) (Beta) (2009-08-28)": {
+		"languages": []
+	},
 	"ModNation Racers (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
-	"ModNation Racers (USA) (En,Fr,Es)": {
+	"ModNation Racers (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Moe Moe Daisensou - Gendaiban++ (Japan)": {
@@ -8148,7 +8310,7 @@
 	"Monopoly (Europe) (En,Fr,De,Es,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "Nl"]
 	},
-	"Monopoly (USA) (En,Fr)": {
+	"Monopoly (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"Monopoly Streets (Europe) (En,Fr,De,Es,It,Nl)": {
@@ -8216,7 +8378,7 @@
 	"MotoGP 09-10 (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"MotoGP 09-10 (USA) (En,Fr,De,Es,It)": {
+	"MotoGP 09-10 (USA, Asia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"MotoGP 10-11 (Europe) (En,Fr,De,Es,It)": {
@@ -8273,11 +8435,17 @@
 	"MotorStorm - Apocalypse (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Ru) (v01.00)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
-	"MotorStorm - Apocalypse (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Ru) (v02.00)": {
+	"MotorStorm - Apocalypse (USA, Canada) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Ru) (v02.00)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"MotorStorm - Complete Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ko", "Nl", "No", "Pt", "Sv"]
+	},
+	"MotorStorm - Pacific Rift (Europe) (Disc 1) (Beta) (2008-08-06)": {
+		"languages": []
+	},
+	"MotorStorm - Pacific Rift (Europe) (Disc 2) (Beta) (2008-08-06)": {
+		"languages": []
 	},
 	"MotorStorm - Pacific Rift (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"]
@@ -8445,16 +8613,16 @@
 	"NASCAR 08 (Europe)": {
 		"languages": ["En"]
 	},
-	"NASCAR 08 (USA)": {
+	"NASCAR 08 (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"NASCAR 09 (Europe)": {
 		"languages": ["En"]
 	},
-	"NASCAR 09 (USA)": {
+	"NASCAR 09 (USA, Canada)": {
 		"languages": ["En"]
 	},
-	"NASCAR 2011 - The Game (USA)": {
+	"NASCAR 2011 - The Game (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"NASCAR Unleashed (USA)": {
@@ -8463,7 +8631,10 @@
 	"NASCAR the Game - Inside Line (USA)": {
 		"languages": ["En"]
 	},
-	"NBA 07 (Japan)": {
+	"NBA 07 (Asia) (v01.00)": {
+		"languages": ["En"]
+	},
+	"NBA 07 (Japan) (v02.00)": {
 		"languages": ["En"]
 	},
 	"NBA 07 (USA)": {
@@ -8478,7 +8649,7 @@
 	"NBA 09 - The Inside (USA)": {
 		"languages": ["En"]
 	},
-	"NBA 2K10 (Europe) (En,Fr,De,Es,It)": {
+	"NBA 2K10 (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"NBA 2K10 (Japan) (En,Fr,De,Es,It)": {
@@ -8503,9 +8674,6 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"NBA 2K12 (Japan) (En,Ja,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
-	},
-	"NBA 2K12 (USA) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"NBA 2K12 (USA, Asia) (En,Ja,Fr,De,Es,It)": {
@@ -8725,7 +8893,7 @@
 	"NHL 13 (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"NHL 14 (Europe) (En,Fr,De,Sv,Fi,Ru,Cs)": {
+	"NHL 14 (Europe, Australia) (En,Fr,De,Sv,Fi,Ru,Cs)": {
 		"languages": ["Cs", "De", "En", "Fi", "Fr", "Ru", "Sv"]
 	},
 	"NHL 14 (USA) (En,Fr)": {
@@ -8910,11 +9078,11 @@
 		"languages": ["En", "Zh"],
 		"localName": "極速快感 - 超熱力追緝"
 	},
-	"Need for Speed - Hot Pursuit (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
-	},
 	"Need for Speed - Hot Pursuit (Europe) (En,Pl,Ru)": {
 		"languages": ["En", "Pl", "Ru"]
+	},
+	"Need for Speed - Hot Pursuit (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Need for Speed - Hot Pursuit (Japan)": {
 		"languages": [],
@@ -8926,20 +9094,23 @@
 	"Need for Speed - Most Wanted - A Criterion Game (Asia)": {
 		"languages": []
 	},
+	"Need for Speed - Most Wanted - A Criterion Game (Europe)": {
+		"languages": ["En"]
+	},
 	"Need for Speed - Most Wanted - A Criterion Game (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru,Ar)": {
 		"languages": ["Ar", "De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
 	},
 	"Need for Speed - Most Wanted - A Criterion Game (Japan)": {
 		"languages": ["Ja"]
 	},
-	"Need for Speed - Most Wanted - A Criterion Game (UK)": {
-		"languages": ["En"]
-	},
-	"Need for Speed - Most Wanted - A Criterion Game (USA) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
-	},
 	"Need for Speed - Most Wanted - A Criterion Game (USA) (En,Fr,Es) (Beta) (2012-09-26)": {
 		"languages": ["En", "Es", "Fr"]
+	},
+	"Need for Speed - Most Wanted - A Criterion Game (USA, Canada) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
+	},
+	"Need for Speed - ProStreet (Europe)": {
+		"languages": ["En"]
 	},
 	"Need for Speed - ProStreet (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Sv"]
@@ -8951,13 +9122,10 @@
 	"Need for Speed - ProStreet (Russia)": {
 		"languages": ["Ru"]
 	},
-	"Need for Speed - ProStreet (UK)": {
+	"Need for Speed - ProStreet (USA, Canada)": {
 		"languages": ["En"]
 	},
-	"Need for Speed - ProStreet (USA)": {
-		"languages": ["En"]
-	},
-	"Need for Speed - Rivals (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)": {
+	"Need for Speed - Rivals (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
 	},
 	"Need for Speed - Rivals (Japan) (En,Ja)": {
@@ -8986,7 +9154,7 @@
 		"languages": [],
 		"localName": "ニード・フォー・スピード　ザ・ラン"
 	},
-	"Need for Speed - The Run (USA) (En,Fr,Es)": {
+	"Need for Speed - The Run (USA, Asia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Need for Speed - Undercover (Asia)": {
@@ -9004,7 +9172,8 @@
 		"localName": "ニード・フォー・スピード　アンダーカバー"
 	},
 	"Need for Speed - Undercover (USA, Asia) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "極速快感 - 臥底風雲"
 	},
 	"Nerawareta Gakuen - Gekijouban Anime & Kanzenban Shiryoushuu - Hybrid Disc (Japan)": {
 		"languages": ["Ja"],
@@ -9028,7 +9197,7 @@
 		"languages": ["Ja"],
 		"localName": "二ノ国　白き聖灰の女王　オールインワン・エディション"
 	},
-	"Ni no Kuni - Wrath of the White Witch (Europe) (En,Fr,De,Es,It)": {
+	"Ni no Kuni - Wrath of the White Witch (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Ni no Kuni - Wrath of the White Witch (USA) (En,Fr,De,Es,It)": {
@@ -9086,7 +9255,7 @@
 	"Ninja Gaiden Sigma (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Ninja Gaiden Sigma (Japan, Korea) (En,Ja)": {
+	"Ninja Gaiden Sigma (Japan, Asia) (En,Ja)": {
 		"languages": ["En", "Ja"],
 		"localName": "ＮＩＮＪＡ　ＧＡＩＤＥＮ　Σ"
 	},
@@ -9100,8 +9269,8 @@
 	"Ninja Gaiden Sigma 2 (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Ninja Gaiden Sigma 2 (Japan)": {
-		"languages": [],
+	"Ninja Gaiden Sigma 2 (Japan) (En,Ja,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
 		"localName": "ＮＩＮＪＡ　ＧＡＩＤＥＮ　Σ２"
 	},
 	"Ninja Gaiden Sigma 2 (Korea)": {
@@ -9115,7 +9284,7 @@
 		"languages": ["Ja"],
 		"localName": "ニトロプラス　ブラスターズ　－ヒロインズ　インフィニット　デュエル－"
 	},
-	"No More Heroes - Eiyuu-tachi no Rakuen (Japan, Korea)": {
+	"No More Heroes - Eiyuutachi no Rakuen (Japan, Korea)": {
 		"languages": ["Ja"],
 		"localName": "ノーモア☆ヒーローズ　英雄たちの楽園"
 	},
@@ -9157,7 +9326,7 @@
 		"languages": ["Ja"],
 		"localName": "信長の野望　天道　ｗｉｔｈ　パワーアップキット"
 	},
-	"Nobunaga no Yabou Online - 10 Shuunen Kinen Box (Japan)": {
+	"Nobunaga no Yabou Online - 10-shuunen Kinen Box (Japan)": {
 		"languages": [],
 		"localName": "信長の野望　Ｏｎｌｉｎｅ　１０周年記念ＢＯＸ"
 	},
@@ -9360,7 +9529,8 @@
 		"languages": ["En"]
 	},
 	"Official PlayStation Magazine Issue 58 - June 2011 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Official PlayStation Magazine Issue 59 - July 2011"
 	},
 	"Official PlayStation Magazine Issue 60 - August 2011 (Europe)": {
 		"languages": ["En"]
@@ -9449,6 +9619,10 @@
 		"languages": ["Ja"],
 		"localName": "ワン・ピース　～海賊無双２～"
 	},
+	"One Piece - Kaizoku Musou 3 (Asia)": {
+		"languages": [],
+		"localName": "ONE PIECE 海賊無雙3"
+	},
 	"One Piece - Kaizoku Musou 3 (Japan)": {
 		"languages": [],
 		"localName": "ワンピース　海賊無双３"
@@ -9521,7 +9695,8 @@
 		"languages": ["De", "En"]
 	},
 	"Orange Box, The (USA, Asia)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "오렌지 박스"
 	},
 	"Order Up!! (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -9615,11 +9790,11 @@
 	"PES 2014 - Pro Evolution Soccer (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Ru,El,Tr)": {
 		"languages": ["De", "El", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru", "Sv", "Tr"]
 	},
+	"PES 2014 - Pro Evolution Soccer (UAE) (En,Ar)": {
+		"languages": ["Ar", "En"]
+	},
 	"PES 2014 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"PES 2014 - Pro Evolution Soccer (United Arab Emirates) (En,Ar)": {
-		"languages": ["Ar", "En"]
 	},
 	"PES 2015 - Pro Evolution Soccer (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Ru,El,Tr)": {
 		"languages": ["De", "El", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru", "Sv", "Tr"]
@@ -9639,11 +9814,11 @@
 	"PES 2017 - Pro Evolution Soccer (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Ru,El,Tr)": {
 		"languages": ["De", "El", "En", "Es", "Fr", "It", "Nl", "Pt", "Ru", "Sv", "Tr"]
 	},
+	"PES 2017 - Pro Evolution Soccer (UAE) (En,Ar)": {
+		"languages": ["Ar", "En"]
+	},
 	"PES 2017 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
-	},
-	"PES 2017 - Pro Evolution Soccer (United Arab Emirates) (En,Ar)": {
-		"languages": ["Ar", "En"]
 	},
 	"PES 2017 - Pro Evolution Soccer - Winning Eleven 2017 (Asia) (En,Ja,Zh,Ko)": {
 		"languages": ["En", "Ja", "Ko", "Zh"]
@@ -9663,7 +9838,10 @@
 	"PS3 IDU - 2015 Holiday Refresh (USA)": {
 		"languages": []
 	},
-	"PS3 IDU 1.82 Update - August-September 2007 - Version 2 (USA)": {
+	"PS3 IDU - 2017 Spring Refresh - Best Buy Attract Wall (USA)": {
+		"languages": []
+	},
+	"PS3 IDU 1.82 Update - August-September 2007 - Version #2 (USA)": {
 		"languages": []
 	},
 	"PS3 IDU 3.50 FW - Oct 2010 (USA)": {
@@ -9725,7 +9903,11 @@
 		"languages": ["Es"]
 	},
 	"Padrino, Il - The Don's Edition (Italy)": {
-		"languages": ["It"]
+		"languages": ["It"],
+		"localName": "The Godfather - The Don's Edition"
+	},
+	"Pain (Europe) (Beta) (2007-10-25)": {
+		"languages": []
 	},
 	"Pain (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -9836,6 +10018,9 @@
 	"PlayStation 3 Big Hit Titles' Demo Collection Vol. 3 (Asia)": {
 		"languages": []
 	},
+	"PlayStation 3 Kiosk - Updater 5 (Europe)": {
+		"languages": []
+	},
 	"PlayStation 3 Special Demo Disc (Japan) (Red)": {
 		"languages": ["Ja"],
 		"localName": "プレイステーション３　スペシャルデモディスク"
@@ -9881,7 +10066,7 @@
 	"PlayStation Move Heroes (Asia)": {
 		"languages": []
 	},
-	"PlayStation Move Heroes (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
+	"PlayStation Move Heroes (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"PlayStation Move Heroes (UK)": {
@@ -9902,14 +10087,17 @@
 	"PlayStation Move Starter Disc (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
-	"PlayTV (Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Cs,Sk,Eu,Ca,Gd)": {
-		"languages": ["Ca", "Cs", "Da", "De", "En", "Es", "Fi", "Fr", "Gd", "It", "Nl", "No", "Pt", "Sk", "Sv"]
+	"PlayTV (Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Cs,Sk,Eu,Ca,Gl,Cy,Ga,Gd)": {
+		"languages": ["Ca", "Cs", "Cy", "Da", "De", "En", "Es", "Eu", "Fi", "Fr", "Ga", "Gd", "Gl", "It", "Nl", "No", "Pt", "Sk", "Sv"]
 	},
-	"PlayTV (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Eu,Ca,Gd)": {
-		"languages": ["Ca", "Da", "De", "En", "Es", "Fi", "Fr", "Gd", "It", "Nl", "No", "Pt", "Sv"]
+	"PlayTV (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Eu,Ca,Gl,Cy,Ga,Gd)": {
+		"languages": ["Ca", "Cy", "Da", "De", "En", "Es", "Eu", "Fi", "Fr", "Ga", "Gd", "Gl", "It", "Nl", "No", "Pt", "Sv"]
 	},
-	"PlayTV (New Zealand) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Cs,Sk,Eu,Ca,Gd)": {
-		"languages": ["Ca", "Cs", "Da", "De", "En", "Es", "Fi", "Fr", "Gd", "It", "Nl", "No", "Pt", "Sk", "Sv"]
+	"PlayTV (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Eu,Ca,Gl,Cy,Ga,Gd) (Beta) (2008-07-09)": {
+		"languages": ["Ca", "Cy", "Da", "De", "En", "Es", "Eu", "Fi", "Fr", "Ga", "Gd", "Gl", "It", "Nl", "No", "Pt", "Sv"]
+	},
+	"PlayTV (New Zealand) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Cs,Sk,Eu,Ca,Gl,Cy,Ga,Gd)": {
+		"languages": ["Ca", "Cs", "Cy", "Da", "De", "En", "Es", "Eu", "Fi", "Fr", "Ga", "Gd", "Gl", "It", "Nl", "No", "Pt", "Sk", "Sv"]
 	},
 	"Port Royale 3 (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -9935,7 +10123,8 @@
 		"localName": "ポータル２"
 	},
 	"Portal 2 (USA, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Zh"]
+		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Zh"],
+		"localName": "포탈 2"
 	},
 	"Power Gig - Rise of the SixString (USA)": {
 		"languages": ["En"]
@@ -10068,7 +10257,8 @@
 		"languages": ["En", "Es", "Fr", "It"]
 	},
 	"Prototype (USA, Korea) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "프로토타입"
 	},
 	"Prototype 2 (Europe) (En,Fr,De)": {
 		"languages": ["De", "En", "Fr"]
@@ -10115,10 +10305,10 @@
 	"Pure (Europe) (En,Fr,De,Es,It,Nl)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
-	"Pure (USA) (En,Fr,Es)": {
+	"Pure (USA) (En,Fr,Es) (Demo)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Pure (USA) (En,Fr,Es) (Demo)": {
+	"Pure (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Pure Football (Australia) (En,Fr,De,Es,It,Nl)": {
@@ -10148,7 +10338,8 @@
 		"languages": ["En", "Fr"]
 	},
 	"R.U.S.E. (Europe) (En,Fr,De,Es,It,Pl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Pl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Pl"],
+		"localName": "R.U.S.E. - Don't believe what you see"
 	},
 	"R.U.S.E. (Japan)": {
 		"languages": [],
@@ -10195,14 +10386,16 @@
 		"languages": ["Ru"]
 	},
 	"Rage (USA, Korea) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "레이지"
 	},
-	"Ragnarok Odyssey Ace (Korea)": {
+	"Ragnarok Odyssey Ace (Asia, Korea)": {
 		"languages": [],
 		"localName": "라그나로크 오디세이 에이스"
 	},
 	"Ragnarok Odyssey Ace (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Ragnarok Odyssey ACE"
 	},
 	"Railfan (Japan)": {
 		"languages": ["Ja"],
@@ -10243,14 +10436,14 @@
 	"Rapala Pro Bass Fishing (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Ratchet & Clank - A Crack in Time (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
-	},
 	"Ratchet & Clank - A Crack in Time (Europe) (En,Fr,De,Es,It,Nl) (Beta) (2009-09-28)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Ratchet & Clank - A Crack in Time (Europe) (En,Pt,Sv,No,Da,Fi)": {
 		"languages": ["Da", "En", "Fi", "No", "Pt", "Sv"]
+	},
+	"Ratchet & Clank - A Crack in Time (Europe, Australia) (En,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Ratchet & Clank - A Crack in Time (UK)": {
 		"languages": ["En"]
@@ -10306,7 +10499,7 @@
 	"Ratchet & Clank - Tools of Destruction (Europe) (Beta) (2007-09-20)": {
 		"languages": ["En"]
 	},
-	"Ratchet & Clank - Tools of Destruction (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko)": {
+	"Ratchet & Clank - Tools of Destruction (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pt", "Sv", "Zh"]
 	},
 	"Ratchet & Clank 1, 2, 3 - Ginga Saikyou Gorgeous Pack (Japan)": {
@@ -10339,13 +10532,16 @@
 		"languages": ["En", "Ja"],
 		"localName": "ラチェット＆クランク　ＦＵＴＵＲＥ　２"
 	},
-	"Ratchet & Clank Trilogy, The (Europe, Asia) (En,Fr,De,Es,It)": {
+	"Ratchet & Clank Trilogy, The (Australia) (En,Fr,De,Es,It) (v01.00)": {
+		"languages": ["De", "En", "Es", "Fr", "It"]
+	},
+	"Ratchet & Clank Trilogy, The (Europe, Asia) (En,Fr,De,Es,It) (v01.01)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Rayman Legends (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Sv"]
 	},
-	"Rayman Legends (Russia) (En,Ru)": {
+	"Rayman Legends (Europe, Australia) (En,Ru)": {
 		"languages": ["En", "Ru"]
 	},
 	"Rayman Legends (USA) (En,Fr,Es,Pt)": {
@@ -10387,7 +10583,7 @@
 	"Record of Agarest War Zero (USA)": {
 		"languages": ["En"]
 	},
-	"Red Dead Redemption (Europe) (En,Fr,De,Es,It)": {
+	"Red Dead Redemption (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Red Dead Redemption (Japan)": {
@@ -10404,7 +10600,7 @@
 	"Red Dead Redemption - Game of the Year Edition (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Red Dead Redemption - Game of the Year Edition (USA) (En,Fr,De,Es,It)": {
+	"Red Dead Redemption - Game of the Year Edition (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Red Dead Redemption - Undead Nightmare (Europe) (En,Fr,De,Es,It)": {
@@ -10414,7 +10610,7 @@
 		"languages": [],
 		"localName": "レッド・デッド・リデンプション　アンデッド・ナイトメア"
 	},
-	"Red Dead Redemption - Undead Nightmare (USA) (En,Fr,De,Es,It)": {
+	"Red Dead Redemption - Undead Nightmare (USA, Canada) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Red Faction - Armageddon (Europe) (En,Fr,De,Es,It) (Beta) (2011-03-24)": {
@@ -10428,7 +10624,8 @@
 		"localName": "レッドファクション：アルマゲドン"
 	},
 	"Red Faction - Armageddon (USA, Korea) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "레드팩션 아마겟돈"
 	},
 	"Red Faction - Guerrilla (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -10447,7 +10644,8 @@
 		"languages": ["En"]
 	},
 	"Red Faction - Guerrilla (USA, Korea) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "레드팩션 - 게릴라"
 	},
 	"Red Seeds Profile (Japan, Asia)": {
 		"languages": ["Ja"],
@@ -10457,7 +10655,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru", "Zh"]
 	},
 	"Remember Me (USA, Korea) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "리멤버 미"
 	},
 	"Remember Me (World) (Beta) (2013-03-20)": {
 		"languages": []
@@ -10473,21 +10672,24 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Resident Evil - Operation Raccoon City (USA, Asia) (En,Fr,De,Es,It,Nl,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"],
+		"localName": "바이오하자드 오퍼레이션 라쿤시티"
 	},
 	"Resident Evil - Revelations (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pl", "Pt", "Ru"]
 	},
 	"Resident Evil - Revelations (USA, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pl", "Pt", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Nl", "Pl", "Pt", "Ru"],
+		"localName": "바이오하자드 레벌레이션스 언베일드 에디션"
 	},
 	"Resident Evil - Revelations 2 (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
 	},
-	"Resident Evil - Revelations 2 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"]
+	"Resident Evil - Revelations 2 (USA, Korea) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Pl", "Pt", "Ru", "Zh"],
+		"localName": "바이오하자드 레벌레이션스 2"
 	},
-	"Resident Evil 5 (Asia) (En,Ja,Fr,De,Es,It)": {
+	"Resident Evil 5 (Asia, Korea) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
 		"localName": "바이오하자드 5"
 	},
@@ -10496,6 +10698,9 @@
 	},
 	"Resident Evil 5 (USA) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+	},
+	"Resident Evil 5 - Gold Edition (Asia)": {
+		"languages": []
 	},
 	"Resident Evil 5 - Gold Edition (Europe) (En,Ja,Fr,De,Es,It) (v01.01)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
@@ -10507,7 +10712,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Resident Evil 5 - Gold Edition (USA, Asia) (En,Ja,Fr,De,Es,It) (v01.01)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
+		"localName": "바이오하자드 5 골드 에디션"
 	},
 	"Resident Evil 6 (Europe, Australia) (En,Fr,De,Es,It,Pt,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"]
@@ -10516,7 +10722,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"]
 	},
 	"Resident Evil 6 (USA, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Pt", "Ru"],
+		"localName": "바이오하자드 6"
 	},
 	"Resistance - Fall of Man (Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko", "Nl", "Pt"]
@@ -10534,7 +10741,7 @@
 	"Resistance 2 (Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pt", "Sv"]
 	},
-	"Resistance 2 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)": {
+	"Resistance 2 (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Ja", "Ko", "Nl", "No", "Pt", "Sv"]
 	},
 	"Resistance 2 (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)": {
@@ -10653,6 +10860,10 @@
 	"Risen 3 - Titan Lords (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
+	"River City Super Sports Challenge - All Stars Special (Asia)": {
+		"languages": [],
+		"localName": "River City Super Sports Challenge ~All Stars Special~"
+	},
 	"Robert Ludlum's Das Bourne Komplott (Germany) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
@@ -10731,7 +10942,7 @@
 	"Rocksmith (USA) (En,Fr,Es) (Guitar and Bass)": {
 		"languages": ["En", "Es", "Fr"]
 	},
-	"Rocksmith - All-New 2014 Edition (Europe) (En,Fr,De,Es,It)": {
+	"Rocksmith - All-New 2014 Edition (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Rocksmith - All-New 2014 Edition (USA) (En,Fr,De,Es,It)": {
@@ -10770,13 +10981,16 @@
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Rugby Challenge (Australia, New Zealand) (En,Fr,Es,It) (v01.01)": {
-		"languages": ["En", "Es", "Fr", "It"]
+		"languages": ["En", "Es", "Fr", "It"],
+		"localName": "All Blacks Rugby Challenge"
 	},
 	"Rugby Challenge (Europe) (En,Fr,Es,It) (v02.00)": {
-		"languages": ["En", "Es", "Fr", "It"]
+		"languages": ["En", "Es", "Fr", "It"],
+		"localName": "Jonah Lomu Rugby Challenge"
 	},
 	"Rugby Challenge 2 (Europe, Australia) (En,Fr,Es,It)": {
-		"languages": ["En", "Es", "Fr", "It"]
+		"languages": ["En", "Es", "Fr", "It"],
+		"localName": "Rugby Challenge 2 - The Lions Tour Edition"
 	},
 	"Rugby Challenge 3 (Europe) (En,Fr,Es,It)": {
 		"languages": ["En", "Es", "Fr", "It"]
@@ -10826,11 +11040,11 @@
 		"localName": "龍が如く　オブ　ジ　エンド"
 	},
 	"Ryuu ga Gotoku 0 - Chikai no Basho (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "龍が如く０　誓いの場所"
 	},
 	"Ryuu ga Gotoku 1 & 2 HD Edition (Japan, Asia)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "龍が如く　１＆２　ＨＤ　ＥＤＩＴＩＯＮ"
 	},
 	"Ryuu ga Gotoku 3 (Japan) (PlayStation 3 the Best)": {
@@ -10867,7 +11081,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"SBK 09 - Superbike World Championship (USA) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "SBK - Superbike World Championship"
 	},
 	"SBK 2011 - FIM Superbike World Championship (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -10913,8 +11128,8 @@
 	"SOCOM 4 - U.S. Navy SEALs (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"SSX (Asia)": {
-		"languages": []
+	"SSX (Asia, Korea) (En,Fr,Es)": {
+		"languages": ["En", "Es", "Fr"]
 	},
 	"SSX (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -11030,6 +11245,9 @@
 	"Saints Row - The Third - The Full Package (USA) (En,Fr,De,Es,It,Nl,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl", "Pl", "Ru"]
 	},
+	"Saints Row 2 (Czechia)": {
+		"languages": ["Cs"]
+	},
 	"Saints Row 2 (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "Sv"]
 	},
@@ -11056,7 +11274,7 @@
 	"Saints Row IV (Australia)": {
 		"languages": ["En"]
 	},
-	"Saints Row IV (Europe, Asia) (En,Fr,De,Es,It)": {
+	"Saints Row IV (Europe, Korea) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"],
 		"localName": "세인츠 로우 IV"
 	},
@@ -11101,11 +11319,11 @@
 		"languages": ["Ja"],
 		"localName": "侍道４　Ｐｌｕｓ＋"
 	},
-	"Sangoku-hime - Senkou no Taika - Akatsuki no Haryuu (Japan)": {
+	"Sangoku Hime - Senkou no Taika - Akatsuki no Haryuu (Japan)": {
 		"languages": [],
 		"localName": "三極姫　～戦煌の大火・暁の覇龍～"
 	},
-	"Sangoku-hime 2 - Kouki Houkou - Mezameshi Taiga (Japan)": {
+	"Sangoku Hime 2 - Kouki Houkou - Mezameshi Taiga (Japan)": {
 		"languages": [],
 		"localName": "三極姫２　～皇旗咆哮・覚醒めし大牙～"
 	},
@@ -11146,12 +11364,15 @@
 	"Scene It Bright Lights! Big Screen! (Europe)": {
 		"languages": ["En"]
 	},
+	"Scene It Bright Lights! Big Screen! (Europe) (Beta) (2009-10-02)": {
+		"languages": []
+	},
 	"Scene It Bright Lights! Big Screen! (USA)": {
 		"languages": ["En"]
 	},
 	"Scene It Ciak! Si Gira! (Italy)": {
 		"languages": ["It"],
-		"localName": "Scene It- Ciak! Si Gira! Nuovissime domande e curiosità sul mondo del cinema"
+		"localName": "Scene It? Ciak! Si Gira! Nuovissime domande e curiosità sul mondo del cinema"
 	},
 	"Scene It Estrellas en la Pantalla Gigante (Spain)": {
 		"languages": ["Es"]
@@ -11171,7 +11392,7 @@
 	"Section 8 - Prejudice (World) (Beta) (2010-07-08)": {
 		"languages": ["En"]
 	},
-	"Sega Mega Drive Ultimate Collection (Europe) (En,Fr,De,Es,It)": {
+	"Sega Mega Drive Ultimate Collection (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Sega Rally (Europe) (En,Ja,Fr,De,Es,It,Ru)": {
@@ -11231,6 +11452,14 @@
 		"languages": ["Ja"],
 		"localName": "戦国ＢＡＳＡＲＡ　ＨＤコレクション"
 	},
+	"Sengoku Hime 3 - Tenka o Kirisaku Hikari to Kage (Japan)": {
+		"languages": [],
+		"localName": "戦極姫３　～天下を切り裂く光と影～"
+	},
+	"Sengoku Hime 4 - Souhahyakkei, Hana Mamoru Chikai (Japan)": {
+		"languages": [],
+		"localName": "戦極姫４　～争覇百計、花守る誓い～"
+	},
 	"Sengoku Musou - Sanada Maru (Japan)": {
 		"languages": [],
 		"localName": "戦国無双　真田丸"
@@ -11259,14 +11488,6 @@
 		"languages": [],
 		"localName": "戦国無双４　Ⅱ"
 	},
-	"Sengoku-hime 3 - Tenka o Kirisaku Hikari to Kage (Japan)": {
-		"languages": [],
-		"localName": "戦極姫３　～天下を切り裂く光と影～"
-	},
-	"Sengoku-hime 4 - Souhahyakkei, Hana Mamoru Chikai (Japan)": {
-		"languages": [],
-		"localName": "戦極姫４　～争覇百計、花守る誓い～"
-	},
 	"Sengoku-hime 5 - Senka Tatsu Haou no Keifu (Japan)": {
 		"languages": [],
 		"localName": "戦国姫５　～戦禍断つ覇王の系譜～"
@@ -11293,7 +11514,7 @@
 		"languages": ["En"]
 	},
 	"Shallie no Atelier - Tasogare no Umi no Renkinjutsushi (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "シャリーのアトリエ　～黄昏の海の錬金術士～"
 	},
 	"Sharin no Kuni, Himawari no Shoujo (Japan)": {
@@ -11350,7 +11571,7 @@
 	"Shift 2 - Unleashed (Europe) (En,Fr,De,Es,It,Pl,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Pl", "Ru"]
 	},
-	"Shift 2 - Unleashed (USA) (En,Fr,Es)": {
+	"Shift 2 - Unleashed (USA, Canada) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Shin Gundam Musou (Asia)": {
@@ -11477,7 +11698,7 @@
 		"languages": [],
 		"localName": "真・三國無双　Ｏｎｌｉｎｅ　～蒼天乱舞～"
 	},
-	"Shin Sangoku Musou Online - Souten Ranbu - 4 Shuunen Kinen Pack (Japan)": {
+	"Shin Sangoku Musou Online - Souten Ranbu - 4-shuunen Kinen Pack (Japan)": {
 		"languages": [],
 		"localName": "真・三國無双　Ｏｎｌｉｎｅ　～蒼天乱舞～　４周年記念パック"
 	},
@@ -11533,7 +11754,7 @@
 		"languages": ["Ja"],
 		"localName": "ＳＨＯＲＴ　ＰＥＡＣＥ　月極蘭子のいちばん長い日"
 	},
-	"Shutsugeki!! Otome-tachi no Senjou 2 - Yuukoku o Kakeru Koujo no Tsubasa (Japan)": {
+	"Shutsugeki!! Otometachi no Senjou 2 - Yuukoku o Kakeru Koujo no Tsubasa (Japan)": {
 		"languages": [],
 		"localName": "出撃‼乙女たちの戦場２　～憂国を翔ける皇女のツバサ～"
 	},
@@ -11682,7 +11903,7 @@
 	"SingStar Danske Hits (Denmark) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
-	"SingStar Die Eiskoenigin - Voellig unverfroren (Germany) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)": {
+	"SingStar Die Eiskonigin - Vollig unverfroren (Germany) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"]
 	},
 	"SingStar Frozen - El Reino del Hielo (Spain) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)": {
@@ -11727,7 +11948,7 @@
 	"SingStar Kent (Scandinavia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Sv"]
 	},
-	"SingStar Latino (USA) (En,Es,Pt)": {
+	"SingStar Latino (USA, Latin America) (En,Es,Pt)": {
 		"languages": ["En", "Es", "Pt"]
 	},
 	"SingStar Made in Germany (Germany) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
@@ -11743,6 +11964,9 @@
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
 	"SingStar MegaHits (Spain) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)": {
+		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"]
+	},
+	"SingStar Mistrzowska Impreza (Poland) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"]
 	},
 	"SingStar Morangos com Acucar (Portugal) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
@@ -11817,10 +12041,10 @@
 	"SingStar SuomiSuosikit (Finland) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"]
 	},
-	"SingStar Svenska Stjaernor (Sweden) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru) (v01.00)": {
+	"SingStar Svenska Stjarnor (Sweden) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru) (v01.00)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"]
 	},
-	"SingStar Svenska Stjaernor (Sweden) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru) (v02.00)": {
+	"SingStar Svenska Stjarnor (Sweden) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru) (v02.00)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"]
 	},
 	"SingStar Take That (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
@@ -11839,14 +12063,10 @@
 	"SingStar Ultimate Party (Germany) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"]
 	},
-	"SingStar Ultimate Party (Poland) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)": {
-		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"],
-		"localName": "SingStar Mistrzowska Impreza"
-	},
 	"SingStar Vasco (Italy) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv"]
 	},
-	"SingStar Vol. 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)": {
+	"SingStar Vol. 2 (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Sv"]
 	},
 	"SingStar Vol. 2 (Germany) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)": {
@@ -11884,7 +12104,8 @@
 		"localName": "シンギュラリティ"
 	},
 	"Singularity (USA, Korea) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "싱귤래리티"
 	},
 	"Siren - Blood Curse (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -12019,6 +12240,9 @@
 	"Sly Cooper - Thieves in Time (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Cs,Tr)": {
 		"languages": ["Cs", "Da", "De", "El", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"]
 	},
+	"Sly Cooper - Thieves in Time (Korea) (En,Fr,Es,Pt)": {
+		"languages": ["En", "Es", "Fr", "Pt"]
+	},
 	"Sly Cooper - Thieves in Time (UK)": {
 		"languages": ["En"]
 	},
@@ -12028,6 +12252,10 @@
 	"Sly Cooper Collection (Japan)": {
 		"languages": ["Ja"],
 		"localName": "スライ・クーパー　コレクション"
+	},
+	"Sly Cooper Collection (Korea)": {
+		"languages": ["Ko"],
+		"localName": "슬라이 쿠퍼 컬렉션"
 	},
 	"Sly Trilogy, The (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)": {
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Sv"]
@@ -12104,7 +12332,7 @@
 	"Soldier of Fortune - Payback (USA)": {
 		"languages": ["En"]
 	},
-	"Sonic & All-Stars Racing Transformed (Europe) (En,Fr,De,Es,It)": {
+	"Sonic & All-Stars Racing Transformed (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Sonic & All-Stars Racing Transformed (Japan)": {
@@ -12114,16 +12342,16 @@
 	"Sonic & All-Stars Racing Transformed (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Sonic & Sega All-Stars Racing (Europe) (En,Fr,De,Es,It)": {
+	"Sonic & Sega All-Stars Racing (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"Sonic & Sega All-Stars Racing (USA) (En,Fr,Es)": {
+	"Sonic & Sega All-Stars Racing (USA, Asia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Sonic Generations (Europe) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Sonic Generations (USA) (En,Ja,Fr,De,Es,It)": {
+	"Sonic Generations (USA, Asia) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Sonic Generations - Shiro no Jikuu (Japan)": {
@@ -12134,7 +12362,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Sonic Unleashed (USA, Asia) (En,Ja,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
+		"localName": "소닉 언리쉬드"
 	},
 	"Sonic World Adventure (Japan) (En,Ja)": {
 		"languages": ["En", "Ja"],
@@ -12188,7 +12417,7 @@
 	"Soulcalibur IV (USA) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
-	"Soulcalibur V (Europe) (En,Ja,Fr,De,Es,It,Ru)": {
+	"Soulcalibur V (Europe, Australia) (En,Ja,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ru"]
 	},
 	"Soulcalibur V (Japan)": {
@@ -12249,7 +12478,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Spider-Man - Web of Shadows (USA, Korea) (En,Fr)": {
-		"languages": ["En", "Fr"]
+		"languages": ["En", "Fr"],
+		"localName": "스파이더 맨 - 웹 오브 쉐도우"
 	},
 	"Spider-Man 3 (Europe)": {
 		"languages": ["En"]
@@ -12359,7 +12589,8 @@
 		"localName": "スターオーシャン５　Ｉｎｔｅｇｒｉｔｙ　ａｎｄ　Ｆａｉｔｈｌｅｓｓｎｅｓｓ"
 	},
 	"Star Ocean - The Last Hope International (World) (En,Ja,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
+		"localName": "スターオーシャン４　－ＴＨＥ　ＬＡＳＴ　ＨＯＰＥ－　ＩＮＴＥＲＮＡＴＩＯＮＡＬ"
 	},
 	"Star Trek (Europe) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
@@ -12411,8 +12642,8 @@
 	"Starhawk (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Start the Party! (Asia)": {
-		"languages": [],
+	"Start the Party! (Asia) (En,Zh)": {
+		"languages": ["En", "Zh"],
 		"localName": "스탓 더 파티!"
 	},
 	"Start the Party! (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)": {
@@ -12424,9 +12655,8 @@
 	"Start the Party! (USA) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
-	"Start the Party! Parti Baslasin! (Turkey) (En,Tr)": {
-		"languages": ["En", "Tr"],
-		"localName": "Start the Party! Parti Başlasın!"
+	"Start the Party! Parti Baslasın! (Turkey) (En,Tr)": {
+		"languages": ["En", "Tr"]
 	},
 	"Start the Party! Save the World (Europe) (Beta) (2011-09-21)": {
 		"languages": []
@@ -12471,15 +12701,16 @@
 	"Stormrise (USA) (En,Fr,Es,It)": {
 		"languages": ["En", "Es", "Fr", "It"]
 	},
-	"Street Fighter IV (Europe) (En,Fr,De,Es,It)": {
+	"Street Fighter IV (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Street Fighter IV (Japan)": {
 		"languages": [],
 		"localName": "ストリートファイターⅣ"
 	},
-	"Street Fighter IV (USA, Korea) (En,Ja,Fr,De,Es,It,Ko)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko"]
+	"Street Fighter IV (USA, Asia) (En,Ja,Fr,De,Es,It,Ko)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko"],
+		"localName": "스트리트파이터 IV"
 	},
 	"Street Fighter X Tekken (Europe) (En,Fr,De,Es,It,Ru)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ru"]
@@ -12609,7 +12840,7 @@
 		"localName": "涼宮ハルヒの追想"
 	},
 	"Suzumiya Haruhi no Tsuisou (Japan) (Nagato Yuki no Otoshimono Box)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "涼宮ハルヒの追想"
 	},
 	"Sword Art Online - Lost Song (Asia)": {
@@ -12635,7 +12866,7 @@
 	"TNA Impact! Total Nonstop Action Wrestling (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"TNA Impact! Total Nonstop Action Wrestling (USA) (En,Fr)": {
+	"TNA Impact! Total Nonstop Action Wrestling (USA, Canada) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
 	"TV Superstar (Japan)": {
@@ -12668,8 +12899,8 @@
 	"Tales of Graces f (Europe) (En,Fr,De)": {
 		"languages": ["De", "En", "Fr"]
 	},
-	"Tales of Graces f (Japan)": {
-		"languages": [],
+	"Tales of Graces f (Japan, Korea)": {
+		"languages": ["Ja"],
 		"localName": "テイルズ オブ グレイセス エフ"
 	},
 	"Tales of Graces f (USA)": {
@@ -12685,14 +12916,14 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Tales of Symphonia Unisonant Pack (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "テイルズ　オブ　シンフォニア　ユニゾナントパック"
 	},
 	"Tales of Vesperia (Japan, Asia)": {
 		"languages": ["Ja"],
 		"localName": "テイルズ　オブ　ヴェスペリア"
 	},
-	"Tales of Xillia (Europe) (En,Fr,De,Es,It)": {
+	"Tales of Xillia (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Tales of Xillia (Japan, Asia)": {
@@ -12730,7 +12961,7 @@
 		"localName": "ティアーズ・トゥ・ティアラ　花冠の大地"
 	},
 	"Tears to Tiara - Kakan no Daichi (Japan) (Aquaprice 2800)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "ティアーズ・トゥ・ティアラ　花冠の大地"
 	},
 	"Tears to Tiara Gaiden - Avalon no Nazo (Japan)": {
@@ -12879,6 +13110,9 @@
 	"Tiger Woods PGA Tour 07 (USA)": {
 		"languages": ["En"]
 	},
+	"Tiger Woods PGA Tour 08 (Asia)": {
+		"languages": []
+	},
 	"Tiger Woods PGA Tour 08 (Europe)": {
 		"languages": ["En"]
 	},
@@ -12915,21 +13149,25 @@
 		"languages": ["En"]
 	},
 	"Tiger Woods PGA Tour 12 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Tiger Woods PGA Tour 12 - Masters"
 	},
 	"Tiger Woods PGA Tour 12 (Europe) (Collector's Edition)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Tiger Woods PGA Tour 12 - Masters"
 	},
 	"Tiger Woods PGA Tour 12 (USA)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Tiger Woods PGA Tour 12 - Masters"
 	},
 	"Tiger Woods PGA Tour 12 (USA) (Collector's Edition)": {
-		"languages": ["En"]
-	},
-	"Tiger Woods PGA Tour 13 (Europe)": {
-		"languages": ["En"]
+		"languages": ["En"],
+		"localName": "Tiger Woods PGA Tour 12 - Masters"
 	},
 	"Tiger Woods PGA Tour 13 (Europe) (Masters Collector's Edition)": {
+		"languages": ["En"]
+	},
+	"Tiger Woods PGA Tour 13 (Europe, Australia)": {
 		"languages": ["En"]
 	},
 	"Tiger Woods PGA Tour 13 (USA)": {
@@ -12954,7 +13192,8 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Time Crisis - Razing Storm (USA, Asia) (En,Ja,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"],
+		"localName": "타임 크라이시스 레이징 스톰"
 	},
 	"Time Crisis 4 (Europe, Australia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -12963,8 +13202,9 @@
 		"languages": ["Ja"],
 		"localName": "タイムクライシス４"
 	},
-	"Time Crisis 4 (USA)": {
-		"languages": ["En"]
+	"Time Crisis 4 (USA, Asia)": {
+		"languages": ["En"],
+		"localName": "타임 크라이시스 4"
 	},
 	"Time Leap (Japan)": {
 		"languages": ["Ja"],
@@ -13000,7 +13240,8 @@
 		"languages": ["Ko", "Zh"]
 	},
 	"Tokyo Jungle (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "トーキョージャングル"
 	},
 	"Tokyo Twilight Ghost Hunters (Europe)": {
 		"languages": ["En"]
@@ -13043,7 +13284,7 @@
 	"Tom Clancy's Ghost Recon - Future Soldier (Europe) (En,Pl,Ru)": {
 		"languages": ["En", "Pl", "Ru"]
 	},
-	"Tom Clancy's Ghost Recon - Future Soldier (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)": {
+	"Tom Clancy's Ghost Recon - Future Soldier (Europe, Korea) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
 	},
 	"Tom Clancy's Ghost Recon - Future Soldier (Japan)": {
@@ -13057,7 +13298,8 @@
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
 	},
 	"Tom Clancy's Ghost Recon Double Pack (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"]
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl", "No", "Pt", "Sv"],
+		"localName": "Tom Clancy's Ghost Recon - Future Soldier / Tom Clancy's Ghost Recon - Advanced Warfighter 2"
 	},
 	"Tom Clancy's H.A.W.X (Europe) (Demo)": {
 		"languages": []
@@ -13085,7 +13327,7 @@
 	"Tom Clancy's H.A.W.X. 2 (UK)": {
 		"languages": ["En"]
 	},
-	"Tom Clancy's H.A.W.X. 2 (USA)": {
+	"Tom Clancy's H.A.W.X. 2 (USA, Asia)": {
 		"languages": []
 	},
 	"Tom Clancy's Rainbow Six - Vegas (Europe) (En,Fr,De,Es,It)": {
@@ -13120,7 +13362,8 @@
 		"localName": "レインボーシックス　ベガス２"
 	},
 	"Tom Clancy's Rainbow Six - Vegas 2 (USA, Asia) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "레인보우 식스 - 베가스 2"
 	},
 	"Tom Clancy's Rainbow Six - Vegas 2 - Complete Edition (Europe) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
@@ -13160,9 +13403,10 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Tom Clancy's Splinter Cell Trilogy (USA, Korea) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "톰 클랜시의 스플린터 셀 트릴로지"
 	},
-	"Tomb Raider (Asia) (En,Zh,Ko)": {
+	"Tomb Raider (Asia, Korea) (En,Zh,Ko)": {
 		"languages": ["En", "Ko", "Zh"]
 	},
 	"Tomb Raider (Europe) (En,Ar)": {
@@ -13192,13 +13436,16 @@
 		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Tomb Raider - Underworld (USA, Asia) (En,Fr,De,Es,It,Nl) (FW2.42)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "툼레이더 - 언더월드"
 	},
-	"Tomb Raider Trilogy, The (Europe) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+	"Tomb Raider Trilogy, The (Europe, Korea) (En,Fr,De,Es,It,Nl)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "툼레이더 트릴로지"
 	},
 	"Tomb Raider Trilogy, The (USA) (En,Fr,De,Es,It,Nl)": {
-		"languages": ["De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Tomb Raider - Trilogy"
 	},
 	"Tomoyo After - It's a Wonderful Life - CS Edition (Japan)": {
 		"languages": [],
@@ -13316,7 +13563,8 @@
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
 	},
 	"Tour de France, Le (Europe) (En,Fr,De,Es,It,Nl,Da)": {
-		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
+		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"],
+		"localName": "Le Tour de France 2011"
 	},
 	"Tour de France, Le - Season 2015 (Europe) (En,Fr,De,Es,It,Nl,Da)": {
 		"languages": ["Da", "De", "En", "Es", "Fr", "It", "Nl"]
@@ -13532,7 +13780,7 @@
 	"UFC Undisputed 3 (Japan)": {
 		"languages": []
 	},
-	"UFC Undisputed 3 (USA) (En,Fr,Es,Pt)": {
+	"UFC Undisputed 3 (USA, Asia) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Ukiyo no Shishi (Japan)": {
@@ -13553,6 +13801,9 @@
 	},
 	"Ultimate Battle of the Sexes, The - Quiz & Play! (Europe) (En,Fr,De,It,Nl)": {
 		"languages": ["De", "En", "Fr", "It", "Nl"]
+	},
+	"Ultimate Marvel vs. Capcom 3 (Asia) (En,Ja,Fr,De,Es,It)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
 	},
 	"Ultimate Marvel vs. Capcom 3 (Europe) (En,Ja,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja"]
@@ -13579,15 +13830,15 @@
 	"Ultra Street Fighter IV (Europe) (En,Ja,Fr,De,Es,It,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko"]
 	},
-	"Ultra Street Fighter IV (Japan)": {
-		"languages": [],
+	"Ultra Street Fighter IV (Japan) (En,Ja,Fr,De,Es,It,Ko)": {
+		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko"],
 		"localName": "ウルトラストリートファイターⅣ"
 	},
 	"Ultra Street Fighter IV (USA, Asia) (En,Ja,Fr,De,Es,It,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ja", "Ko"]
 	},
 	"Umineko no Naku Koro ni - Majo to Suiri no Rondo (Japan)": {
-		"languages": [],
+		"languages": ["Ja"],
 		"localName": "うみねこのなく頃に　～魔女と推理の輪舞曲～"
 	},
 	"Umineko no Naku Koro ni Chiru - Shinjitsu to Gensou no Yasoukyoku (Japan)": {
@@ -13640,7 +13891,7 @@
 		"languages": ["En", "Ko", "Zh"],
 		"localName": "Uncharted 3 - 황금사막의 아틀란티스"
 	},
-	"Uncharted 3 - Drake's Deception (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Cs,Tr)": {
+	"Uncharted 3 - Drake's Deception (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Cs,Tr)": {
 		"languages": ["Cs", "Da", "De", "El", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pl", "Pt", "Ru", "Sv", "Tr"]
 	},
 	"Uncharted 3 - Drake's Deception (UK)": {
@@ -13659,7 +13910,7 @@
 	"Uncharted 3 - Drake's Deception - Game of the Year Edition (UK)": {
 		"languages": ["En"]
 	},
-	"Uncharted 3 - Drake's Deception - Game of the Year Edition (USA) (En,Fr,Es,Pt)": {
+	"Uncharted 3 - Drake's Deception - Game of the Year Edition (USA, Canada) (En,Fr,Es,Pt)": {
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Under Defeat HD (Japan)": {
@@ -14009,7 +14260,7 @@
 	},
 	"Walking Dead, The - Survival Instinct (Russia)": {
 		"languages": ["Ru"],
-		"localName": "The Walking Dead - Инстинкт выживания"
+		"localName": "Walking Dead, The - Инстинкт выживания"
 	},
 	"Walking Dead, The - Survival Instinct (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
@@ -14060,7 +14311,7 @@
 	"Warhawk (Korea)": {
 		"languages": []
 	},
-	"Warhawk (USA)": {
+	"Warhawk (USA, Canada)": {
 		"languages": ["En"]
 	},
 	"Warriors - Legends of Troy (Europe) (En,Fr,De,Es,It)": {
@@ -14069,7 +14320,7 @@
 	"Warriors - Legends of Troy (USA) (En,Fr)": {
 		"languages": ["En", "Fr"]
 	},
-	"Warriors Orochi 3 (Europe, Australia)": {
+	"Warriors Orochi 3 (Europe, Asia)": {
 		"languages": ["En"]
 	},
 	"Watch Dogs (Japan, Asia) (En,Ja,Zh,Ko)": {
@@ -14110,16 +14361,20 @@
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"Wet (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "WET"
 	},
 	"Wet (Germany) (En,De)": {
-		"languages": ["De", "En"]
+		"languages": ["De", "En"],
+		"localName": "WET"
 	},
 	"Wet (Japan)": {
-		"languages": ["Ja"]
+		"languages": ["Ja"],
+		"localName": "ＷＥＴ"
 	},
 	"Wet (USA, Korea) (En,Fr,Es)": {
-		"languages": ["En", "Es", "Fr"]
+		"languages": ["En", "Es", "Fr"],
+		"localName": "WET"
 	},
 	"Wheel of Fortune (USA)": {
 		"languages": ["En"]
@@ -14251,11 +14506,17 @@
 		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"],
 		"localName": "WipEout HD"
 	},
+	"Wipeout HD - Leipzig Games Convention Demo (Europe) (Beta) (2007-10-02)": {
+		"languages": ["En"],
+		"localName": "WipEout HD"
+	},
 	"Wipeout HD Fury (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)": {
-		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"]
+		"languages": ["Da", "De", "En", "Es", "Fi", "Fr", "It", "Nl", "No", "Pt", "Ru", "Sv"],
+		"localName": "WipEout HD Fury"
 	},
 	"Wipeout HD Fury (Korea) (Zh,Ko)": {
-		"languages": ["Ko", "Zh"]
+		"languages": ["Ko", "Zh"],
+		"localName": "WipEout HD Fury"
 	},
 	"Witch and the Hundred Knight, The (Europe)": {
 		"languages": ["En"]
@@ -14299,7 +14560,7 @@
 		"languages": ["Ja"],
 		"localName": "ウルフェンシュタイン：ザ　ニューオーダー"
 	},
-	"Wolfenstein - The New Order (USA) (En,Fr,Es)": {
+	"Wolfenstein - The New Order (USA, Asia) (En,Fr,Es)": {
 		"languages": ["En", "Es", "Fr"]
 	},
 	"Wonderbook - Book of Potions (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Cs,Hu)": {
@@ -14311,7 +14572,7 @@
 	"Wonderbook - Book of Spells (Europe) (Beta) (2012-09-25)": {
 		"languages": ["En"]
 	},
-	"Wonderbook - Book of Spells (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Hr,Cs,Hu,Tr,Ro,Bg)": {
+	"Wonderbook - Book of Spells (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Hr,Cs,Hu,Tr,Ro,Bg)": {
 		"languages": ["Bg", "Cs", "Da", "De", "El", "En", "Es", "Fi", "Fr", "Hr", "Hu", "It", "Nl", "No", "Pl", "Pt", "Ro", "Ru", "Sv", "Tr"]
 	},
 	"Wonderbook - Book of Spells (Japan)": {
@@ -14437,14 +14698,6 @@
 	"Worms Collection (USA) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
-	"X Edge (Japan, Asia)": {
-		"languages": ["Ja"],
-		"localName": "クロス・エッジ"
-	},
-	"X Edge (Korea)": {
-		"languages": ["Ko"],
-		"localName": "크로스 엣지"
-	},
 	"X Factor (France) (En,Fr,De,It,Nl)": {
 		"languages": ["De", "En", "Fr", "It", "Nl"]
 	},
@@ -14498,7 +14751,7 @@
 	"XCOM - Enemy Unknown (Europe, Australia) (En,Fr,De,Es,It,Ko)": {
 		"languages": ["De", "En", "Es", "Fr", "It", "Ko"]
 	},
-	"XCOM - Enemy Unknown (USA, Korea) (En,Fr,De,Es,It)": {
+	"XCOM - Enemy Unknown (USA, Asia) (En,Fr,De,Es,It)": {
 		"languages": ["De", "En", "Es", "Fr", "It"]
 	},
 	"XCOM - Enemy Within (Europe) (En,Fr,De,Es,It,Ko,Pl,Ru)": {
@@ -14589,7 +14842,8 @@
 		"languages": ["En", "Es", "Fr", "Pt"]
 	},
 	"Zumba Fitness (Europe) (En,Fr,De,Es,It)": {
-		"languages": ["De", "En", "Es", "Fr", "It"]
+		"languages": ["De", "En", "Es", "Fr", "It"],
+		"localName": "Zumba Fitness - Join the Party"
 	},
 	"Zumba Fitness (USA)": {
 		"languages": ["En"]
