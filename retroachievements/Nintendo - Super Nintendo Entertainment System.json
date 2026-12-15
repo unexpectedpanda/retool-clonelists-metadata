@@ -13,12 +13,6 @@
             "sha1": "b619576a51a3968e243028a830a455d40cf92e78"
         },
         {
-            "name": "46 Okunen Monogatari - Harukanaru Eden e (Japan)",
-            "crc": "B090235A",
-            "md5": "116b082005e47a83d3e87ff97c525530",
-            "sha1": "6a9c8fb28eb524fc26561f9e193380edab3a8a58"
-        },
-        {
             "name": "7th Saga, The (USA)",
             "crc": "B3ABDDE6",
             "md5": "a42772a0beaf71f9256a8e1998bfe6e3",
@@ -247,7 +241,7 @@
             "sha1": "4d20445c4c366edf98c62df944e60c52f5c88c5d"
         },
         {
-            "name": "Alien 3 (Europe) (Pt)",
+            "name": "Alien 3 (Europe) (Pt) (v1.0) (Unknown)",
             "crc": "6DE168F8",
             "md5": "fa334afb7485e478ee7471718f8def9b",
             "sha1": "e99ad56e1b293a5c8a35cfaacff607dc5b91a8d1"
@@ -265,7 +259,7 @@
             "sha1": "5b2e3d35cf450d507c75d4bcb173416f0240ade6"
         },
         {
-            "name": "Alien 3 (USA) (Ru)",
+            "name": "Alien 3 (USA) (Ru) (v1.0) (Unknown)",
             "crc": "F6C96C81",
             "md5": "01e6aa7e19f19f0fd48d378edf09d80d",
             "sha1": "830eb2e411bbfdcd2e51428b7d840fdc7bca0e8e"
@@ -283,7 +277,7 @@
             "sha1": "309f5d60f15c2af06ed30ef95112a8a287132ad5"
         },
         {
-            "name": "Alien vs. Predator (USA) (Pt)",
+            "name": "Alien vs. Predator (USA) (Pt) (v1.0) (Unknown)",
             "crc": "FCC1E34F",
             "md5": "5ab8ab43964decdfc2b15ecd41d50d2a",
             "sha1": "d7e2a85fbfaa9f5bf239f834f2915bcdae287bc5"
@@ -343,7 +337,7 @@
             "sha1": "edc84730448268ecf1271681bc789feef89eca38"
         },
         {
-            "name": "Animaniacs (USA) (Pt)",
+            "name": "Animaniacs (USA) (Pt) (v1.0) (Unknown)",
             "crc": "28581F41",
             "md5": "5201a8e19a029734e5f720bc7a5134e5",
             "sha1": "9fb3a77f6a2e5cb84cea6ee1742a7adef495d9b4"
@@ -461,6 +455,12 @@
             "crc": "F812B533",
             "md5": "699bbdffab13c41fa8d4a9b3c25d60e7",
             "sha1": "5ef7d869547a47cfb73402151330140a83ffed45"
+        },
+        {
+            "name": "B.O.B. (USA)",
+            "crc": "4F593C46",
+            "md5": "4691d08167f92779948f067d4b4a612f",
+            "sha1": "8b9efe5107285c776b24241a0a93f54f23a46e09"
         },
         {
             "name": "BS F-Zero Grand Prix 2 - Practice (Japan) (12-6)",
@@ -739,19 +739,25 @@
             "sha1": "29c0b3b20da445f715e1a8df489efc8e407ee7c1"
         },
         {
+            "name": "Battle Tycoon - Flash Hiders SFX (Japan) (Rev 1)",
+            "crc": "92AFAB02",
+            "md5": "3b9a0f6c862cd723760f75d845508a4a",
+            "sha1": "1959552f9f18335d9e1afb2c98763511fffd1be8"
+        },
+        {
             "name": "Battle Zeque Den (Japan)",
             "crc": "8CAC063C",
             "md5": "d3cdddc43e37bab6c458da3e4a6a8d92",
             "sha1": "fa4bcb5526ee40e3ffc37a28b8be0d51b7c387a5"
         },
         {
-            "name": "Battletoads & Double Dragon - The Ultimate Team (USA) (Fr)",
+            "name": "Battletoads & Double Dragon - The Ultimate Team (USA) (Fr) (v1.0) (Unknown)",
             "crc": "C8FBFB8F",
             "md5": "083e99faf0df636ddd6893670114852a",
             "sha1": "8982ec6b7262537ae5e87e13069022df8be3bcfb"
         },
         {
-            "name": "Battletoads & Double Dragon - The Ultimate Team (USA) (Pt)",
+            "name": "Battletoads & Double Dragon - The Ultimate Team (USA) (Pt) (v1.0) (Unknown)",
             "crc": "E8C6D4B3",
             "md5": "de0460f8deece08313ec509b6be192a9",
             "sha1": "89cd417f4e7a5783a3e53cfbf298d1d89ca73f55"
@@ -1309,34 +1315,16 @@
             "sha1": "e18a3b4c78c18de0f70eb479e434a39c0f177e1e"
         },
         {
-            "name": "Chrono Trigger (USA) (Pt)",
-            "crc": "7B3123D2",
-            "md5": "bc55726c265dfff1fa23b4996fd94437",
-            "sha1": "25a5803e887188f63241ee7652a07b44e5396078"
-        },
-        {
-            "name": "Chrono Trigger (USA) (Pt) (Lynx)",
+            "name": "Chrono Trigger (USA) (Pt) (v1.0) (Lynx)",
             "crc": "965B9A94",
             "md5": "d226d3c38d068cfcab552ce5b64b105c",
             "sha1": "e68d928d67dfb667d08791cb5dd76af026b6835d"
         },
         {
-            "name": "Chrono Trigger (USA) (Ru)",
-            "crc": "1E12E162",
-            "md5": "d555a230f7fdfaa2518de2edfe6ca726",
-            "sha1": "61c1e63371048fbc84b90c0ee872feb6f046753c"
-        },
-        {
-            "name": "Chrono Trigger (USA) (Ru) (Chief-NET)",
-            "crc": "55ADB65B",
-            "md5": "ba44e14be4455f016e077a66bf126d8c",
-            "sha1": "7f1e769b23a91895599b3834901f2c7d6d8ac284"
-        },
-        {
-            "name": "Chrono Trigger (USA) (Ru) (Leonis)",
-            "crc": "22ED1C28",
-            "md5": "0c249df34bdac1150de2f0db1ffa5569",
-            "sha1": "9cb37459f26ab62a98cfaf6ec8422a6d6c9976e4"
+            "name": "Chrono Trigger (USA) (Pt) (v1.0) (Unknown)",
+            "crc": "7B3123D2",
+            "md5": "bc55726c265dfff1fa23b4996fd94437",
+            "sha1": "25a5803e887188f63241ee7652a07b44e5396078"
         },
         {
             "name": "Chrono Trigger (USA) (Ru) (v0.817a) (Unknown)",
@@ -1345,10 +1333,34 @@
             "sha1": "93fbf4cf3ff9f90093fe82666b0605a8bded9c07"
         },
         {
+            "name": "Chrono Trigger (USA) (Ru) (v1.0) (Chief-NET)",
+            "crc": "55ADB65B",
+            "md5": "ba44e14be4455f016e077a66bf126d8c",
+            "sha1": "7f1e769b23a91895599b3834901f2c7d6d8ac284"
+        },
+        {
+            "name": "Chrono Trigger (USA) (Ru) (v1.0) (Leonis)",
+            "crc": "22ED1C28",
+            "md5": "0c249df34bdac1150de2f0db1ffa5569",
+            "sha1": "9cb37459f26ab62a98cfaf6ec8422a6d6c9976e4"
+        },
+        {
+            "name": "Chrono Trigger (USA) (Ru) (v1.0) (Unknown)",
+            "crc": "1E12E162",
+            "md5": "d555a230f7fdfaa2518de2edfe6ca726",
+            "sha1": "61c1e63371048fbc84b90c0ee872feb6f046753c"
+        },
+        {
             "name": "Chrono Trigger + (v2.1) (ThegreatBen)",
             "crc": "60D01C3A",
             "md5": "3c792c4686a682f96f28241358e36839",
             "sha1": "d6681a02da6c52293492ab3b747f2c699de84d00"
+        },
+        {
+            "name": "Chrono Trigger - Crimson Echoes (Final) (Kajar Laboratories)",
+            "crc": "10DA3AA1",
+            "md5": "058ef7bd49e9c5c38f2c527b41d8da78",
+            "sha1": "6518f435109f52462352f507325230435287587f"
         },
         {
             "name": "Chrono Trigger - Flames of Eternity (Final) (Giro, Cubear)",
@@ -1435,25 +1447,25 @@
             "sha1": "feb998d4e963a76a4dee6351edab894af431eeba"
         },
         {
-            "name": "Clock Tower (Japan) (En) (Aeon Genesis) (1.01)",
+            "name": "Clock Tower (Japan) (En) (v1.01) (Aeon Genesis)",
             "crc": "C484AFAB",
             "md5": "2fdc765967506940945084ea7f42ecaa",
             "sha1": "d21ec56f2d9d4796614aab457bfc5c4e340fdfac"
         },
         {
-            "name": "Clock Tower (Japan) (Es)",
+            "name": "Clock Tower (Japan) (Es) (v1.0) (Traducciones del Tio Victor)",
             "crc": "E5AD89DD",
             "md5": "064d244986c937a5c4a7aa1cc5496dfa",
             "sha1": "86a69782ae4960dbb7b1f818579cac4b78d44c05"
         },
         {
-            "name": "Clock Tower (Japan) (Pt) (1.0) (Denver,Nenhum)",
+            "name": "Clock Tower (Japan) (Pt) (v1.0) (Denver,Nenhum)",
             "crc": "E7389ADB",
             "md5": "35d5b20d4799698488f0c4ae978297b0",
             "sha1": "f0bdc2ac3e6f9673721e9e27142e3e5e187aff5e"
         },
         {
-            "name": "Clock Tower (Japan) (Ru) (Shedevr)",
+            "name": "Clock Tower (Japan) (Ru) (v1.0) (Shedevr)",
             "crc": "9042CC0D",
             "md5": "9247fd94e6909934c5de745c2f3dcb7a",
             "sha1": "b8351bfd4467b3f9248c5f57445aa3d79674207a"
@@ -1589,6 +1601,12 @@
             "crc": "6C0A0CB2",
             "md5": "4a8de110dbfb1da24b029684266f7926",
             "sha1": "3a0bbd23138adf5c2d0e0466a36f0786d277c861"
+        },
+        {
+            "name": "DKC - Forbidden Fruit (v1.0) (TheScarletDevil)",
+            "crc": "2BD8E70C",
+            "md5": "608e496053908eec45ab291b64c10f46",
+            "sha1": "322c26707239c054a9806ba2dbaaca4039e9bb43"
         },
         {
             "name": "DKC2 - Donkey Kong Country 2 Unveiled (En) (v8.1.2) (emptysys)",
@@ -1825,7 +1843,7 @@
             "sha1": "69d0f91bfd05837b44023e33a6699aa28fca19cb"
         },
         {
-            "name": "Donkey Kong Country 2 - Diddy's Kong Quest (USA) (Rev1) (Pt)",
+            "name": "Donkey Kong Country 2 - Diddy's Kong Quest (USA) (Rev1) (Pt) (v1.0) (Unknown)",
             "crc": "B1C406E8",
             "md5": "9d6a4985c77a132b0e8cdf57dcdf5d03",
             "sha1": "f11e06ef63166c0f156e020ce5fb6c0eabd8cd9a"
@@ -1909,7 +1927,7 @@
             "sha1": "f52ad7eae80ebd5d102adc554a7b1fbb76fff61b"
         },
         {
-            "name": "Dragon Ball Z - Hyper Dimension (Japan) (En)",
+            "name": "Dragon Ball Z - Hyper Dimension (Japan) (En) (v1.0) (Twilight Translations)",
             "crc": "971C9513",
             "md5": "13cb6c337b29254fdeae278bc2457234",
             "sha1": "8f13c3a71e7ad6122432cf2100e6ac86b9484e94"
@@ -1969,25 +1987,25 @@
             "sha1": "6b5725765ddde078350ec61221ddb9bb252066a7"
         },
         {
-            "name": "Dragon Ball Z - Super Saiya Densetsu (Japan) (Rev 1) (En) (DBZ Trans) (0.99)",
-            "crc": "C2298309",
-            "md5": "d8b9a9a2137274a1afd526aaa3fec28e",
-            "sha1": "d73d30558903ea4e9dc049bb77a5cc638d41b1ee"
-        },
-        {
-            "name": "Dragon Ball Z - Super Saiya Densetsu (Japan) (Rev 1) (En) (DBZ Trans) (1.0)",
-            "crc": "6112A05F",
-            "md5": "f303dd6272860a6f4097f2ee20a21e68",
-            "sha1": "03933849e03206a4af83a8341040421d6b3bc935"
-        },
-        {
             "name": "Dragon Ball Z - Super Saiya Densetsu (Japan) (Rev 1) (En) (Klepto Software) (1.02)",
             "crc": "3BB02A05",
             "md5": "108f87638369444ffc2d1c658f523651",
             "sha1": "252c1b3eaa1084dcde0aa8f7bad9caed726b53be"
         },
         {
-            "name": "Dragon Ball Z - Super Saiya Densetsu (Japan) (Rev 1) (Fr) (BessaB) (1.3)",
+            "name": "Dragon Ball Z - Super Saiya Densetsu (Japan) (Rev 1) (En) (v0.99) (DBZ Trans)",
+            "crc": "C2298309",
+            "md5": "d8b9a9a2137274a1afd526aaa3fec28e",
+            "sha1": "d73d30558903ea4e9dc049bb77a5cc638d41b1ee"
+        },
+        {
+            "name": "Dragon Ball Z - Super Saiya Densetsu (Japan) (Rev 1) (En) (v1.0) (DBZ Trans)",
+            "crc": "6112A05F",
+            "md5": "f303dd6272860a6f4097f2ee20a21e68",
+            "sha1": "03933849e03206a4af83a8341040421d6b3bc935"
+        },
+        {
+            "name": "Dragon Ball Z - Super Saiya Densetsu (Japan) (Rev 1) (Fr) (v1.3) (BessaB)",
             "crc": "F56CF10C",
             "md5": "7cdde25813be356d186b2e5d750a04b6",
             "sha1": "bdd20c5467e62b862c3ddcd1c17cb48459d643b8"
@@ -2041,16 +2059,16 @@
             "sha1": "1c47ed62c561d7965fe5dc2a03f4c37feb4a46b5"
         },
         {
-            "name": "Dragon Quest V - Tenkuu no Hanayome (Japan) (En) (DeJap) (2.01F)",
-            "crc": "6110A1A2",
-            "md5": "a1222de3d989fdafd3311f37d89cd025",
-            "sha1": "7eedeb5f8db90c4653cb3ad8c56440878dadfa62"
-        },
-        {
-            "name": "Dragon Quest V - Tenkuu no Hanayome (Japan) (En) (DeJap) (2.01F) (Alt)",
+            "name": "Dragon Quest V - Tenkuu no Hanayome (Japan) (En) (v2.01F - Alt) (DeJap)",
             "crc": "9400CB3C",
             "md5": "5651c58a1c87c42f6b91519969658a88",
             "sha1": "7eb872685fb1428aa81b2ae8eaa5d82db88c14e9"
+        },
+        {
+            "name": "Dragon Quest V - Tenkuu no Hanayome (Japan) (En) (v2.01F) (DeJap)",
+            "crc": "6110A1A2",
+            "md5": "a1222de3d989fdafd3311f37d89cd025",
+            "sha1": "7eedeb5f8db90c4653cb3ad8c56440878dadfa62"
         },
         {
             "name": "Dragon Quest VI - Maboroshi no Daichi (Japan)",
@@ -2653,6 +2671,12 @@
             "sha1": "778842c53700cf0ac7f2a549069d2c5256a74b02"
         },
         {
+            "name": "Final Fantasy IV - Namingway Edition (v2.05) (Rodimus Primal)",
+            "crc": "FB73F836",
+            "md5": "3fc38c304aa7c3b985d5b63a68a6a7d7",
+            "sha1": "402673cc458e6cd3c13f7c08c37042dd60412ef7"
+        },
+        {
             "name": "Final Fantasy IV - T-Edition (v1.4) (Tsushiy) (En) (v0.9) (Lazarus_DS,Kain Stryder)",
             "crc": "153A9698",
             "md5": "54ba840acbdc42f83529fa31aa86900b",
@@ -2767,6 +2791,18 @@
             "sha1": "250d2be22f2113c2bc0360675794730cfd9b0b4a"
         },
         {
+            "name": "Final Fantasy V (Japan) (En - GBA Script Port) (v1.16 - Bug Fix) (J121) + GBA Script Bigger Font (by xJ4cks & Gens & Roak)",
+            "crc": "70481425",
+            "md5": "57bae097cb512d40ad31aa339aadf689",
+            "sha1": "67099e77152a99082ffc4bf803e41985e47cbe70"
+        },
+        {
+            "name": "Final Fantasy V (Japan) (En - GBA Script Port) (v1.16) (J121) + GBA Script Bigger Font (by xJ4cks & Gens & Roak)",
+            "crc": "892A27E9",
+            "md5": "64f12380690be890784e0604b3cb83ee",
+            "sha1": "8aae9778c6ee1b177075e2c9b35791e7c4197fd6"
+        },
+        {
             "name": "Final Fantasy V (Japan) (En) (GBA Script Port) (J121) (1.16)",
             "crc": "21114F92",
             "md5": "4811b6be7fb2934c71342d66706d787e",
@@ -2809,7 +2845,7 @@
             "sha1": "a20d4a08afa094d1bd6aa487e5ae2f9590806237"
         },
         {
-            "name": "Final Fantasy V (Japan) (Pt)",
+            "name": "Final Fantasy V (Japan) (Pt) (v1.0) (Unknown)",
             "crc": "A03EF9B3",
             "md5": "08388e4f59ca8ec1ef2114f5e5b53e85",
             "sha1": "18ea044b48329f5c80563770ea1e7d5dd93b00bf"
@@ -2833,16 +2869,16 @@
             "sha1": "43bce4efd3857bf36310c3d91bae71e36b5eafbd"
         },
         {
-            "name": "Final Fantasy VI (TWUE) (v3.06a) (Rodimus Primal)",
-            "crc": "16FAEE25",
-            "md5": "cfb6a52d31d0bc37cc8543966248cb8f",
-            "sha1": "536519719bb524f1a7c04827c15c9fb2705c44cb"
+            "name": "Final Fantasy VI (TWUE) (v3.07) (Rodimus Primal)",
+            "crc": "9CBCC1F1",
+            "md5": "8f18c1a7cae6be8e6beb63e41edb0b24",
+            "sha1": "59f523afae84053bb38b7db28891ab77e16b222b"
         },
         {
-            "name": "Final Fantasy VI (TWUE, Bug Fixes, Updated Opera, Add Ons) (v3.06a) (Rodimus Primal)",
-            "crc": "84FD1698",
-            "md5": "11aa974b516f7013362cc9e5268b07f4",
-            "sha1": "3e8a7e48a95453617f04b816088ca872f66a50ec"
+            "name": "Final Fantasy VI (TWUE, Bug Fixes, Updated Opera, Add Ons) (v3.07) (Rodimus Primal)",
+            "crc": "53FA365C",
+            "md5": "af0d205817b4e53ff11481450ebf0e7d",
+            "sha1": "ee7b561831e6490229c81c11a8f5a8ce6d5c426c"
         },
         {
             "name": "Final Fantasy VI - A Soldier's Contingency (Flavor A) (v2.52) (Lightning Hawk)",
@@ -2969,6 +3005,30 @@
             "crc": "FA8A49A4",
             "md5": "506f08c8731da25e85d6e7035a518ebf",
             "sha1": "7726a4a5bfa0433171a7b6d39e757067235cef0d"
+        },
+        {
+            "name": "Final Fantasy VI - T-IC - Disc 1 (Ja) (v2.1.1) (Waterga)",
+            "crc": "1D6F0BF4",
+            "md5": "fc96a197ee960ffb2a8b18537c10871f",
+            "sha1": "8598a42b0d57aef8310e0f44cf963874fdc3417e"
+        },
+        {
+            "name": "Final Fantasy VI - T-IC - Disc 2 (Ja) (v2.1.1) (Waterga)",
+            "crc": "8F693CBB",
+            "md5": "8e1899b6a009f1cb0a0f54932b40200a",
+            "sha1": "f61703d8583e8ad691fcf8b92487913dde7bf3ee"
+        },
+        {
+            "name": "Final Fantasy VI - T-IC - Disc 3 (Ja) (v2.1.1) (Waterga)",
+            "crc": "82AA2540",
+            "md5": "5c5341a02dc0bbeef08c54f08f93c84c",
+            "sha1": "f52dc097ce2092fc51bbc1831cae5db2d09fe4af"
+        },
+        {
+            "name": "Final Fantasy VI - T-IC - Disc EX (Ja) (v2.1.1) (Waterga)",
+            "crc": "C70A644E",
+            "md5": "88a30743b828f6b3c0b2ce758f61a7e6",
+            "sha1": "57c862de6b1e48872bd9d78c170fe516619a71e0"
         },
         {
             "name": "Final Fantasy VI - The Eternal Crystals (v10.8.3) (MakouEyes)",
@@ -3103,25 +3163,25 @@
             "sha1": "7db4211d827c26d3ae938c6bb383d9427beedb75"
         },
         {
-            "name": "Fire Emblem - Thracia 776 (Japan) (En) (1.02) (LilManster)",
+            "name": "Fire Emblem - Thracia 776 (Japan) (En) (v1.02) (LilManster)",
             "crc": "DA73C54F",
             "md5": "89b5cfee41894d42b5067655b95d38d5",
             "sha1": "3e6ca9f02d08aa9d67ad0c049a25456f71f165a0"
         },
         {
-            "name": "Fire Emblem - Thracia 776 (Japan) (En) (1.04) (ProjectExile)",
-            "crc": "17F75FD7",
-            "md5": "eedd67fdd73a5f6d761da46b9421efdf",
-            "sha1": "1bb7267a4b291eb107e18c7b69bb8131ad387ddf"
-        },
-        {
-            "name": "Fire Emblem - Thracia 776 (Japan) (En) (Cirosan) (1.04) (Addendum) (Miacis) (1.07)",
+            "name": "Fire Emblem - Thracia 776 (Japan) (En) (v1.04) (Cirosan) (Addendum) (v1.07) (Miacis)",
             "crc": "CB7ACED0",
             "md5": "85e088d92b87ccb0c66fa80ebe2cee68",
             "sha1": "5421f722fbf77d280e20fd364e179b92b7214e82"
         },
         {
-            "name": "Fire Emblem - Thracia 776 (Japan) (Es)",
+            "name": "Fire Emblem - Thracia 776 (Japan) (En) (v1.04) (ProjectExile)",
+            "crc": "17F75FD7",
+            "md5": "eedd67fdd73a5f6d761da46b9421efdf",
+            "sha1": "1bb7267a4b291eb107e18c7b69bb8131ad387ddf"
+        },
+        {
+            "name": "Fire Emblem - Thracia 776 (Japan) (Es) (v1.0) (Unknown)",
             "crc": "94555A31",
             "md5": "eb8f14b6900a8dbb0599f6fd564efe07",
             "sha1": "bc7815352bc0e32cd1dba7519f42df7011957fcb"
@@ -3163,7 +3223,7 @@
             "sha1": "7b989ee15428d6683d43f9ac12de6f75b5b41ffc"
         },
         {
-            "name": "Flashback (Europe) (Pt)",
+            "name": "Flashback (Europe) (Pt) (v1.0) (Unknown)",
             "crc": "BC7DEE60",
             "md5": "eafff0f54743068e70648efdbc40a6dc",
             "sha1": "269d81a0342c9ba302586787292189afc80c1a58"
@@ -3191,12 +3251,6 @@
             "crc": "594F5CC6",
             "md5": "c7db2a255421554ba940099caad060ee",
             "sha1": "1083161ad7474b9be1152240247d569b405bea25"
-        },
-        {
-            "name": "Forbidden Fruit v1.0",
-            "crc": "2BD8E70C",
-            "md5": "608e496053908eec45ab291b64c10f46",
-            "sha1": "322c26707239c054a9806ba2dbaaca4039e9bb43"
         },
         {
             "name": "Fork Parker's Crunch Out (World) (Aftermarket) (Unl)",
@@ -3277,6 +3331,12 @@
             "sha1": "46853d2212d2f55ddc27224f943af14d4353eeea"
         },
         {
+            "name": "GS Mikami - Joreishi wa Nice Body (Japan) (En) (v1.0) (Pizzano)",
+            "crc": "8AD16B2D",
+            "md5": "f08f2d2e9fe441abc573243dd537c25b",
+            "sha1": "080a7f74dd50127f563c68b4852b1862a7421d2c"
+        },
+        {
             "name": "Ganbare Goemon - Yuki Hime Kyuushutsu Emaki (Japan) (De) (v1.1) (Poe)",
             "crc": "CFC202A4",
             "md5": "4fd0ba2e996afb5e022e6b31145c5015",
@@ -3343,7 +3403,7 @@
             "sha1": "640e2c49dfdb056f51369c6780f0683b6dd17565"
         },
         {
-            "name": "Ganpuru - Gunman's Proof (Japan) (En) (Aeon Genesis) (1.03)",
+            "name": "Ganpuru - Gunman's Proof (Japan) (En) (v1.03) (Aeon Genesis)",
             "crc": "ACDEE757",
             "md5": "ecdf9d31446ba7c1827c96949514a144",
             "sha1": "9ef80a3aa84ff09efbbb36312b4b47813d6688f4"
@@ -3499,16 +3559,16 @@
             "sha1": "b38560d091801db5e833d17393fe1df1398909b6"
         },
         {
-            "name": "Goof Troop (USA) (Pt)",
-            "crc": "AB417E2A",
-            "md5": "615470bfbf276e58d45c7139a6452afd",
-            "sha1": "35943da86caa2ea4d91a964aa039bdaa26fb6a31"
-        },
-        {
-            "name": "Goof Troop (USA) (Pt) (G-Monkey) (1.0)",
+            "name": "Goof Troop (USA) (Pt) (v1.0) (G-Monkey)",
             "crc": "094BA15F",
             "md5": "da639310670e49e75ca3c9610f14dfbd",
             "sha1": "ae450fba0f0b9427519da6c787b1adb4434feab6"
+        },
+        {
+            "name": "Goof Troop (USA) (Pt) (v1.0) (Unknown)",
+            "crc": "AB417E2A",
+            "md5": "615470bfbf276e58d45c7139a6452afd",
+            "sha1": "35943da86caa2ea4d91a964aa039bdaa26fb6a31"
         },
         {
             "name": "Goof Troop ST - Space Treasure (En) (1.0) (LucasMegaStriker)",
@@ -3673,13 +3733,13 @@
             "sha1": "f2105d5e9b06bfa03ac768b65761896cb02d96fa"
         },
         {
-            "name": "Harvest Moon (USA) (Pl)",
+            "name": "Harvest Moon (USA) (Pl) (v1.0) (Unknown)",
             "crc": "85FD9364",
             "md5": "284809ffd0c78c4e9706d0e291ad6e44",
             "sha1": "0e675358dab45a325a329092b0ef1e64f167e2d2"
         },
         {
-            "name": "Harvest Moon (USA) (Pt)",
+            "name": "Harvest Moon (USA) (Pt) (v1.0) (Unknown)",
             "crc": "53FBAAE7",
             "md5": "3872001d7ce9dfac1edbe8db724d5c67",
             "sha1": "12f4d5588a698c03fcc3aa9db5a604a61224594e"
@@ -3925,7 +3985,7 @@
             "sha1": "1c6127296bc8bf5afcb67d6e7aa0ce7838bdc44a"
         },
         {
-            "name": "Iron Commando - Koutetsu no Senshi (Japan) (Pt)",
+            "name": "Iron Commando - Koutetsu no Senshi (Japan) (Pt) (v1.0) (Unknown)",
             "crc": "78681825",
             "md5": "264043e59c24c718c421c0a6b70d568d",
             "sha1": "54db64248fb7ac445eafb5c5845fe87a86210d54"
@@ -4045,12 +4105,6 @@
             "sha1": "14d4911403854bf0bb59e3a6081181678a23d598"
         },
         {
-            "name": "Journey to Kaizo v1.0",
-            "crc": "710F346E",
-            "md5": "4cf780a99ef8bfb7c1b2f90d54873557",
-            "sha1": "899647eaabf627a987c311c9fa40d55b02338379"
-        },
-        {
             "name": "Judge Dredd (Europe)",
             "crc": "7742B6F4",
             "md5": "b4d347a526c7839bb8136b6c5ffd868c",
@@ -4135,6 +4189,18 @@
             "sha1": "3c164e8d88ec5c5b8f149df99dbf702286abf63a"
         },
         {
+            "name": "Kamaitachi no Yoru (Japan)",
+            "crc": "71C631AA",
+            "md5": "efe8a1e8fbd0c05d1f515e2227e48d11",
+            "sha1": "4c8f357bd86f9ed909d6a89afb0dbe74913fb333"
+        },
+        {
+            "name": "Kamaitachi no Yoru (Japan) (En) (v1.0) (ButThouMust)",
+            "crc": "BA25366F",
+            "md5": "e265847c3d2f72f81094c8db1711a1a6",
+            "sha1": "711030eaf5168109fbb1471b33af1e6ddf7d57bd"
+        },
+        {
             "name": "Kamen Rider (Japan)",
             "crc": "F3C44423",
             "md5": "d5e83ce15bb7895376ae59eedfa2455d",
@@ -4205,6 +4271,12 @@
             "crc": "09E9A04E",
             "md5": "c9b698cf98f1aede7a87c1e449384632",
             "sha1": "d31ae8e41c743c9ad8b6d43bbbbe660151f052df"
+        },
+        {
+            "name": "King Arthur & The Knights of Justice (USA)",
+            "crc": "615A183B",
+            "md5": "322fd38b919acc72e9976381dd6052f3",
+            "sha1": "f83e5e4fb11ee4b07a896a37fdff3d37edb680c6"
         },
         {
             "name": "King Arthur's World (USA)",
@@ -4675,7 +4747,7 @@
             "sha1": "e5319132495fd34d03f141962d9d6e3d76fe7b02"
         },
         {
-            "name": "Lion King, The (USA) (Fr)",
+            "name": "Lion King, The (USA) (Fr) (v1.0) (Unknown)",
             "crc": "3E9C1607",
             "md5": "f674143b37cc0f7914d6858d864394b0",
             "sha1": "13ac3bc578f094cd422a550cdfa608e30d57012a"
@@ -4783,34 +4855,22 @@
             "sha1": "a89931c1f29b161b8be717dfab4a4adb54b42b84"
         },
         {
-            "name": "Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v4.0) (Artemis)",
-            "crc": "1026D449",
-            "md5": "bf57e03293d2a09ece8a83177dd78a99",
-            "sha1": "3bed8b46ed769a60c897c1d64f6564f3dd0ac1e7"
-        },
-        {
-            "name": "Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v5.2) (Artemis)",
-            "crc": "AECA2726",
-            "md5": "f81af0a9e66e1aa0119419a9f57bf8a7",
-            "sha1": "a473a9fa99322657f7542a215e0b9556512e0172"
-        },
-        {
-            "name": "Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v6.0) (Artemis)",
-            "crc": "9B49F154",
-            "md5": "ed37fc950ef8be02fc7f66cb37424063",
-            "sha1": "592f6288d9f3937be434321d6d0d715742a7f530"
-        },
-        {
-            "name": "Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v7.0) (Artemis)",
-            "crc": "C114C2EA",
-            "md5": "9877b2b1b6b0f32db434947d0b910523",
-            "sha1": "874c8c6702e5ac5b9efedc445eca91873fdfc06b"
-        },
-        {
             "name": "Lufia II - Rise of the Sinistrals (USA) (Frue Lufia) (v8.1) (Artemis)",
             "crc": "EF2FE777",
             "md5": "97998af661bfb8477737bfc83fc9dae8",
             "sha1": "fce047b563fabe3d9eded71f38643627b47c1a1d"
+        },
+        {
+            "name": "Lufia II - Rise of the Sinistrals (USA) (Pt) (v1.00) (Dindo)",
+            "crc": "401D9B8E",
+            "md5": "f76843cc024eb83167960da07839c897",
+            "sha1": "1fc82efd014e1b8f9a7c78f5f5910ad182ea21fc"
+        },
+        {
+            "name": "Lufia II - Rise of the Sinistrals (USA) (Pt) (v1.01) (Dindo)",
+            "crc": "55E30995",
+            "md5": "2660ddd1f9b24f496a76acc0c5fd3d77",
+            "sha1": "4fcec9518a9f85f95cf41178ebab1531eb90974a"
         },
         {
             "name": "Lupin Sansei - Densetsu no Hihou o Oe! (Japan)",
@@ -5059,13 +5119,13 @@
             "sha1": "e5140776ed65480ace64deb0b8cbba23295a9a25"
         },
         {
-            "name": "Marvel Super Heroes - War of the Gems (USA) (Es) (SpctrmXD) (1.0)",
+            "name": "Marvel Super Heroes - War of the Gems (USA) (Es) (v1.0) (SpctrmXD)",
             "crc": "1B2A59B4",
             "md5": "44be7a129e29264657b9c33f6820d332",
             "sha1": "60d997813af31b047d369620d630be1bb58e5c33"
         },
         {
-            "name": "Marvel Super Heroes - War of the Gems (USA) (It)",
+            "name": "Marvel Super Heroes - War of the Gems (USA) (It) (v1.0) (Unknown)",
             "crc": "1D538753",
             "md5": "39390dcffa6ad268a14d40d9ca4ffb2e",
             "sha1": "6ccdd95e24dd303ac1f3565dd27142aef972bcfd"
@@ -5173,16 +5233,16 @@
             "sha1": "7e59c9457829ed3f0fbd9cd0ceeb3432a4739e98"
         },
         {
-            "name": "Mega Man X (USA) (Fr)",
-            "crc": "887EA4EE",
-            "md5": "1d9d56cdf7a1b6654f69063fd7aefe50",
-            "sha1": "4aa221eb70df6e0140506de3fb4eae72ca762248"
-        },
-        {
-            "name": "Mega Man X (USA) (Fr) (BessaB) (0.1)",
+            "name": "Mega Man X (USA) (Fr) (v0.1) (BessaB)",
             "crc": "273F9CB3",
             "md5": "1e11a6c21b7885512f83844470c87ddf",
             "sha1": "0a66acae238d3cd5d237ad0f2614f253558d2b0b"
+        },
+        {
+            "name": "Mega Man X (USA) (Fr) (v1.0) (Unknown)",
+            "crc": "887EA4EE",
+            "md5": "1d9d56cdf7a1b6654f69063fd7aefe50",
+            "sha1": "4aa221eb70df6e0140506de3fb4eae72ca762248"
         },
         {
             "name": "Mega Man X (USA) (Pt) (BRgames)",
@@ -5419,13 +5479,13 @@
             "sha1": "b226f7ec59283b05c1e276e2f433893f45027cac"
         },
         {
-            "name": "Mega Man X3 (USA) (Fr)",
+            "name": "Mega Man X3 (USA) (Fr) (v1.0) (Unknown)",
             "crc": "C1C9CED5",
             "md5": "4abea08c9aadae963de8f4ca142bca99",
             "sha1": "e73bed2d65297f3685f1b74287fca4d42602bf3b"
         },
         {
-            "name": "Mega Man X3 (USA) (Pt) (DarkKyle,G-Emuway) (0.1)",
+            "name": "Mega Man X3 (USA) (Pt) (v0.1) (DarkKyle,G-Emuway)",
             "crc": "44F3AA99",
             "md5": "1e54ab48a1f02ffed9be46ee820f06da",
             "sha1": "1729bda81b9f9aba260481925cfbf057a77cba47"
@@ -5551,13 +5611,13 @@
             "sha1": "bcf0a4d5370547c9d6e5317210e12bdea3994f15"
         },
         {
-            "name": "Metal Warriors (USA) (Pt) (Unknown Rev)",
+            "name": "Metal Warriors (USA) (Pt) (v1.0 - Alt) (Unknown)",
             "crc": "956CB232",
             "md5": "589f5449a76c4e8797abb0a663001542",
             "sha1": "bfe08816c9de6cd92e761a97eb7f392802e51462"
         },
         {
-            "name": "Metal Warriors (USA) (Pt) (v1.0)",
+            "name": "Metal Warriors (USA) (Pt) (v1.0) (Unknown)",
             "crc": "50537C73",
             "md5": "b6630c4fee7a20414c4751bb7eb558c3",
             "sha1": "ec479a33bb697f85332d5f74332a3174032f6558"
@@ -5603,6 +5663,12 @@
             "crc": "7EC8F9A5",
             "md5": "09e06b81b9e203caadfcdfe3d0c9d54a",
             "sha1": "fcd6e1290acdac44d77995fe25ff2aa657909802"
+        },
+        {
+            "name": "Mickey to Donald - Magical Adventure 3 (Japan) (Pt) (v1.0) (Goro's Lair, RPGONE)",
+            "crc": "B5A295C4",
+            "md5": "a0a6cf3c69df5e0cada215f0481385b8",
+            "sha1": "735caa1309e564510d7f1b01705d114cbec64da5"
         },
         {
             "name": "Mickey's Playtown Adventure - A Day of Discovery! (USA) (Proto)",
@@ -5785,7 +5851,7 @@
             "sha1": "0ed1ded11d9d7c3f52e68b974dfabbe82209dc03"
         },
         {
-            "name": "Mystic Ark (Japan) (En) (Dynamic Designs) (1.01)",
+            "name": "Mystic Ark (Japan) (En) (v1.01) (Dynamic Designs)",
             "crc": "B4EBFF9C",
             "md5": "cd03caa049f8b6fe82d6eb76d73b39a9",
             "sha1": "5a666e9cdeb50502254582389b27226483973b02"
@@ -6373,7 +6439,7 @@
             "sha1": "29ce1e32cf57d8284d0670949045c0d9128c3e1b"
         },
         {
-            "name": "Prince of Persia (USA) (Pt)",
+            "name": "Prince of Persia (USA) (Pt) (v1.0) (Unknown)",
             "crc": "58188175",
             "md5": "abca51c8ed56d15aa25c8c3eebe5f65c",
             "sha1": "38f2156e80bf20da38a60e9b775cde945bf3ce4d"
@@ -6523,6 +6589,12 @@
             "sha1": "f40ac25a6cdff1e8384723cad0290ba42fd50bda"
         },
         {
+            "name": "Return of Double Dragon (Japan) (En)",
+            "crc": "10470B58",
+            "md5": "ef37e657e2bb1fbff7c1c09a184028b5",
+            "sha1": "5f03e04ce7bca88f8c2c11934056a3a67bfb319b"
+        },
+        {
             "name": "Revolution X (USA)",
             "crc": "0DC5E7BA",
             "md5": "b4745109dfb032675c6a0cb83598607f",
@@ -6577,7 +6649,7 @@
             "sha1": "61430be47083d7e7f5879a69247dd17ddaff50d1"
         },
         {
-            "name": "Rock N' Roll Racing (Europe) (Pt)",
+            "name": "Rock N' Roll Racing (Europe) (Pt) (v1.0) (Unknown)",
             "crc": "989ABB5F",
             "md5": "4b01b8c7900ac523351b2cc01870287e",
             "sha1": "4b1bf6be051a68c11b08b3700f9e2cbeec410322"
@@ -6619,22 +6691,10 @@
             "sha1": "7e686968d577cab452f3c9bff914e537a845d345"
         },
         {
-            "name": "Rockman 7 EP (v1.02) (En) (Puresabe) (Subset - Bonus)",
-            "crc": "9FA2940C",
-            "md5": "d39d453859627ea4d7d68da62fafa06c",
-            "sha1": "a611d64e1b6e1e02a60743f7c9a52501b75cacbb"
-        },
-        {
             "name": "Rockman 7 EP (v1.02) (Puresabe)",
             "crc": "5A9FE058",
             "md5": "30359102dfb37ffa786215082851186f",
             "sha1": "69075ecfc969705aaec6b7799e9b0eb2bcfec25f"
-        },
-        {
-            "name": "Rockman 7 EP (v1.02) (Puresabe) (Subset - Bonus)",
-            "crc": "1A96E375",
-            "md5": "bdd44abfe05f7bc9a5634c06e6288e85",
-            "sha1": "9b141777ede88d760128b3bb9b55afdb5477dc89"
         },
         {
             "name": "Rockman X (Japan) (Rev 1)",
@@ -6991,6 +7051,12 @@
             "sha1": "62d19930f4ac8abe86ab8674220c0c0f9e32e365"
         },
         {
+            "name": "SMW - Ambivalence (v1.01) (drkrdnk)",
+            "crc": "F951A1BE",
+            "md5": "9b40063cb777f95b0e919b2fd81f792b",
+            "sha1": "579cb8a5250b2547de3e8355db274c0778cf8b58"
+        },
+        {
             "name": "SMW - Another Mario World (Stivi)",
             "crc": "8CA1AD1A",
             "md5": "d0cb3603e4617bff79f564debe6e51fb",
@@ -7135,6 +7201,12 @@
             "sha1": "f670b7fea2dfbe4e5e8c4648a5d60c4ec1cef878"
         },
         {
+            "name": "SMW - Christmas Hack (v2024-08-29) (Golden Yoshi)",
+            "crc": "8AFF901C",
+            "md5": "0d42a2877c381f314397d19e1df6ba3d",
+            "sha1": "e49d17259fdc31ef5a9bc49857baf81eec20ec59"
+        },
+        {
             "name": "SMW - Chronoclasm (v1.0) (LightAligns, Saela)",
             "crc": "320E0253",
             "md5": "09aac22300d81ba90582124063403b3d",
@@ -7159,22 +7231,22 @@
             "sha1": "0e5c580207c2ff6c2fdf4b7d5e6f33be7fa93fbc"
         },
         {
-            "name": "SMW - Crash Bandicoot and the Retro Dimension (En) (v1.07) (Bandicoot)",
-            "crc": "74597DB3",
-            "md5": "a19025d30d2f056b5d2f67c6d2df4fb0",
-            "sha1": "22c6075dc86cdf28dfba3cebc5e9418dc58e23ce"
-        },
-        {
             "name": "SMW - Crash Bandicoot and the Retro Dimension (En) (v1.08) (bandicoot)",
             "crc": "A4BC389C",
             "md5": "f5ed58c63d0580bdcd0237a5d23fd288",
             "sha1": "b956d4221109310b86d00c95dc9ae9c4f31c1b26"
         },
         {
-            "name": "SMW - Crash Bandicoot and the Retro Dimension (Pt) (v1.07) (Bandicoot)",
-            "crc": "3A003F0E",
-            "md5": "5ad584a19226c0f1a21e48f16c1260de",
-            "sha1": "0b33d43ff9b08aa42e143af0babdc2eed567bb16"
+            "name": "SMW - Crash Bandicoot and the Retro Dimension (En) (v1.24 Enhanced) (bandicoot)",
+            "crc": "3F65EE6C",
+            "md5": "7a3d3773ae24dc25dcadd1fc4666ca60",
+            "sha1": "50c178383417aab98bcc7d73506f86bc25be8a1a"
+        },
+        {
+            "name": "SMW - Crash Bandicoot and the Retro Dimension (Pt) (v1.24 Enhanced) (bandicoot)",
+            "crc": "ACB3773D",
+            "md5": "990ba63420147c099f55adc6e77de800",
+            "sha1": "24e3c6d8fa5375a8036121aab1a996ae78345ca4"
         },
         {
             "name": "SMW - Crash Bandicoot e a Dimensao Retro (Pt) (v1.08) (bandicoot)",
@@ -7337,12 +7409,6 @@
             "crc": "548B9BC8",
             "md5": "cb8a4015ae07dbdd9c6ec39a8949a939",
             "sha1": "3a64360ad093af67ed83cec4be9ba32511b19248"
-        },
-        {
-            "name": "SMW - Friends and Rivalry (En) (v1.05) (bandicoot)",
-            "crc": "4335353F",
-            "md5": "610269494391d385bba6acc1b6b13803",
-            "sha1": "256a279804d105556559368e36d102f51d7555e8"
         },
         {
             "name": "SMW - Friends and Rivalry (En) (v1.06) (bandicoot)",
@@ -7559,6 +7625,18 @@
             "crc": "929BA8E4",
             "md5": "d0a652b699cfda44a70cc35be682250b",
             "sha1": "156392493eae98d82d1707700ff1148bf10a63f0"
+        },
+        {
+            "name": "SMW - JokerShellOk (v1.1) (Nowieso)",
+            "crc": "D9BD0CCA",
+            "md5": "8bba9e0007906557d51daef733801d91",
+            "sha1": "268c6a70a44b36feed0e0d5b53ba6bb581f25f8a"
+        },
+        {
+            "name": "SMW - Journey to Kaizo (v1.1) (Team J2K)",
+            "crc": "51B6EA60",
+            "md5": "0b184ad9ac886455d0c7902626c686d9",
+            "sha1": "88beeda7cd0fcdf124e4392a54003b784bf4d048"
         },
         {
             "name": "SMW - Joy of Kaizo, The (v1.6) (NaroGugul)",
@@ -7789,6 +7867,12 @@
             "sha1": "95d3b63f931b5d9bcb1025e1c00ed372743b7d6b"
         },
         {
+            "name": "SMW - Mario vs SONIC.EXE (v6.0) (TheInsanity115)",
+            "crc": "D0933B9E",
+            "md5": "43e37d8d0a7315f89d4d98251394f607",
+            "sha1": "a30e6a5482a92e628846bc435267b99affcbbde9"
+        },
+        {
             "name": "SMW - Mario's Keytastrophe - Rebirth Edition (S.N.N.)",
             "crc": "38FF5347",
             "md5": "06850d01f7153d4616626b5330e9fdba",
@@ -7819,7 +7903,7 @@
             "sha1": "6ad51d1cef4323fcf1afc32fb78c6b0989dce9ac"
         },
         {
-            "name": "SMW - Merry Mountain Christmas Adventure - SMW Christmas Edition (v3.2) (Bensalot,Nowieso)",
+            "name": "SMW - Merry Mountain Christmas Adventure - SMW Christmas Edition (v3.1) (Bensalot,Nowieso)",
             "crc": "F5040AC1",
             "md5": "f36dca2dba81d35895b3ff8856fc42a8",
             "sha1": "ff2ed294d295594928958daff03b27bb687a764b"
@@ -7873,7 +7957,7 @@
             "sha1": "7e9b3d2155a0a7fd6d827baacd99dd240c32a085"
         },
         {
-            "name": "SMW - Nemesis (2022-04-01) (Dennsen86)",
+            "name": "SMW - Nemesis (v1.1) (Dennsen86)",
             "crc": "77AE6174",
             "md5": "042ebbbb5e52835f35b23f68e480adea",
             "sha1": "3eb4950223c59862f7dad4506e65e3b17175d7e0"
@@ -8041,6 +8125,12 @@
             "sha1": "3160afbf368e3f465fed7f4aa9d043f99fc4b6ea"
         },
         {
+            "name": "SMW - Oops! All Fortresses (MarsAmPear)",
+            "crc": "11DE3E8A",
+            "md5": "500f831cfd3f947d80e15d4f541b5a47",
+            "sha1": "bb7081ab7e363781a6bf365e4894485a1db5e71f"
+        },
+        {
             "name": "SMW - Orcus (v1.1) (Jordan)",
             "crc": "CB5A487A",
             "md5": "d04844436431d7a9208180138974fc43",
@@ -8107,16 +8197,16 @@
             "sha1": "809ac186e6945ed9612eca616bc1e269073b35f8"
         },
         {
-            "name": "SMW - Reverie (v1.0) (Fyre150, Abdu)",
-            "crc": "C1495762",
-            "md5": "feda879c47a717ad736ebfb676b3b148",
-            "sha1": "2620f5ef84e1cb2773fff55ead84263e8ac997c0"
+            "name": "SMW - Reverie (2025-12-14) (Fyre150, Abdu)",
+            "crc": "43F01017",
+            "md5": "847ff64d5d0a4d3fafc3c8f84350b345",
+            "sha1": "f9cc74eac642290a13cce65b8fea4d2429219784"
         },
         {
-            "name": "SMW - Rivalidade entre Amigos (Pt) (v1.05) (bandicoot)",
-            "crc": "46F2BECB",
-            "md5": "586dcc803a6961f2a5e8a7877b347246",
-            "sha1": "3b4a0a5ab6f23a97c11dbbd337c9102d7695e751"
+            "name": "SMW - Reverie (2025-12-14) (Fyre150, Abdu) (Lite)",
+            "crc": "3D5F28B9",
+            "md5": "799e4e8a009d0ba1715ad0add5c12432",
+            "sha1": "20fea64d7ef07163cd49b1e696870cb88d2c3834"
         },
         {
             "name": "SMW - Rivalidade entre Amigos (Pt) (v1.06) (bandicoot)",
@@ -8159,6 +8249,12 @@
             "crc": "DA6D3A55",
             "md5": "44a06f2f441a2d72df998cd086c345a5",
             "sha1": "e38cf6907cd94e7acf13655358e8d379d843ce8c"
+        },
+        {
+            "name": "SMW - Sakaya Sanctuary (v1.3) (Neidoodle)",
+            "crc": "7C70292F",
+            "md5": "49899e8b2fe26b96abea4bc90966a5d5",
+            "sha1": "9881a656120f8f79505c88f6b736b173bacf945e"
         },
         {
             "name": "SMW - Sauna Mario World (v1.5) (pnaha)",
@@ -9103,6 +9199,12 @@
             "sha1": "8133041a363e3cc68cedef40b49b6d20d03c505d"
         },
         {
+            "name": "Secret of Mana (USA) (Es) (v1.2) (Magno)",
+            "crc": "86254FB4",
+            "md5": "5e6f0713d4732a191be6ff941849932b",
+            "sha1": "3d39866b6c39fcd5b73e4ba875bcc4c35602bada"
+        },
+        {
             "name": "Secret of Mana (USA) (Pt) (v1.4) (Samurai Pizza)",
             "crc": "2FDF616A",
             "md5": "3ca66fd0f88b2601e591776c2f097df6",
@@ -9137,12 +9239,6 @@
             "crc": "80D9ED26",
             "md5": "124efbbc96ed6c987e2e8c46d7c84dea",
             "sha1": "097147dcac23473440ce32d89f2fef31668c9b1e"
-        },
-        {
-            "name": "Seiken Densetsu 3 (Japan) (En) (NCorlett,LNFT) (1.01) (BugFix)",
-            "crc": "03746BD3",
-            "md5": "3ca8d4f59367f906c911b9f76bcb30f9",
-            "sha1": "f9dce635635ea7ced394e3d689f767ddc3c88e18"
         },
         {
             "name": "Seiken Densetsu 3 (Japan) (Es) (Traducciones Magno) (1.0.2)",
@@ -9241,13 +9337,13 @@
             "sha1": "6710686b5a3d6620df9fd6a5820e1717afff2d95"
         },
         {
-            "name": "Shin Kidou Senki Gundam W - Endless Duel (Japan) (En) (Aeon Genesis) (1.0)",
+            "name": "Shin Kidou Senki Gundam W - Endless Duel (Japan) (En) (v1.0) (Aeon Genesis)",
             "crc": "936B6321",
             "md5": "3b74c6e1887b1cbf4b5b9ee10e7c2b3c",
             "sha1": "cc0de241850e844d42ba512063733633df27a9d8"
         },
         {
-            "name": "Shin Kidou Senki Gundam W - Endless Duel (Japan) (Sv) (v0.2)",
+            "name": "Shin Kidou Senki Gundam W - Endless Duel (Japan) (Sv) (v0.2) (Unknown)",
             "crc": "4B1655AD",
             "md5": "53b2c91892b09c47ac4408beccac5c66",
             "sha1": "2b4ed0064f1ca3ed1a8f542b1e3a2a5e262527ce"
@@ -9259,16 +9355,16 @@
             "sha1": "f765341b62ff3e7d119e8185be51c6f0757a86c6"
         },
         {
-            "name": "Shin Megami Tensei (Japan) (En) (Aeon Genesis) (1.0)",
-            "crc": "1AFE71A8",
-            "md5": "e0450bd7cae39aed72cb8535fc39048c",
-            "sha1": "8baf25db85c711db265dce027d6802ade2c98e86"
-        },
-        {
             "name": "Shin Megami Tensei (Japan) (En) (v1.0) (AGTP) (Automap+) (Bug Fix) (v1.0) (Orden)",
             "crc": "9A7035AB",
             "md5": "f3f2c71227399931fbcb09e1b4e27f46",
             "sha1": "c9d8ca5a311fcc4b9dd02042c426fcb621d66286"
+        },
+        {
+            "name": "Shin Megami Tensei (Japan) (En) (v1.0) (Aeon Genesis)",
+            "crc": "1AFE71A8",
+            "md5": "e0450bd7cae39aed72cb8535fc39048c",
+            "sha1": "8baf25db85c711db265dce027d6802ade2c98e86"
         },
         {
             "name": "Shin Megami Tensei (Japan) (En) (v1.0) (AutomapEnhance)",
@@ -9283,7 +9379,7 @@
             "sha1": "3581a9a51354ad68662dca6a6856da2963f62562"
         },
         {
-            "name": "Shin Megami Tensei (Japan) (Es)",
+            "name": "Shin Megami Tensei (Japan) (Es) (v1.0) (Orden)",
             "crc": "D39B10F3",
             "md5": "662d3b4f27ada028dd4a853fc58cc745",
             "sha1": "a8ff1d3cdb7a8ea953141001bc021565493a3d06"
@@ -9379,7 +9475,7 @@
             "sha1": "ef7df519280dbb3e7eec4e922ec5d79e80f1dfbb"
         },
         {
-            "name": "Sim City (Europe) (Pt)",
+            "name": "Sim City (Europe) (Pt) (v1.0) (Unknown)",
             "crc": "B75B06B4",
             "md5": "7190c6764031e2e8a208d47bd0e25caa",
             "sha1": "0dc7024cab2eb558a012063f1061216c2f264354"
@@ -9679,6 +9775,12 @@
             "sha1": "eede7a403a545432b598b931d2781e66631e34b8"
         },
         {
+            "name": "Star Ocean (Japan) (Pt) (v1.0) (DougRPG)",
+            "crc": "75F28D4A",
+            "md5": "d02e6de72daef1ce8a564e2e8fb8a91c",
+            "sha1": "a7d58f23c43b1a540c9e350c15cd9bec53a39b7d"
+        },
+        {
             "name": "Star Ocean (USA) (Ru) (bybyc9lc9l)",
             "crc": "B9A2116D",
             "md5": "56dae36934bbd68444f0af7156eb2cab",
@@ -9925,6 +10027,12 @@
             "sha1": "3c123b49ca37d049ee0ed02ee336e2881576ebf5"
         },
         {
+            "name": "Super Bomberman 3 (World) (En) (Super Bomberman Collection)",
+            "crc": "9F40AAA3",
+            "md5": "919eecb8b443e3948223a5f865819287",
+            "sha1": "53468092ddae3cdc922f89906ef6dd438a149e1f"
+        },
+        {
             "name": "Super Bomberman 4 (Japan)",
             "crc": "3BBAEB19",
             "md5": "df33e261104efee409de8f294d80ad6e",
@@ -9937,10 +10045,28 @@
             "sha1": "64d944a8e9c296e31fbbb8639d3b48e1f5cf3f5c"
         },
         {
+            "name": "Super Bomberman 5 (Japan)",
+            "crc": "06B1F0F5",
+            "md5": "3103de24bd9b46aad3e211574e5a0621",
+            "sha1": "e2dd2f062d3b41f7550fdbc5f7e2b7d0c8ac684c"
+        },
+        {
             "name": "Super Bomberman 5 (Japan) (Caravan Event Ban)",
             "crc": "4590AE9D",
             "md5": "772ca292857d5bcf1f8776009fa1d280",
             "sha1": "b10b1c1c6c5a5a6512fec91032a17498149ce40a"
+        },
+        {
+            "name": "Super Bomberman 5 (World) (En) (Super Bomberman Collection)",
+            "crc": "C25AB56A",
+            "md5": "bf19b8012b3e43b111cc05f9481b72ae",
+            "sha1": "417d5ace7e51baafb69d20ce15ff0894d91c70c5"
+        },
+        {
+            "name": "Super Bomberman Collection - Super Bomberman - Panic Bomber W (En)",
+            "crc": "46B5C2BF",
+            "md5": "0126337a19942920b8738ac115f00446",
+            "sha1": "43015375d179524dc59af6821a4b928ff175aa3d"
         },
         {
             "name": "Super Bonk (USA)",
@@ -9959,6 +10085,12 @@
             "crc": "9526D1AA",
             "md5": "cd3b82704652014771ad1b86798676a2",
             "sha1": "ea228ed04f101dfaf5d865d2aeb839bd509bd3ca"
+        },
+        {
+            "name": "Super Caesars Palace (USA)",
+            "crc": "A2381221",
+            "md5": "aa5d1ef421d8422132dc49e35e51af85",
+            "sha1": "c01b96a5b82addfdd731c6cbe39b6b9bcd7224c2"
         },
         {
             "name": "Super Castlevania IV (USA)",
@@ -10067,6 +10199,12 @@
             "crc": "F84305B1",
             "md5": "7ecaf3e2e021c8a836041c85886f4594",
             "sha1": "d245e41a2b590f7d63666b0772cbddfb26f254a2"
+        },
+        {
+            "name": "Super Mario Bros - Merry Mountain Christmas Adventure - SMW Christmas Edition V3.2",
+            "crc": "544F8CDE",
+            "md5": "62531fe9d7280931c0ff88e527ce18cc",
+            "sha1": "07648e4043bad6fbd9d7a8a2115df12510dec71f"
         },
         {
             "name": "Super Mario Kart (Europe)",
@@ -10229,12 +10367,6 @@
             "crc": "D63ED5F8",
             "md5": "21f3e98df4780ee1c667b84e57d88675",
             "sha1": "da957f0d63d14cb441d215462904c4fa8519c613"
-        },
-        {
-            "name": "Super Metroid (Japan, USA) (En,Ja) (Subset - Bonus)",
-            "crc": "2B8222B3",
-            "md5": "c88c75e90202868f4a4a97440734145b",
-            "sha1": "256024cad4795e63be6f6cb7c363b21ea27d0b80"
         },
         {
             "name": "Super Metroid - Ancient Chozo (1.1.5) (Albert V.)",
@@ -10687,7 +10819,7 @@
             "sha1": "fdecb234f416eb1cc1924e4f3d52c080c5bcd8d0"
         },
         {
-            "name": "Tales of Phantasia (Japan) (En) (Lower Case) (DeJap) (1.2)",
+            "name": "Tales of Phantasia (Japan) (En) (Lower Case) (v1.2) (DeJap)",
             "crc": "14612848",
             "md5": "9bb90422fcfb32581121a7d8588827b0",
             "sha1": "5d1f0ab7bc58ebf5423e23bc1ee9bff5a070c742"
@@ -10699,19 +10831,19 @@
             "sha1": "c9e266fedf7f6076930b7b60c9231e43293a55bb"
         },
         {
-            "name": "Tales of Phantasia (Japan) (Fr) (DeJap,Terminus) (1.0)",
+            "name": "Tales of Phantasia (Japan) (Fr) (v1.0) (DeJap,Terminus)",
             "crc": "955781BC",
             "md5": "cf54bc3ec11e30f2778fe372dcc679c7",
             "sha1": "5b11b23912260bed1aa37edcbdbc98d6e9fa7fdd"
         },
         {
-            "name": "Tales of Phantasia (Japan) (Pt) (Emuroms) (1.0)",
+            "name": "Tales of Phantasia (Japan) (Pt) (v1.0) (Emuroms)",
             "crc": "F91E9F0E",
             "md5": "eb3a7ef7a7e224ee35b390adc0da45cb",
             "sha1": "93b6caf93ec9e5266ba446a56c0aed58589d628c"
         },
         {
-            "name": "Tales of Phantasia (Japan) (Ru) (rowaasr13) (0.75)",
+            "name": "Tales of Phantasia (Japan) (Ru) (v0.75) (rowaasr13)",
             "crc": "AAB25762",
             "md5": "3b951e4ae194425d48681dbc45a7fc4d",
             "sha1": "9b1e0157307533735e7caca56af5a521074c053c"
@@ -10885,6 +11017,42 @@
             "sha1": "97ab3761594fcea899f9bd49a7a6f17a646937a4"
         },
         {
+            "name": "Terranigma (Europe) (NTSC) (v1.0) (BFreely) (It) (v1.0) (Psyco)",
+            "crc": "F5E3339D",
+            "md5": "5a73738a50e3c60dcd75e9c132c14135",
+            "sha1": "bcf6c05f8bab2a962318798cb12757344b78ee8a"
+        },
+        {
+            "name": "Terranigma (Europe) (NTSC) (v1.0) (BFreely) (Ko)",
+            "crc": "3AD2A116",
+            "md5": "9c243b533b3558c09eb9a48cc504370a",
+            "sha1": "288b5e475724ee51a75272a174a881b471da41e5"
+        },
+        {
+            "name": "Terranigma (Europe) (NTSC) (v1.0) (BFreely) (Pl)",
+            "crc": "B33287C4",
+            "md5": "b28057b05057d106303910ffa806fe48",
+            "sha1": "1d995ee8031f63f64f2ca6c9fff803463c1a2a81"
+        },
+        {
+            "name": "Terranigma (Europe) (NTSC) (v1.0) (BFreely) (Pt) (Adriano)",
+            "crc": "BF11D28B",
+            "md5": "d77120ecd774e391d3b974bfb1905246",
+            "sha1": "91ce0872450f8bc711894253ddcbd99e9a53f678"
+        },
+        {
+            "name": "Terranigma (Europe) (NTSC) (v1.0) (BFreely) (Sv) (v1.0) (MThorelli)",
+            "crc": "739790FC",
+            "md5": "2a9f7eaa7defa0acfac3daf0263fcdc2",
+            "sha1": "0916a9e21ffc6edc8914d9d3436828c8258d28ff"
+        },
+        {
+            "name": "Terranigma (Europe) (Pl)",
+            "crc": "A0FF48A5",
+            "md5": "810c9d84c9b6c5b7be9ebb87860a7851",
+            "sha1": "a0123a3d16e5d306122234b27b17be4bd2ac59db"
+        },
+        {
             "name": "Terranigma (Europe) (Pt) (Adriano)",
             "crc": "ACDC1DEA",
             "md5": "83c9ffc6bba2a297bae9ef4afc3989a8",
@@ -10895,12 +11063,6 @@
             "crc": "06A22429",
             "md5": "249147dae42e78f57d95c87ac884a414",
             "sha1": "7e4229760ec6462b43460678b10af113b2b0cd6c"
-        },
-        {
-            "name": "Terranigma (Europe) (v1.0) (Pl)",
-            "crc": "A0FF48A5",
-            "md5": "810c9d84c9b6c5b7be9ebb87860a7851",
-            "sha1": "a0123a3d16e5d306122234b27b17be4bd2ac59db"
         },
         {
             "name": "Terranigma (France)",
@@ -10961,36 +11123,6 @@
             "crc": "5458E803",
             "md5": "f1fa8991f3d19f1d5dd4153d6502af34",
             "sha1": "008db29a9703ad4860882c7ca55c2a036fa037ba"
-        },
-        {
-            "name": "Terranigma NTSC (Europe) (It) (v1.0) (Psyco)",
-            "crc": "F5E3339D",
-            "md5": "5a73738a50e3c60dcd75e9c132c14135",
-            "sha1": "bcf6c05f8bab2a962318798cb12757344b78ee8a"
-        },
-        {
-            "name": "Terranigma NTSC (Europe) (Ko)",
-            "crc": "3AD2A116",
-            "md5": "9c243b533b3558c09eb9a48cc504370a",
-            "sha1": "288b5e475724ee51a75272a174a881b471da41e5"
-        },
-        {
-            "name": "Terranigma NTSC (Europe) (Pt) (Adriano)",
-            "crc": "BF11D28B",
-            "md5": "d77120ecd774e391d3b974bfb1905246",
-            "sha1": "91ce0872450f8bc711894253ddcbd99e9a53f678"
-        },
-        {
-            "name": "Terranigma NTSC (Europe) (Sv) (v1.0) (MThorelli)",
-            "crc": "739790FC",
-            "md5": "2a9f7eaa7defa0acfac3daf0263fcdc2",
-            "sha1": "0916a9e21ffc6edc8914d9d3436828c8258d28ff"
-        },
-        {
-            "name": "Terranigma NTSC (Europe) (v1.0) (Pl)",
-            "crc": "B33287C4",
-            "md5": "b28057b05057d106303910ffa806fe48",
-            "sha1": "1d995ee8031f63f64f2ca6c9fff803463c1a2a81"
         },
         {
             "name": "Tetris & Dr. Mario (USA)",
@@ -11143,13 +11275,19 @@
             "sha1": "8ac5dab79b319deb525de73f9a51877df7a7ed9f"
         },
         {
+            "name": "Top Gear 2 (USA) (Sound Fix) (v1.0) (Cubear)",
+            "crc": "D148D3C2",
+            "md5": "c95b45d1588db4eaa8876c28877a1247",
+            "sha1": "8523d9dbce96a92708ac1b61cf105971ecdefa7a"
+        },
+        {
             "name": "Top Gear 3000 (USA)",
             "crc": "A20BE998",
             "md5": "23eaa07e3f3315fa43f4b4d94ec97a7b",
             "sha1": "058aadf1ee719cb9e0c7333e665797f990a6381d"
         },
         {
-            "name": "Top Racer (Japan) (Pt)",
+            "name": "Top Racer (Japan) (Pt) (v1.0) (Unknown)",
             "crc": "3218FC61",
             "md5": "a072455fa9ad963d09afa353e5c65793",
             "sha1": "3c78740b20f8b358654db464ec6f587bc0754549"
@@ -11269,7 +11407,7 @@
             "sha1": "4f7505f76d9094376395c96a19f038e85e71f840"
         },
         {
-            "name": "Uchuu no Kishi - Tekkaman Blade (Japan) (En) (D,byuu) (1.0)",
+            "name": "Uchuu no Kishi - Tekkaman Blade (Japan) (En) (v1.0) (D,byuu)",
             "crc": "DA833BCE",
             "md5": "62c47b1812fe293316b78d4a36870f8d",
             "sha1": "35fea7842dcf6f4b081caf0068ea5e138a614dc0"
@@ -11329,16 +11467,16 @@
             "sha1": "c4da5c1aaf998f0c7114adff0436246728a2139e"
         },
         {
-            "name": "Umihara Kawase (Japan) (En) (ROMHackWorkshop) (2.1)",
-            "crc": "C5C9FB16",
-            "md5": "ccb3810718ef071ef8d4bdc47d385edb",
-            "sha1": "08cd6df5527ec3e03ef122a20ca87ef866037d9f"
-        },
-        {
-            "name": "Umihara Kawase (Japan) (En) (Satsu) (0.9)",
+            "name": "Umihara Kawase (Japan) (En) (v0.9) (Satsu)",
             "crc": "5410108D",
             "md5": "5a474de20eca57067104ab00da0ff4c9",
             "sha1": "98743e0da34346b7443f18ed8fe17f0bb2482bef"
+        },
+        {
+            "name": "Umihara Kawase (Japan) (En) (v2.1) (ROMHackWorkshop)",
+            "crc": "C5C9FB16",
+            "md5": "ccb3810718ef071ef8d4bdc47d385edb",
+            "sha1": "08cd6df5527ec3e03ef122a20ca87ef866037d9f"
         },
         {
             "name": "Umihara Kawase - Christmas Community Challenge (1.0) (Raccoon Sam)",
@@ -11767,7 +11905,7 @@
             "sha1": "1ec73ab6f7bf43fe0a83f73e6834cd5b7d6c17f8"
         },
         {
-            "name": "Ys IV - Mask of the Sun (Japan) (En) (2.10) (Aeon Genesis)",
+            "name": "Ys IV - Mask of the Sun (Japan) (En) (v2.10) (Aeon Genesis)",
             "crc": "27577EC8",
             "md5": "3f70da88558c674577544eedb93d00a5",
             "sha1": "3fa0a0ff0a777330e4327f677dd40b3c6c44727d"

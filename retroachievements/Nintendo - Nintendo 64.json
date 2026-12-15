@@ -25,12 +25,6 @@
             "sha1": "8ec1bab01781b735a28d770e6d3a2fd635d5b46b"
         },
         {
-            "name": "1080 Snowboarding (Europe) (En,Ja,Fr,De)",
-            "crc": "75A21679",
-            "md5": "632c98cf281cda776e66685b278a4fa6",
-            "sha1": "637d92b08dbfe7c2f9d5e338835b1fce5f4a87d0"
-        },
-        {
             "name": "1080 Snowboarding (Japan, USA) (En,Ja)",
             "crc": "08FE81C7",
             "md5": "fa27089c425dbab99f19245c5c997613",
@@ -73,12 +67,6 @@
             "sha1": "eb9bacb12eb6665be9936a3e1dfd6d57b2eaabdb"
         },
         {
-            "name": "Army Men - Sarge's Heroes (Europe) (En,Fr,De)",
-            "crc": "E79048E2",
-            "md5": "53e2872612760133ab7b2cc2e22b847c",
-            "sha1": "00e594fa64da61c2ad3138a31a22b9854bb3fafa"
-        },
-        {
             "name": "Army Men - Sarge's Heroes (USA)",
             "crc": "2FE786F6",
             "md5": "b8085c2edb1c6d23e52ed8c06d92b4f8",
@@ -91,10 +79,16 @@
             "sha1": "f32b6de2f87928378f26ca17b68b27d87fdefce1"
         },
         {
-            "name": "Banjo Kazooie - The Corrupted Jiggies (v1.0) (Sorra1-Mods)",
-            "crc": "968BB3A6",
-            "md5": "295ddc270a3f55ef8acaab39f70c65bd",
-            "sha1": "d60b514d8a67574ab9f0dcfccb530cf8160a7062"
+            "name": "BK - Banjo-Kazooie - The Lair Witch Project (v2.1) (Kurko Mods)",
+            "crc": "57A9F6E7",
+            "md5": "4f1698ced7ad211a7a848bfbbe3b0e16",
+            "sha1": "e8e62efd2996c7003edc5a26b9f04cf465208f7b"
+        },
+        {
+            "name": "Banjo Kazooie - The Corrupted Jiggies (v2.0) (Sorra1-Mods)",
+            "crc": "FB96C2D7",
+            "md5": "5c8d245bcce0ad7afca94dd1c828d2a8",
+            "sha1": "86d7972539757ec7c42975e17afdff3e57ba2c8c"
         },
         {
             "name": "Banjo-Dreamie (v1.0) (Loggo)",
@@ -205,12 +199,6 @@
             "sha1": "af1a89e12b638b8d82cc4c085c8e01d4cba03fb3"
         },
         {
-            "name": "Banjo-Tooie (USA) (Subset - Multiplayer)",
-            "crc": "A1469AE4",
-            "md5": "cb5e422d0194a8b1ec56b801fb8145a6",
-            "sha1": "fa2e48fc3399ff3d136704c7b9b593af9ddf6c41"
-        },
-        {
             "name": "BattleTanx (USA)",
             "crc": "6C230765",
             "md5": "3406a505c22bac2f40d9bfc6ff08cf86",
@@ -239,6 +227,12 @@
             "crc": "DFBF448C",
             "md5": "b90ab8f7605d971cc7a6d9ba5e67d1af",
             "sha1": "e20e9124480b559aa7148412c8993804501e180d"
+        },
+        {
+            "name": "Black Friday 64 v1.0ra",
+            "crc": "CCEFFC5F",
+            "md5": "2f1dbbe285d14c42026f673e03c8e096",
+            "sha1": "816b0fa95418efeac3d3de492c38e73b7eea951e"
         },
         {
             "name": "Blast Corps (Europe) (En,De)",
@@ -649,7 +643,7 @@
             "sha1": "ed0a50086ef9a89f5b445c20ab6f365165959630"
         },
         {
-            "name": "F-Zero X (Japan) (Subset - Expansion Kit)",
+            "name": "F-Zero X (Japan)",
             "crc": "6B1CEF83",
             "md5": "58d200d43620007314304f4e6c9e6528",
             "sha1": "a418b0151521b76691fa03f8658c8b567c69498b"
@@ -1213,6 +1207,12 @@
             "sha1": "8a0b1bae7a589980b897a850c905b71683f3b98f"
         },
         {
+            "name": "Legend of Zelda, The - Majora's Mask - Zelda Revival (v1.1) (doncamilo)",
+            "crc": "79045D46",
+            "md5": "0364703ea861a5cf8beddb4a54ac3dac",
+            "sha1": "ffec4b86f496aed64bbfc1d8e1273fab4a4e0f52"
+        },
+        {
             "name": "Legend of Zelda, The - Master of Time (doncamilo)",
             "crc": "28930EDF",
             "md5": "688d9e956cd406fade6cbe21bc033392",
@@ -1499,6 +1499,12 @@
             "crc": "BD599967",
             "md5": "3eba56d724a9b0c540ed62b9c878425a",
             "sha1": "82626e3db0fbdc3d6c96b668c9c25aa77713723a"
+        },
+        {
+            "name": "LoZOoT - New Master Quest (En) (Master Mode Edition) (v2.9) (Euler)",
+            "crc": "F80D2E61",
+            "md5": "0620302a59c0a7cc67588a0444a19835",
+            "sha1": "5bbea4786f70ade4bf6885b58e27510b8a84b0ad"
         },
         {
             "name": "LoZOoT - The Legend of Peach (Demo) (MelonSpeedruns)",
@@ -2209,6 +2215,12 @@
             "sha1": "f531f247bc108cf59b93046bac01e62c08eb71aa"
         },
         {
+            "name": "Paper Mario - Star Nova (v1.3.0) (NicTube)",
+            "crc": "32895CC3",
+            "md5": "714720e1f459b08113d9d86541818989",
+            "sha1": "a78ea3f55721727c0b2c317be959793fbf7ae865"
+        },
+        {
             "name": "Paper Mario - TTYD64 (v1.0.0) (elDexter)",
             "crc": "DAE92083",
             "md5": "15a3b3f671c2161ee8c9ab18adf37eb0",
@@ -2257,6 +2269,12 @@
             "sha1": "ec771aedf54ee1b214c25404fb4ec51cfd43191a"
         },
         {
+            "name": "Pocket Monsters Stadium (EN) (v1.1) (Patch Clan)",
+            "crc": "88753910",
+            "md5": "ea34a784b0f6380aedda81ef4cd3ece5",
+            "sha1": "fcd789ded1a4592fd1255ca614516ad42caf7159"
+        },
+        {
             "name": "Pokemon Puzzle League (USA)",
             "crc": "8B9C598F",
             "md5": "e722576a15182cfed6782379ce4bc8be",
@@ -2303,6 +2321,12 @@
             "crc": "90995D8F",
             "md5": "a1cc17627435a9bb10210d513b70143f",
             "sha1": "15d47ac86a9d4d97421958ef67361c0b845e5c28"
+        },
+        {
+            "name": "Power Rangers - Lightspeed Rescue (USA)",
+            "crc": "A5033311",
+            "md5": "91d74621ddef6d37fb845b3bc7059a38",
+            "sha1": "9c0b970dfa344a8cdea9b775d7f95acec2ccf79f"
         },
         {
             "name": "Powerpuff Girls, The - Chemical X-Traction (USA)",
@@ -3421,12 +3445,6 @@
             "sha1": "09c0f5b64b34c8822af38385576d028ca8c6ccc0"
         },
         {
-            "name": "SM64 - Super Mario Star Road (v1.02) (Skelux)",
-            "crc": "4EF38665",
-            "md5": "b8d9edc42a0c58547469514b3b8e8234",
-            "sha1": "c5839548bb5437937730e59823e33f476304aed1"
-        },
-        {
             "name": "SM64 - Super Mario Star Road - The Green Comet (v1.3) (English) (biobak)",
             "crc": "AF0B05DC",
             "md5": "8b3e4a4924215fea7394e840d9ddc055",
@@ -3635,6 +3653,12 @@
             "crc": "72E6D2C3",
             "md5": "e9013937e0025d305d35dbc259e54de1",
             "sha1": "9e609b72ab58f510a11d419114ee9e6be18ccc85"
+        },
+        {
+            "name": "SM64 - Wega's Challenge 64 (v1.0) (kittrz)",
+            "crc": "1C0733C0",
+            "md5": "9a79700de9615ead21ed47771514ceed",
+            "sha1": "d704d081ba3f2e69e147682a334e1fadaae68a81"
         },
         {
             "name": "SM64 - Yoshi Garden, The (Kaze Emanuar)",
