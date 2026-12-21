@@ -211,12 +211,6 @@
             "sha1": "4d652c24979dd7a08ee683b32d1d8986a5511a87"
         },
         {
-            "name": "Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan)",
-            "crc": "E2D94B0D",
-            "md5": "0e24f5e435b0cf651017103de24f4f92",
-            "sha1": "ca16dc4044b9ae98a26c826bb3cc19a7e8315315"
-        },
-        {
             "name": "Atlantis - The Lost Empire (Europe) (En,Fr,De,Es,It,Nl)",
             "crc": "B3948DBC",
             "md5": "45f0b97050a666ce7ab4e3960929f47b",
@@ -427,6 +421,12 @@
             "sha1": "29d24c38d3ec8bbe9d81df2f5ff61c4a2dadcee4"
         },
         {
+            "name": "Bloxorz (World) (v1.1) (Aftermarket) (Nostabyte Interactive)",
+            "crc": "6FBBBEEC",
+            "md5": "d5efc4f3cf51f68dc41a2199d610c930",
+            "sha1": "671e0272701eee6265ec1323746adba9bc290121"
+        },
+        {
             "name": "Boktai - The Sun Is in Your Hand (Europe) (En,Fr,De,Es,It)",
             "crc": "9686C36B",
             "md5": "c8b49c53003b8d9a15d91a5a5d5cc91b",
@@ -463,7 +463,7 @@
             "sha1": "da44a5d65f1a00d75a57e5b46e30f9e4e2d18f6c"
         },
         {
-            "name": "Bomberman Tournament (USA, Europe) (Pt) (v1.2)",
+            "name": "Bomberman Tournament (USA, Europe) (Pt) (v1.2) (Unknown)",
             "crc": "CB7FD74B",
             "md5": "a6ec2db8299b370ac44abe0e3d4828b2",
             "sha1": "cec8cc04b36d40dfb30be81f88ecc5d418137a54"
@@ -685,12 +685,6 @@
             "sha1": "fb09408fa7c5aeac058e1b6be5a59fb98530b3fa"
         },
         {
-            "name": "Castlevania - Aria of Sorrow (Specialty Subset - NOSOUL-NOUSE)",
-            "crc": "0C768A76",
-            "md5": "6dab829c8637ddd3408a97c083605c93",
-            "sha1": "de908e8c670862ff8b231c41ff0a9d1429dbf46a"
-        },
-        {
             "name": "Castlevania - Aria of Sorrow (USA)",
             "crc": "35536183",
             "md5": "e7470df4d241f73060d14437011b90ce",
@@ -703,7 +697,7 @@
             "sha1": "f70b1d8f9051182d53fede612845dd9530e7c7d3"
         },
         {
-            "name": "Castlevania - Aria of Sorrow (USA) (Pt) (Castlevania Men)",
+            "name": "Castlevania - Aria of Sorrow (USA) (Pt) (v20040704) (Castlevania Men)",
             "crc": "5DBA4B6C",
             "md5": "861d080a4f5a69855dc834ecb1486d5b",
             "sha1": "1f20e207b7d896223580842f594c2da1e0350757"
@@ -715,7 +709,7 @@
             "sha1": "a22a8c7943ba5a97c54ce71eb4e13d79cea5b282"
         },
         {
-            "name": "Castlevania - Aria of Sorrow (USA) (Ru) (Shedevr)",
+            "name": "Castlevania - Aria of Sorrow (USA) (Ru) (v1.0) (Shedevr)",
             "crc": "590767A8",
             "md5": "b67bcb68fddda85af1251cc79e347274",
             "sha1": "095170567c58d2eaedea21b66043f53d5ed94078"
@@ -847,7 +841,7 @@
             "sha1": "08512605e5c02e81a72e24c2c8d4959d8e84e1f4"
         },
         {
-            "name": "Celeste Classic 2 (World) (v1.0) (Aftermarket) (Skaleee)",
+            "name": "Celeste Classic 2 (World) (Aftermarket) (Unl)",
             "crc": "069607D0",
             "md5": "c54284810931820a1b3e9e86b7aac6f1",
             "sha1": "19dc1dd4e53722dc64cd1e7f97847b4cabf2f658"
@@ -974,21 +968,15 @@
         },
         {
             "name": "Classic NES Series - Metroid (USA, Europe)",
-            "crc": "9A243B9B",
-            "md5": "7aa3d0f0c73456c7500f1628767eceb7",
-            "sha1": "838da11f879e2fa3ffdef95e1c6d5a54246c1846"
-        },
-        {
-            "name": "Classic NES Series - Metroid (USA, Europe) (Alt)",
             "crc": "B2A153C3",
             "md5": "5d9da9584ee479f0f096963ba713710e",
             "sha1": "0b44eccd4503ba27a4cda11d03a11e4b3fd5d6bc"
         },
         {
-            "name": "Classic NES Series - Super Mario Bros. (USA, Europe)",
-            "crc": "F7129225",
-            "md5": "97e977d6bb8b2e45a5ad6952dd9a5481",
-            "sha1": "8ca35864ae33c9462dd66ceff1fac5a79e2e0a6f"
+            "name": "Classic NES Series - Metroid (USA, Europe) (Alt)",
+            "crc": "9A243B9B",
+            "md5": "7aa3d0f0c73456c7500f1628767eceb7",
+            "sha1": "838da11f879e2fa3ffdef95e1c6d5a54246c1846"
         },
         {
             "name": "Classic NES Series - Super Mario Bros. (USA, Europe) (Alt)",
@@ -997,28 +985,34 @@
             "sha1": "06bdee2bb21c46bacf8d8cbe4f40dd52df117195"
         },
         {
-            "name": "Classic NES Series - The Legend of Zelda (USA, Europe)",
-            "crc": "6D49CABF",
-            "md5": "df78967cea5f519d6477fe68edbfbb77",
-            "sha1": "28aac26365bf41ba84e67f97e98d15c4678cb99d"
+            "name": "Classic NES Series - Super Mario Bros. (USA, Europe) (Alt)",
+            "crc": "F7129225",
+            "md5": "97e977d6bb8b2e45a5ad6952dd9a5481",
+            "sha1": "8ca35864ae33c9462dd66ceff1fac5a79e2e0a6f"
         },
         {
-            "name": "Classic NES Series - The Legend of Zelda (USA, Europe) (Alt)",
+            "name": "Classic NES Series - The Legend of Zelda (USA, Europe)",
             "crc": "68B1B7A8",
             "md5": "588203bd9de678a55a9f1707931302f2",
             "sha1": "d47be5a160fc8e7b9f789ad7ba8867ef65b4d448"
         },
         {
-            "name": "Classic NES Series - Zelda II - The Adventure of Link (USA, Europe)",
-            "crc": "0B6CA48A",
-            "md5": "c0a26ae6d6bc38e07f87c9a860de8586",
-            "sha1": "22ea42ad9a99a6bc0fcba8721cf8f484f68c3bf7"
+            "name": "Classic NES Series - The Legend of Zelda (USA, Europe) (Alt)",
+            "crc": "6D49CABF",
+            "md5": "df78967cea5f519d6477fe68edbfbb77",
+            "sha1": "28aac26365bf41ba84e67f97e98d15c4678cb99d"
         },
         {
-            "name": "Classic NES Series - Zelda II - The Adventure of Link (USA, Europe) (Alt)",
+            "name": "Classic NES Series - Zelda II - The Adventure of Link (USA, Europe)",
             "crc": "F2DC3B09",
             "md5": "9a18bdc223e591dad8d251e62f755d6e",
             "sha1": "ab608fc378cd0f8fb905b1b8d5b85400ee00ccfb"
+        },
+        {
+            "name": "Classic NES Series - Zelda II - The Adventure of Link (USA, Europe) (Alt)",
+            "crc": "0B6CA48A",
+            "md5": "c0a26ae6d6bc38e07f87c9a860de8586",
+            "sha1": "22ea42ad9a99a6bc0fcba8721cf8f484f68c3bf7"
         },
         {
             "name": "Codename - Kids Next Door - Operation S.O.D.A. (USA)",
@@ -1057,7 +1051,7 @@
             "sha1": "e6c73e8cdd5150de10dd029aaef8a27daac4e117"
         },
         {
-            "name": "Contra Advance - The Alien Wars EX (USA) (Zh)",
+            "name": "Contra Advance - The Alien Wars EX (USA) (Zh) (v1.0) (Unknown)",
             "crc": "769B7942",
             "md5": "0860a674599a5a07df8e7bdc116ee088",
             "sha1": "f75542aabd8e39257ed71ca8984735cc816926f7"
@@ -1087,7 +1081,7 @@
             "sha1": "5a2651c78bb8a1d707e3c3af1f46fb64e2104198"
         },
         {
-            "name": "Crash Bandicoot - The Huge Adventure (USA) (Ru)",
+            "name": "Crash Bandicoot - The Huge Adventure (USA) (Ru) (v1.0) (Unknown)",
             "crc": "C82A37CF",
             "md5": "e86b1d8e27c86eca96e1466462999b13",
             "sha1": "3aa5d11173ab58d5dc84765ef3e1a06c1fd3eef0"
@@ -1129,7 +1123,7 @@
             "sha1": "e29cb4309d2e94974c34dcea42c8ab7e90134b55"
         },
         {
-            "name": "Crash Bandicoot Fusion (Europe) (Ru) (Pirate)",
+            "name": "Crash Bandicoot Fusion (Europe) (Ru) (v1.0) (Pirate)",
             "crc": "F6C3AE4C",
             "md5": "d62a474cc5635bb4b9e8604eae677444",
             "sha1": "beecac9f691d5fa64848ae292eaeafb3f7c49230"
@@ -1351,7 +1345,7 @@
             "sha1": "37c0bc3c8fc1b79efd18121fec6f2df97ddb3bdf"
         },
         {
-            "name": "Discrete Orange (v1.0)",
+            "name": "Discrete Orange (World) (Incube8 Games) (Aftermarket) (Unl)",
             "crc": "E3128528",
             "md5": "0b05bbe610ecf21530aade82f4246fc0",
             "sha1": "c0b61d210e53ef57de9a813bc11b869c64de3ab6"
@@ -1651,7 +1645,7 @@
             "sha1": "ef9d2c9910a95e456447ee7288ae5aa659b33ad2"
         },
         {
-            "name": "Duke Nukem Advance (USA) (Ru) (Pirate)",
+            "name": "Duke Nukem Advance (USA) (Ru) (v1.0) (Pirate)",
             "crc": "70E7F2C2",
             "md5": "f806d204d3fc819d794fb23d3483b475",
             "sha1": "a1d019aa2e032c33c398b7d2ef9a03ca42716e25"
@@ -1910,15 +1904,15 @@
         },
         {
             "name": "Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1)",
-            "crc": "CD2604DD",
-            "md5": "af76bcb446cfc602c856a1e03c6bcf38",
-            "sha1": "f08b1f60e41fc2080c50c65ea2b2af912661ed99"
-        },
-        {
-            "name": "Famicom Mini 01 - Super Mario Bros. (Japan) (Rev 1) (Alt)",
             "crc": "5848884C",
             "md5": "0c9accc7b0525d01c304b320f31fdd12",
             "sha1": "28a4f19e566a5a9ae3470045e99a3f03e786244e"
+        },
+        {
+            "name": "Famicom Mini 01 - Super Mario Bros. (Japan) (En) (Rev 1) (Alt)",
+            "crc": "CD2604DD",
+            "md5": "af76bcb446cfc602c856a1e03c6bcf38",
+            "sha1": "f08b1f60e41fc2080c50c65ea2b2af912661ed99"
         },
         {
             "name": "Famicom Mini 08 - Mappy (Japan) (En)",
@@ -2237,6 +2231,12 @@
             "crc": "D2BC5027",
             "md5": "963c095c626a5dac37251853d406597f",
             "sha1": "7a7cd2860c677aaf6d45814877727e0077c7707b"
+        },
+        {
+            "name": "Gadget Racers (USA)",
+            "crc": "95DD156A",
+            "md5": "484128abb48b33871c909403c90b9b04",
+            "sha1": "bef8444d0730b61e55883cc3edf754f884f7df61"
         },
         {
             "name": "Game & Watch Gallery 4 (USA)",
@@ -2563,7 +2563,7 @@
             "sha1": "882d49db7bdbc131bc1d06f9163582efc5bef6f6"
         },
         {
-            "name": "Golden Sun (USA, Europe) (Pt)",
+            "name": "Golden Sun (USA, Europe) (Pt) (v1.0) (Unknown)",
             "crc": "E872C931",
             "md5": "3ea4d35785f67c1eaadcdb313e0d4d63",
             "sha1": "b51b9a427eb1f314888501f98994188734862ab1"
@@ -3373,13 +3373,13 @@
             "sha1": "b4bd50e4131b027c334547b4524e2dbbd4227130"
         },
         {
-            "name": "Legend of Zelda, The - The Minish Cap (USA) (PtBr) (ZMC) (v1.0)",
+            "name": "Legend of Zelda, The - The Minish Cap (USA) (Pt) (ZMC) (v1.0)",
             "crc": "06964B7C",
             "md5": "dcd84f2cd26e40cfbc4c332677774473",
             "sha1": "6838e0405c1be5d867d84e019d1f131a366b07ad"
         },
         {
-            "name": "Legend of Zelda, The - The Minish Cap (USA) (Ru)",
+            "name": "Legend of Zelda, The - The Minish Cap (USA) (Ru) (v1.0) (Unknown)",
             "crc": "54FB0139",
             "md5": "3cded5508b03afb52b41dfbe9955628b",
             "sha1": "b1085bbd3aaabb90e3dfbd45b23d569cac355844"
@@ -3487,7 +3487,7 @@
             "sha1": "2ddf1a83e72dab983978fc9ce2db0843fd07cbaf"
         },
         {
-            "name": "Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (pockettrad)",
+            "name": "Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr) (v1.0) (pockettrad)",
             "crc": "9EBAF6CB",
             "md5": "9893ecef0083de3f7235359ce29b7a73",
             "sha1": "3448f06dc2665ea7f8079bf16241e2a851b6e869"
@@ -3823,13 +3823,7 @@
             "sha1": "1d3e4320e19e70e44d3e469a44cd9a1e82eb2fca"
         },
         {
-            "name": "Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)",
-            "crc": "78DD4EDC",
-            "md5": "759281beed4bfa975262fd49028efebb",
-            "sha1": "c715f1d01e016ad6890ebc8ec90120bc3b146a7e"
-        },
-        {
-            "name": "Mega Man Battle Network (Europe) (Pt) (TransFac)",
+            "name": "Mega Man Battle Network (Europe) (Pt) (v1.0) (TransFac)",
             "crc": "421FDA79",
             "md5": "1854b8c89dc9bf9794cb9eee676325c6",
             "sha1": "8ac99796e985e44b06181c98ee2342c0cc7a66a2"
@@ -3847,16 +3841,16 @@
             "sha1": "ab9e1ad930ddc9e91a6c535bec5c99763baa019e"
         },
         {
-            "name": "Mega Man Zero (USA) (Pt)",
-            "crc": "30410964",
-            "md5": "b77b443ca057606d452b4de745aa895c",
-            "sha1": "494370a7355401e6fbd6e91471cb2b5b241ee2c0"
-        },
-        {
             "name": "Mega Man Zero (USA) (Pt) (v1.0) (Trans-Center)",
             "crc": "A14DF616",
             "md5": "b3924cc91ef58cce41bb6f2849acd9c7",
             "sha1": "dc9871fb5062c35f530ada53d08e36dc8c1f7f90"
+        },
+        {
+            "name": "Mega Man Zero (USA) (Pt) (v1.0) (Unknown)",
+            "crc": "30410964",
+            "md5": "b77b443ca057606d452b4de745aa895c",
+            "sha1": "494370a7355401e6fbd6e91471cb2b5b241ee2c0"
         },
         {
             "name": "Mega Man Zero (USA) (Restoration) (Final) (SCD)",
@@ -4015,6 +4009,12 @@
             "sha1": "061c291b29629d5ce44011d2d83931f2e35044ed"
         },
         {
+            "name": "Megaman - Battle Network 5 - Team Colonel (USA) (Virtual Console)",
+            "crc": "78DD4EDC",
+            "md5": "759281beed4bfa975262fd49028efebb",
+            "sha1": "c715f1d01e016ad6890ebc8ec90120bc3b146a7e"
+        },
+        {
             "name": "Megaman - Battle Network 5 - Team Protoman (Europe)",
             "crc": "79F45ED8",
             "md5": "a1b8d71fa43915d37b955a2b1a0ed80a",
@@ -4075,7 +4075,7 @@
             "sha1": "067e1511ab6becf797f1bbd321a858e96a0349af"
         },
         {
-            "name": "Metal Slug Advance (USA) (Pl)",
+            "name": "Metal Slug Advance (USA) (Pl) (v1.0) (Unknown)",
             "crc": "7FC40852",
             "md5": "6eb8b130138582dc68e5e280606ec847",
             "sha1": "b7aaa91eb68b98045dcc19d58a6292b5760a54e3"
@@ -4087,7 +4087,7 @@
             "sha1": "5c642a4b5d21438830a329ccb2524ffa2d08c442"
         },
         {
-            "name": "Metal Slug Advance (USA) (Ru) (MagicGame)",
+            "name": "Metal Slug Advance (USA) (Ru) (v1.0) (MagicGame)",
             "crc": "23E12058",
             "md5": "7a98d4e8bcdd6fb3d3cda248be382683",
             "sha1": "9ac4f6e7a2b3f03ef90d300c9d1f9699e44b5f52"
@@ -4201,16 +4201,16 @@
             "sha1": "ca33f4348c2c05dd330d37b97e2c5a69531dfe87"
         },
         {
-            "name": "Metroid Fusion (USA) (Pt)",
-            "crc": "F9235E53",
-            "md5": "292f62b5392455b8137b38a230f9b259",
-            "sha1": "b5201f68897b3e4500c94bc4112f23c11862aa28"
-        },
-        {
-            "name": "Metroid Fusion (USA) (Pt) (v0.70) (UnKnOwN)",
+            "name": "Metroid Fusion (USA) (Pt) (v0.70) (Unknown)",
             "crc": "D8F19992",
             "md5": "36eaa1d0f159979b8ec01151b55ac138",
             "sha1": "2396d98b34e774e18838f52f9ce288ae35c8836a"
+        },
+        {
+            "name": "Metroid Fusion (USA) (Pt) (v1.0) (Unknown)",
+            "crc": "F9235E53",
+            "md5": "292f62b5392455b8137b38a230f9b259",
+            "sha1": "b5201f68897b3e4500c94bc4112f23c11862aa28"
         },
         {
             "name": "Metroid Fusion (USA) (Pt) (v1.2) (Solid One)",
@@ -4345,7 +4345,7 @@
             "sha1": "f27336b9c96ca2d06c34e07a61a78538deac32b3"
         },
         {
-            "name": "Mother 1+2 (Japan) (En)",
+            "name": "Mother 1+2 (Japan) (En) (v1.0) (Unknown)",
             "crc": "73CA289A",
             "md5": "546762eec62ff6b1afa1bfbb934ce24f",
             "sha1": "5aac579cfddbb9f63dfe5dccc9db5da5fbe04fef"
@@ -4411,6 +4411,24 @@
             "sha1": "e7009dd8418303343c4aac2558538b8caa28b694"
         },
         {
+            "name": "Mr. Driller A - Fushigi na Pacteria (Japan)",
+            "crc": "529F06A4",
+            "md5": "d7f4cb6aea9409acf23e2eae5a697c5e",
+            "sha1": "ccfb5f3051b4d3bdec38f0085f2a585ecf249f20"
+        },
+        {
+            "name": "Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Smiling International)",
+            "crc": "BE6BF727",
+            "md5": "3c1061b284c5550f0ad27421716c7a62",
+            "sha1": "04746ac86140a09995ca228c2f02392b02b06c7c"
+        },
+        {
+            "name": "Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA)",
+            "crc": "13A30CB8",
+            "md5": "c5dc62a439014502eb073959c7207a16",
+            "sha1": "0fed3bf9a3802d629c56bf5a914a1bc421c9d099"
+        },
+        {
             "name": "Ms. Pac-Man - Maze Madness (USA)",
             "crc": "DDE5DF02",
             "md5": "279af1b9d55efdcea19593a42f8ce23d",
@@ -4433,6 +4451,12 @@
             "crc": "90DBD5EB",
             "md5": "ddd0670792619198933dcef3571428b3",
             "sha1": "41c2a6940ed285c5f5c1604e01b2162fd2a8af60"
+        },
+        {
+            "name": "NOUSE",
+            "crc": "0C768A76",
+            "md5": "6dab829c8637ddd3408a97c083605c93",
+            "sha1": "de908e8c670862ff8b231c41ff0a9d1429dbf46a"
         },
         {
             "name": "Namco Museum - 50th Anniversary (Europe) (En,Fr,De,Es,It)",
@@ -4699,7 +4723,7 @@
             "sha1": "3a11c76edaad8fa0845b7da55e8ed26e26e09883"
         },
         {
-            "name": "PixelPup",
+            "name": "Pixel Pup (World) (v1.1.5) (Aftermarket) (Unl)",
             "crc": "77970C29",
             "md5": "78f5cc71299fdcc2815311d2b003454a",
             "sha1": "65f8566eb10edb033b86e204ecb28c47c8f5f321"
@@ -5017,7 +5041,7 @@
             "sha1": "ffced68cc6a984080854b7548f3072147375e764"
         },
         {
-            "name": "Pokemon - Ruby Version (USA) (Pt) (v1.0)",
+            "name": "Pokemon - Ruby Version (USA) (Pt) (v1.0) (Unknown)",
             "crc": "24C7A450",
             "md5": "7088f5789736f6fcedc687b385033003",
             "sha1": "90f1464f77c57b4eef45ee07df140d402162eee3"
@@ -5311,7 +5335,7 @@
             "sha1": "3fa8e61ec1727cc51540c54677623f736a446e1b"
         },
         {
-            "name": "Pokemon Emerald Version (Specialty Subset - Mudkip Solo Run)",
+            "name": "Pokemon Emerald Version (Specialty Subset - Mudkip vs. The World (ft. Castform))",
             "crc": "640971A1",
             "md5": "f82d897b10ec0729d515637b0e009dd8",
             "sha1": "d08fdfc36cae03ce007b7c1c5b0945c20a3f9f5f"
@@ -5455,16 +5479,16 @@
             "sha1": "c4309fe57ef0546ad819a58206293be6f6f6f5a4"
         },
         {
-            "name": "Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru)",
-            "crc": "30B51258",
-            "md5": "d3fa079587d3f1180491f49b0b6a60c9",
-            "sha1": "45097715d4adce40676f090fdfc0e6097d83279c"
-        },
-        {
-            "name": "Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (Pirate)",
+            "name": "Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Pirate)",
             "crc": "080E0168",
             "md5": "dd694bf96b08fb92a7450d991aae9afc",
             "sha1": "23042b497d191719f40e0c86bf7c5d43e4910cd5"
+        },
+        {
+            "name": "Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Unknown)",
+            "crc": "30B51258",
+            "md5": "d3fa079587d3f1180491f49b0b6a60c9",
+            "sha1": "45097715d4adce40676f090fdfc0e6097d83279c"
         },
         {
             "name": "Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia)",
@@ -6007,7 +6031,7 @@
             "sha1": "e19b3eaa63d72c0ca9c26d97e08a26a554e4e048"
         },
         {
-            "name": "Shaman King - Master of Spirits (Europe) (Zh) (v1.0)",
+            "name": "Shaman King - Master of Spirits (Europe) (Zh) (v1.0) (Unknown)",
             "crc": "4B34AE8F",
             "md5": "24f2c9254a964f7faf52c5327dff3bba",
             "sha1": "83de1eb119ed29fb21f16570d8785b133e2cda14"
@@ -6019,7 +6043,7 @@
             "sha1": "4a0fecdf90055fe1934b54d10e47b46ac399aecd"
         },
         {
-            "name": "Shaman King - Master of Spirits (USA) (Pt) (Ninho)",
+            "name": "Shaman King - Master of Spirits (USA) (Pt) (v1.0) (Ninho)",
             "crc": "A00A8A6D",
             "md5": "9eaaa2135dfa603521392a199439427d",
             "sha1": "c558d97eda10f90566e59e6ba0f7232445e9efbf"
@@ -6031,7 +6055,7 @@
             "sha1": "0472f24272100ce3c71cfacb87877418fdfc957c"
         },
         {
-            "name": "Shaman King - Master of Spirits (USA) (Ru)",
+            "name": "Shaman King - Master of Spirits (USA) (Ru) (v1.0) (Unknown)",
             "crc": "B06B6EB5",
             "md5": "3f170590d44f17e35d8d3384f6392e52",
             "sha1": "4d09c5159126e956f38a5a559a03e0429887eebe"
@@ -6307,7 +6331,7 @@
             "sha1": "d842afa7dd1e84de08addb94a51506f1bcafd551"
         },
         {
-            "name": "Sonic Advance (USA) (Ru) (Pirate)",
+            "name": "Sonic Advance (USA) (Ru) (v1.0) (Pirate)",
             "crc": "8797EB9C",
             "md5": "6198e2ff8b6cc5ee96704e2f3e44f0e4",
             "sha1": "3061c2b6abab9c01c8dfc11247d5734e42775b87"
@@ -6331,7 +6355,7 @@
             "sha1": "7bcd6a07af7c894746fa28073fe0c0e34408022d"
         },
         {
-            "name": "Sonic Advance 2 (USA) (Ru)",
+            "name": "Sonic Advance 2 (USA) (Ru) (v1.0) (Unknown)",
             "crc": "0154B1A2",
             "md5": "0aa17178edfbd1dea1b3e18826b367b3",
             "sha1": "7f5ddfbc81135d332c5f7319b2b4f3817a044609"
@@ -6559,7 +6583,7 @@
             "sha1": "923edaaf9cf7dbbd3c68cc4ffb171c4e308687ac"
         },
         {
-            "name": "Spyro 2 - Season of Flame (Europe) (Ru) (Pirate)",
+            "name": "Spyro 2 - Season of Flame (Europe) (Ru) (v1.0) (Pirate)",
             "crc": "D3B0BAA4",
             "md5": "97109a5bdfaf19926135edb84876888e",
             "sha1": "20a8c39a688f87a5f8db8551f809bf75028f3fcb"
@@ -6665,6 +6689,12 @@
             "crc": "B88795AC",
             "md5": "f8931a1a9a842de8e11e39223350af60",
             "sha1": "d15a759a6673f8b6ffe7ec95c170bbc7e85ee07b"
+        },
+        {
+            "name": "Suika (World) (Aftermarket) (NugKnows)",
+            "crc": "F64DE0F8",
+            "md5": "ec2d1418fb94e9566af9c7d61f11ffe4",
+            "sha1": "5cba856e07944697e21882ebe932ccb74a8e8c30"
         },
         {
             "name": "Summon Night - Swordcraft Story (USA)",
@@ -6835,7 +6865,7 @@
             "sha1": "27445302ae9eb0aa09f9365c5ba6f45655fe4200"
         },
         {
-            "name": "Super Robot Taisen J (Japan) (En) (Aerie)",
+            "name": "Super Robot Taisen J (Japan) (En) (v1.0) (Aerie)",
             "crc": "3B3CD715",
             "md5": "6caff32286c768d3bf9f7986d535ef7b",
             "sha1": "0ef65670fec4f655536d15b7a954a1deda192855"
@@ -7201,7 +7231,7 @@
             "sha1": "b9fe05a8080e124b67bce6a623234ee3b518a2c1"
         },
         {
-            "name": "Wario Land 4 (USA, Europe) (Fr) (Pocket Traduction)",
+            "name": "Wario Land 4 (USA, Europe) (Fr) (v1.0) (Pocket Traduction)",
             "crc": "EECF95AB",
             "md5": "7fd9140d1985df814eb543de6330454a",
             "sha1": "2822d11df0a4b7ab992ed5507047a9581743ebf6"
@@ -7243,7 +7273,7 @@
             "sha1": "f0102d0d6f7596fe853d5d0a94682718278e083a"
         },
         {
-            "name": "WarioWare, Inc. - Mega Microgame_! (USA)",
+            "name": "WarioWare, Inc. - Mega Microgame$! (USA)",
             "crc": "785D8B8C",
             "md5": "a2d26dc774cec9a0b47388a5dd727b03",
             "sha1": "3f556448d290fa5406d6ed367fee16cc02387ad3"
@@ -7549,12 +7579,6 @@
             "sha1": "b376c61897f810685dbdd55833503a7ea74a235e"
         },
         {
-            "name": "bloxorz",
-            "crc": "6FBBBEEC",
-            "md5": "d5efc4f3cf51f68dc41a2199d610c930",
-            "sha1": "671e0272701eee6265ec1323746adba9bc290121"
-        },
-        {
             "name": "notenogram (World) (v1.1) (Aftermarket) (Unl)",
             "crc": "28108D5E",
             "md5": "62e016b66f9880a918b37f6e269f4d00",
@@ -7565,12 +7589,6 @@
             "crc": "B3D30187",
             "md5": "75738fa28ba4e47b35b4437f0ebd5856",
             "sha1": "a083e06f68317843a6affe4c4f68cf3ae1fd7b78"
-        },
-        {
-            "name": "suika-cart",
-            "crc": "F64DE0F8",
-            "md5": "ec2d1418fb94e9566af9c7d61f11ffe4",
-            "sha1": "5cba856e07944697e21882ebe932ccb74a8e8c30"
         }
     ]
 }
